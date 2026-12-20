@@ -1,0 +1,20 @@
+{
+  "render_states": {
+    "count": 75,
+    "passed": 75
+  },
+  "interactions": {
+    "count": 24,
+    "passed": 24
+  },
+  "responsive_tabs": {
+    "count": 16,
+    "passed": 16
+  },
+  "products": 9,
+  "styles": 5,
+  "stages": 5,
+  "cited_sources": 37,
+  "evidence_verification": "strict, evidence and minimum coverage gates passed",
+  "desktop_preview": "Open request accepted; read-back bridge timed out twice. Native capture did not show the design page. Preview display is not confirmed."
+}

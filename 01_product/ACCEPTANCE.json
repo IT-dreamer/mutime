@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "status": "planned application acceptance; not an implemented app",
+  "criteria": [
+    {
+      "id": "A01",
+      "title": "开始/暂停/恢复",
+      "expected": "开始进入专注，暂停保留经过时间，恢复同一会话。",
+      "requirement": "F01",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A02",
+      "title": "结束确认",
+      "expected": "取消返回进入确认前的状态，确认结束不发本轮成长。",
+      "requirement": "F01",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A03",
+      "title": "一次结算",
+      "expected": "到期、重复通知、重启恢复和重复点击只能产生一次结算。",
+      "requirement": "F03",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A04",
+      "title": "休息闭环",
+      "expected": "休息不推进成长；到期/跳过回准备，不自动开始下一轮。",
+      "requirement": "F02",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A05",
+      "title": "独立成长与水分",
+      "expected": "失水不倒退成长，不降低有效完成的成长收益。",
+      "requirement": "F04/F05",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A06",
+      "title": "永久奖励保持",
+      "expected": "花果、访客和黄金身份不因水分、跨日或缺勤被删除。",
+      "requirement": "F07/F08",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A07",
+      "title": "种植锁种",
+      "expected": "确认物种后固定；预览/换样式不迁移真实奖励。",
+      "requirement": "F06",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A08",
+      "title": "收藏冻结",
+      "expected": "成树可收藏，快照只读；新树零进度，旧收藏保留。",
+      "requirement": "F09",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A09",
+      "title": "Mac 后台计时",
+      "expected": "切换应用、隐藏、最小化、关闭主窗后同一会话保持，不隐式结束。",
+      "requirement": "F01/F10",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A10",
+      "title": "跨日归属",
+      "expected": "跨日不清空成长；会话日期与记录归属有明确口径。",
+      "requirement": "F03/F12",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A11",
+      "title": "休眠/退出/崩溃恢复",
+      "expected": "异常恢复方案明确，保留快照，不凭墙钟无条件补发奖励。",
+      "requirement": "F01/F03",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A12",
+      "title": "长休与配置隔离",
+      "expected": "时长与长休政策明确；修改设置只影响后续会话。",
+      "requirement": "F02/F11",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A13",
+      "title": "无输入不处罚",
+      "expected": "阅读、构思、无键鼠输入不自动判失败或扣成长。",
+      "requirement": "F05",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A14",
+      "title": "花/果差异",
+      "expected": "两类树分别显现花或果，不统一强制花→果流水线。",
+      "requirement": "F06",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A15",
+      "title": "访客序列",
+      "expected": "鸟→兔→狐逐次增加，已来访者保留，无喂养任务。",
+      "requirement": "F07",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A16",
+      "title": "黄金后继续",
+      "expected": "保留物种与访客，继续专注不重置、不重复发黄金奖励。",
+      "requirement": "F08",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A17",
+      "title": "通知与权限拒绝",
+      "expected": "拒绝提醒/开启静音不破坏计时；不默认获取工作内容或监控权限。",
+      "requirement": "F11",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A18",
+      "title": "可访问与低打扰",
+      "expected": "键盘/读屏、减少动效、文字可读、窗口适配与浅深色边界有验证。",
+      "requirement": "F10/F11",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A19",
+      "title": "预览与真实数据隔离",
+      "expected": "演示、Figma 路线、开发测试不会写入生产会话和收藏。",
+      "requirement": "F03/F09",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    },
+    {
+      "id": "A20",
+      "title": "删除与重种确认",
+      "expected": "破坏性范围清晰，可取消，不把返回/收藏隐式做成清空。",
+      "requirement": "F09",
+      "baseline_status": "P",
+      "application_status": "not_implemented_or_unverified",
+      "evidence_required": "actual app execution/test output; prototype results alone are insufficient"
+    }
+  ],
+  "prototype_evidence": "05_evidence/figma-verification.json",
+  "decisions": "01_product/DECISIONS-AND-LIMITS.md",
+  "product_name": {
+    "chinese": "木时",
+    "english": "MuTime",
+    "display": "木时 · MuTime",
+    "status": "user_confirmed"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "payload_file_count": 46,
+  "native_screen_count": 56,
+  "native_connection_count": 247,
+  "flow_count": 6,
+  "native_check_count": 28,
+  "screen_export_count": 6,
+  "asset_case_count": 150,
+  "application_acceptance_count": 20,
+  "checks": [
+    "exact inventory",
+    "SHA-256 and sizes",
+    "JSON parse",
+    "relative paths",
+    "Figma ZIP CRC and canvas magic",
+    "Figma index/evidence consistency",
+    "PNG sizes and hashes",
+    "SVG XML",
+    "restored asset validation",
+    "offline demo script embedding",
+    "explicit application unimplemented status",
+    "preserved incomplete live timer test",
+    "semantic gap keys and sample coverage",
+    "active handoff references current PRD and Figma name"
+  ],
+  "scope": "handoff materials only; not application acceptance",
+  "product_name": {
+    "chinese": "木时",
+    "english": "MuTime",
+    "display": "木时 · MuTime",
+    "status": "user_confirmed"
+  },
+  "documentation_version": "0.6.1",
+  "excluded_directories": [
+    "07_legacy/",
+    "dist/"
+  ],
+  "manifest_exclusions": [
+    "05_evidence/package-validation.json",
+    "MANIFEST.json"
+  ]
+}

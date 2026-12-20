@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "name": {
+    "chinese": "木时",
+    "english": "MuTime",
+    "display": "木时 · MuTime",
+    "status": "user_confirmed"
+  },
+  "directory_name": "mutime",
+  "platform_scope": [
+    "macOS"
+  ],
+  "documentation_version": "0.6.1",
+  "figma_sample_version": "0.5",
+  "legal_status": {
+    "trademark": "not_verified",
+    "domain": "not_verified"
+  },
+  "requirements_source": "06_archive/USER-REQUIREMENTS.md",
+  "product_spec": "01_product/PRD-v0.6.1.md",
+  "native_figma": "02_design/MuTime-macOS-v0.5.fig"
+}

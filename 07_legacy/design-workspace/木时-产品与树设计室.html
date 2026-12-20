@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>木时 — 树的设计室</title>
+<style>
+:root{--bg:#f6f5f0;--ink:#26362d;--muted:#738078;--line:#dce0d5;--green:#426c4c;--soft:#e8eee3;--paper:#fffefa;--amber:#936c39;--serif:Georgia,'Songti SC','STSong',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Helvetica Neue',sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.7 var(--sans)}button,input{font:inherit}button,a,input{ -webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #699a79;outline-offset:4px}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:36px;padding:0 42px;background:var(--paper)}.brand{display:flex;gap:11px;align-items:center;white-space:nowrap}.brand svg{width:28px}.brand strong{font-size:22px;font-weight:500;font-family:var(--serif)}.brand small{font:10px/1.4 var(--sans);letter-spacing:2px;display:block;color:var(--muted)}.nav{display:flex;gap:26px;align-self:stretch;align-items:stretch}.nav button{border:0;background:none;font-size:13px;padding:0 2px;border-bottom:2px solid transparent;color:var(--muted)}.nav button[aria-selected=true]{color:var(--green);border-color:var(--green)}.header-meta{margin-left:auto;font:11px var(--sans);color:var(--muted);letter-spacing:1px}.shell{max-width:1560px;margin:auto;padding:30px 42px 34px}.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:23px}.eyebrow{font:10px var(--sans);letter-spacing:2px;color:var(--green);margin-bottom:9px}.section-heading h1{font:32px/1.3 var(--serif);margin:0 0 7px;font-weight:400}.section-heading p{margin:0;color:var(--muted);font-size:13px}.capsule{font:11px/1.5 var(--sans);border:1px solid var(--line);border-radius:99px;padding:7px 12px;white-space:nowrap;color:var(--muted)}.workspace{display:grid;grid-template-columns:194px minmax(340px,1fr) 265px;border:1px solid var(--line);background:var(--paper);min-height:530px;border-radius:6px;overflow:hidden}.style-list{padding:23px 14px;border-right:1px solid var(--line)}.small-title{font-size:11px;font-weight:500;color:var(--muted);letter-spacing:1px;margin-bottom:17px}.style-option{width:100%;display:flex;text-align:left;gap:12px;border:1px solid transparent;background:none;padding:13px 10px;margin-bottom:5px;border-radius:4px;align-items:center;min-height:73px}.style-option:hover{background:#f2f4ee}.style-option[aria-pressed=true]{background:var(--soft);border-color:#cbd8c6}.style-number{font:11px Georgia,serif;color:var(--muted)}.style-option strong{display:block;font-size:14px;font-weight:500}.style-option small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.recommend{color:var(--green);font-size:9px;margin-left:5px;border-bottom:1px solid #a4b59e}.style-foot{margin:22px 9px 0;font-size:11px;color:var(--muted);line-height:1.8}.scene{position:relative;background:#f0f3ec;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:32px 10px 22px}.scene:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#81977722 .6px,transparent .6px);background-size:7px 7px;opacity:.35;pointer-events:none}.scene-label{position:absolute;left:25px;top:20px;font:10px var(--sans);letter-spacing:2px;color:#78866f}.scene-meta{position:absolute;right:22px;top:20px;color:var(--muted);font-size:10px}.tree-art{position:relative;width:min(100%,500px);aspect-ratio:600/520;display:flex;align-items:center;justify-content:center}.tree-art svg{width:100%;height:100%;max-height:445px;overflow:visible}.tree-art.watered{animation:water .75s ease}@keyframes water{0%,100%{transform:translateY(0)}45%{transform:translateY(-7px)}}.scene-copy{text-align:center;position:relative;margin-top:-4px;max-width:460px;padding:0 15px}.scene-copy h2{font:23px var(--serif);font-weight:400;margin:0 0 7px}.scene-copy p{font-size:12px;color:var(--muted);margin:0}.inspector{padding:23px 23px;border-left:1px solid var(--line);display:flex;flex-direction:column}.value-line{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin:0 0 10px}.value-line strong{font-size:13px;font-weight:500}.progress-track{height:4px;background:#ebeee5;border-radius:3px;overflow:hidden}.progress-fill{height:100%;background:var(--green);transition:width .3s}.micro{font-size:10px;color:var(--muted);line-height:1.8}.inspector .micro{margin:9px 0 0}.divider{border-top:1px solid var(--line);margin:24px 0 19px}.health-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px}.health-presets{display:flex;gap:5px;margin:9px 0 11px}.health-presets button{flex:1;font-size:11px;background:#f6f7f2;border:1px solid var(--line);padding:6px 2px;border-radius:3px}.health-presets button[aria-pressed=true]{background:var(--soft);border-color:#9cba95}input[type=range]{width:100%;accent-color:var(--green);cursor:pointer;height:19px}.primary,.secondary{width:100%;border:1px solid var(--green);border-radius:4px;min-height:42px;font-size:12px;padding:9px 12px}.primary{background:var(--green);color:white}.primary:hover{background:#31563a}.primary:disabled{opacity:.45;cursor:default}.secondary{background:transparent;border-color:var(--line);margin-top:9px}.secondary:hover{background:#f0f2e9}.action-space{margin-top:20px}.inspector-end{margin-top:auto;padding-top:19px}.text-button{border:0;background:none;padding:3px 0;color:var(--muted);font-size:11px}.timer{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-top:9px}.timer-value{font:25px/1 Georgia,serif;letter-spacing:1px;font-variant-numeric:tabular-nums}.timer button{background:none;border:1px solid var(--line);border-radius:3px;padding:5px 10px;font-size:11px}.notice{min-height:32px;margin:9px 0 0;font-size:11px;color:var(--green)}.below{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:28px;margin-top:26px}.timeline-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px}.timeline-heading h3{font-size:12px;font-weight:500;margin:0}.timeline-heading span{font-size:10px;color:var(--muted)}.stage-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.stage-thumb{background:none;border:1px solid var(--line);padding:0 5px 10px;border-radius:4px;min-width:0}.stage-thumb:hover{background:#eef2e9}.stage-thumb[aria-current=true]{border-color:var(--green);background:#eaf0e3}.stage-thumb svg{width:100%;height:105px;display:block}.stage-thumb span{font-size:11px;display:block}.stage-thumb small{display:block;font-size:9px;color:var(--muted)}.direction-note{padding-top:29px}.direction-note h3{font:16px var(--serif);font-weight:400;margin:0 0 9px}.direction-note p{font-size:11px;color:var(--muted);margin:0;line-height:1.9}.footer-line{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;border-top:1px solid var(--line);margin-top:24px;padding-top:13px}.panel[hidden]{display:none}.research-intro{max-width:790px;margin-bottom:24px}.research-intro p{font-size:13px;color:var(--muted)}.research-tools{display:flex;gap:8px;align-items:center;margin:22px 0}.filter{border:1px solid var(--line);background:none;border-radius:3px;padding:7px 12px;font-size:12px}.filter[aria-pressed=true]{background:var(--soft);border-color:#a5b99c}.research-tools input{margin-left:auto;max-width:280px;border:1px solid var(--line);background:var(--paper);border-radius:3px;padding:8px 12px;min-width:180px;color:var(--ink)}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;background:var(--paper);font-size:12px}th{text-align:left;color:var(--muted);font-size:10px;letter-spacing:1px;font-weight:500;background:#edf0e6;padding:14px 17px;white-space:nowrap}td{border-bottom:1px solid var(--line);padding:17px;vertical-align:top}td:first-child{min-width:150px}td:nth-child(2){min-width:170px}td:nth-child(4){min-width:330px}.app-name{font:17px/1.5 Georgia,var(--sans);font-weight:400}.app-family{font-size:10px;color:var(--muted);margin-top:5px}.tag{display:inline-block;font-size:10px;background:var(--soft);padding:3px 7px;margin:0 5px 5px 0;border-radius:3px;line-height:1.6}.platform{font-size:10px;white-space:nowrap}.platform.no{color:var(--amber)}.facts{margin:0;padding-left:15px;color:#526155}.facts li{margin:3px 0}.cite{font-size:10px;vertical-align:super;margin-left:3px;white-space:nowrap}.evidence details{font-size:10px;color:var(--muted);margin-top:9px}.evidence summary{cursor:pointer}.evidence blockquote{margin:8px 0;padding:9px 10px;background:#f4f5ef;line-height:1.8}.research-count{font-size:11px;color:var(--muted);margin:12px 0}.synthesis{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;margin:34px 0}.synthesis h2,.rule-column h2,.sources-section h2{font:22px var(--serif);font-weight:400;margin:0 0 17px}.feature-row{display:grid;grid-template-columns:110px 1fr;gap:15px;padding:13px 0;border-top:1px solid var(--line);font-size:12px}.feature-row strong{font-weight:500}.feature-row p{margin:0;color:var(--muted)}.positioning{background:#e8eee2;padding:24px;border-radius:4px}.positioning p{font-size:12px;color:#526455}.rule-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:45px;margin-top:27px}.principle{font:25px/1.7 var(--serif);max-width:710px;margin:10px 0 24px}.rule-step{display:grid;grid-template-columns:29px 1fr;gap:12px;border-top:1px solid var(--line);padding:17px 0}.rule-step>span{color:#94a089;font:14px Georgia,serif}.rule-step h3{font-size:13px;font-weight:500;margin:0 0 5px}.rule-step p{font-size:12px;color:var(--muted);margin:0}.scope-columns{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:32px}.scope-columns h3{font-size:13px;font-weight:500}.scope-columns ul{padding-left:17px;font-size:12px;color:var(--muted)}.reference-item{border-top:1px solid var(--line);padding:19px 0;display:grid;grid-template-columns:32px 1fr;gap:14px}.reference-item .ref-id{font:14px Georgia,serif;color:var(--muted)}.reference-item h3{font-size:13px;font-weight:500;margin:0 0 5px}.reference-item p{margin:0;font-size:12px;color:var(--muted)}.reference-item a{font-size:11px;overflow-wrap:anywhere}.ref-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.source-collection{margin-top:35px}.source-row{padding:12px 0;border-top:1px solid var(--line);display:flex;gap:13px;font-size:12px}.source-row>span{min-width:26px;color:var(--muted)}.source-row p{margin:0;color:var(--muted);font-size:10px;overflow-wrap:anywhere}.source-row>div{min-width:0}.empty{padding:24px;color:var(--muted)}@media(min-width:1400px){.scene{min-height:550px}.tree-art svg{max-height:460px}}@media(max-width:1160px){header{padding:0 24px;gap:24px}.shell{padding:27px 24px}.workspace{grid-template-columns:155px minmax(290px,1fr) 230px}.style-list{padding:20px 8px}.inspector{padding:20px 17px}.style-option{gap:8px;padding:11px 6px}.below{grid-template-columns:1fr 230px;gap:20px}.header-meta{display:none}.scene-label{left:18px}.scene-meta{right:14px}.nav{gap:22px}}@media(max-width:890px){.workspace{grid-template-columns:minmax(0,1fr) 235px}.style-list{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line);padding:9px;display:flex;gap:4px}.style-list .small-title,.style-foot{display:none}.style-option{margin:0;flex:1;min-height:62px;justify-content:center;gap:6px}.style-option small{font-size:9px}.style-number{display:none}.recommend{display:none}.scene{min-height:450px}.below{grid-template-columns:1fr}.direction-note{padding-top:0;max-width:600px}.tree-art svg{max-height:340px}.synthesis,.rule-layout,.ref-grid{gap:25px}}@media(max-width:620px){header{height:auto;min-height:105px;padding:15px 18px 0;gap:12px;flex-wrap:wrap}.brand{width:100%;gap:9px}.brand strong{font-size:20px}.brand small{display:inline;margin-left:9px}.nav{gap:22px;height:39px;width:100%;overflow:auto}.nav button{font-size:12px;white-space:nowrap}.shell{padding:23px 15px}.section-heading{display:block}.section-heading h1{font-size:27px}.capsule{display:inline-block;margin-top:12px;font-size:10px}.workspace{display:flex;flex-direction:column}.style-list{overflow:auto}.style-option{min-width:84px;padding:9px 5px}.style-option strong{font-size:12px}.style-option small{font-size:8px}.scene{min-height:380px;padding-bottom:23px}.tree-art{width:100%;max-width:400px}.tree-art svg{max-height:320px}.scene-label,.scene-meta{font-size:8px;top:14px}.scene-copy h2{font-size:21px}.inspector{border-left:0;border-top:1px solid var(--line);padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:19px}.inspector .small-title{grid-column:1/-1;margin:0}.inspector .divider{display:none}.inspector-end{padding:0;grid-column:1/-1}.action-space{margin:0}.health-block{padding-top:0}.timer{margin:0 0 10px}.notice{grid-column:1/-1;min-height:20px}.stage-strip{gap:4px}.stage-thumb svg{height:75px}.stage-thumb span{font-size:10px}.stage-thumb small{font-size:8px}.timeline-heading span{max-width:160px;text-align:right}.footer-line{display:block;line-height:1.9}.research-tools{flex-wrap:wrap}.research-tools input{margin-left:0;width:100%;max-width:none}.synthesis,.rule-layout,.ref-grid,.scope-columns{grid-template-columns:1fr;gap:25px}.principle{font-size:21px}.feature-row{grid-template-columns:90px 1fr}.research-intro{margin-bottom:10px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}@media print{header,.research-tools,.action-space,.timer,.inspector-end{display:none}.panel[hidden]{display:block}.shell{padding:0}.panel{break-before:page}.workspace{break-inside:avoid}a{color:inherit}}
+.compare-board{margin-top:24px;border-top:1px solid var(--line);padding-top:14px}.compare-board summary{font-size:12px;cursor:pointer;color:var(--green)}.compare-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:15px}.compare-tile{border:1px solid var(--line);background:var(--paper);border-radius:4px;padding:10px;min-width:0}.compare-tile[aria-pressed=true]{background:var(--soft);border-color:var(--green)}.compare-tile svg{width:100%;height:165px;display:block}.compare-tile strong{font-weight:500;font-size:13px;display:block}.compare-tile small{font-size:10px;color:var(--muted)}@media(max-width:890px){.compare-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.compare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-tile svg{height:125px}}
+</style></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 35V17M20 26C8 26 6 17 6 12c11 0 15 5 14 14ZM20 18C20 8 28 5 35 6c0 10-6 14-15 12Z" stroke="#426c4c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>木时</strong><small>TREE STUDY</small></div></div><nav class="nav" role="tablist" aria-label="设计研究导航"><button role="tab" aria-selected="true" aria-controls="studio" id="tab-studio" data-tab="studio">树的设计室</button><button role="tab" aria-selected="false" aria-controls="research" id="tab-research" data-tab="research">功能地图</button><button role="tab" aria-selected="false" aria-controls="rules" id="tab-rules" data-tab="rules">体验规则</button><button role="tab" aria-selected="false" aria-controls="references" id="tab-references" data-tab="references">参考与来源</button></nav><div class="header-meta">macOS 产品概念 · 2026.12</div></header>
+<main class="shell">
+<section id="studio" class="panel" role="tabpanel" aria-labelledby="tab-studio"><div class="section-heading"><div><div class="eyebrow">01 / THE TREE ATELIER</div><h1>把投入，慢慢养成一棵树。</h1><p>同一段专注，五种生长的样子。选择风格，观察成长与缺水。</p></div><span class="capsule">原创树形 · 5 种风格 · 5 个成长阶段</span></div>
+<div class="workspace"><aside class="style-list"><div class="small-title">视觉方向 / STYLE</div><div id="style-options" style="display:contents"></div><p class="style-foot">先比较轮廓和情绪，<br>再决定最终美术方向。<br><br>山丘、软木为 2.5D 概念，<br>不是可旋转的 3D 模型。</p></aside><div class="scene"><span class="scene-label" id="scene-label">INK / HAND-DRAWN</span><span class="scene-meta">成长与水分可独立查看</span><div id="tree-art" class="tree-art" role="img" aria-label="手绘风格小树"></div><div class="scene-copy"><h2 id="tree-title">墨叶</h2><p id="tree-description"></p></div></div><aside class="inspector"><div class="small-title">生长观察 / GROWTH</div><div class="growth-block"><div class="value-line"><span id="stage-label">小树苗</span><strong id="round-label">0 / 16 轮</strong></div><div class="progress-track" role="progressbar" aria-label="成长进度" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0" id="growth-progress"><div class="progress-fill" id="growth-fill"></div></div><p class="micro">演示：每 4 轮成长一阶段。<br>历史成长不会因中断而倒退。</p></div><div class="divider"></div><div class="health-block"><div class="value-line"><span><i class="health-dot"></i>水分状态</span><strong id="health-label">饱满 · 100</strong></div><input type="range" id="health" min="0" max="100" value="100" aria-label="水分值"><div class="health-presets"><button data-health="100" aria-pressed="true">饱满</button><button data-health="55" aria-pressed="false">缺水</button><button data-health="15" aria-pressed="false">萎蔫</button></div><p class="micro">少一点水，不是少一点价值。<br>完成一轮即可开始恢复。</p></div><div class="action-space"><button class="primary" id="water">完成本轮 · 浇一次水</button><button class="secondary" id="interrupt">模拟中断 · 少量缺水</button><div class="notice" id="notice" role="status" aria-live="polite">这是可操作的设计演示，不记录真实工作。</div></div><div class="inspector-end"><div class="timer"><span class="timer-value" id="timer-value">25:00</span><button id="timer-toggle">开始计时</button></div><div style="display:flex;justify-content:space-between"><button class="text-button" id="reset">重新种植</button><button class="text-button" id="export-tree">导出这棵树 ↗</button></div></div></aside></div>
+<div class="below"><div><div class="timeline-heading"><h3>一棵树的五个阶段</h3><span>点击阶段预览 · 可随时切换水分</span></div><div id="stage-strip" class="stage-strip"></div></div><div class="direction-note"><h3 id="direction-title">推荐方向 · 墨叶</h3><p id="direction-note"></p></div></div><details class="compare-board" open><summary>同阶段 · 五种风格对照（点击选择）</summary><div class="compare-grid" id="style-compare"></div></details><div class="footer-line"><span>设计原则：不离线衰减 · 不永久枯死 · 不把思考判作分心</span><span>工作名，未做商标核验 · 所有计数均为演示</span></div></section>
+<section id="research" class="panel" role="tabpanel" aria-labelledby="tab-research" hidden><div class="section-heading"><div><div class="eyebrow">02 / PRODUCT LANDSCAPE</div><h1>番茄钟，已经走到哪里。</h1><p>代表性样本，而非全市场穷举。官网与商店资料为依据，不把移动端功能外推到 Mac。</p></div><span class="capsule" id="sample-badge"></span></div><div class="research-intro"><p>把功能拆成“计时、工作组织、反馈、陪伴、约束”来比较。竞品有，不等于我们也要做。游戏化产品是机制参考，不默认都能在 macOS 使用。</p></div><div class="research-tools"><button class="filter" data-filter="all" aria-pressed="true">全部样本</button><button class="filter" data-filter="mac" aria-pressed="false">已证实支持 Mac</button><button class="filter" data-filter="game" aria-pressed="false">游戏化参考</button><input type="search" id="search-products" aria-label="搜索产品与功能" placeholder="搜索产品或功能"></div><div class="table-scroll"><table><thead><tr><th>产品</th><th>体验定位</th><th>MAC 资料状态</th><th>已核验的功能</th></tr></thead><tbody id="product-rows"></tbody></table></div><p class="research-count" id="research-count"></p><div class="synthesis"><div><h2>功能归纳</h2><div id="feature-summary"></div></div><aside class="positioning"><div class="eyebrow">OUR PRODUCT POSITION</div><h2>不是再做一套任务管理器。</h2><p>推荐保留计时、休息、轻量记录，把体验重心放在<strong>同一棵树跨轮成长</strong>与可恢复的视觉反馈。</p><p>“种树”本身不是新的品类。我们需要验证的是：长期陪伴、温和中断、桌面工作场景能否形成足够鲜明的体验，而不是宣称无人做过。</p><p>暂不加入排行、抽卡、每日续命或复杂经营。环境音、任务标签、树种收藏列入后续验证。</p></aside></div></section>
+<section id="rules" class="panel" role="tabpanel" aria-labelledby="tab-rules" hidden><div class="section-heading"><div><div class="eyebrow">03 / EXPERIENCE PRINCIPLES</div><h1>树是陪伴，不是监督员。</h1><p>以下是产品提案，不是市场事实或已经验证的用户结论。</p></div><span class="capsule">成长不回退 · 中断可恢复</span></div><p class="principle">专注让它生长，休息让你恢复。<br>没有打开产品的日子，不应该欠下一笔债。</p><div class="rule-layout"><div class="rule-column"><h2>一个完整循环</h2><div class="rule-step"><span>01</span><div><h3>种下一株小树苗</h3><p>选择喜欢的树，可选写下一行本轮目标。不要求提前建立任务清单。</p></div></div><div class="rule-step"><span>02</span><div><h3>开始专注，树静静陪着</h3><p>计时清楚、动作克制。不持续弹窗，不要求盯屏，不把阅读或思考判成分心。</p></div></div><div class="rule-step"><span>03</span><div><h3>完成，浇一次水</h3><p>短暂舒展动画和明确完成反馈。到了结束时间，就应记为完成，不要求额外点击才能算数。</p></div></div><div class="rule-step"><span>04</span><div><h3>休息，再回来继续</h3><p>短休与长休明确可见。可以跳过但不奖励跳过，不鼓励过劳。</p></div></div><div class="rule-step"><span>05</span><div><h3>成熟，留下这段投入</h3><p>成熟树可以保留或移入林地，再种新树。树不会因收获突然消失。</p></div></div></div><div class="rule-column"><h2>中断与缺水</h2><div class="rule-step"><span>↳</span><div><h3>中断不等于白干</h3><p>主动结束不获得本轮成长，但不扣已获得的成长。轻量缺水反馈由用户选择，不默认监控。</p></div></div><div class="rule-step"><span>↳</span><div><h3>没有离线衰减</h3><p>周末、睡觉、休假和不使用产品，树都停在原处。回来时看到的是欢迎，而不是枯死。</p></div></div><div class="rule-step"><span>↳</span><div><h3>恢复不设置惩罚倍率</h3><p>低水分时完成一轮依旧获得完整成长。不能越枯萎越难恢复，不做付费复活。</p></div></div><div class="rule-step"><span>↳</span><div><h3>状态明确，允许暂停</h3><p>准备、专注、暂停、休息分别表达。恢复或结束都能回到可开始的状态，不留卡住的流程。</p></div></div><div class="rule-step"><span>↳</span><div><h3>计数诚实</h3><p>忘记开启不惩罚，也不补造完成记录。历史记录有效完成和实际投入，不评价产出质量。</p></div></div></div></div><div class="scope-columns"><div><h3>第一版必须有</h3><ul><li>可调番茄时长、短休与长休、开始/暂停/结束</li><li>一轮一次浇水、多轮养成、可恢复缺水状态</li><li>成熟树收藏、轻量历史、静音与减少动效</li><li>适合桌面工作的轻量入口与低打扰提示</li></ul></div><div><h3>留给后续验证</h3><ul><li>本轮任务标签、环境音、更多树种</li><li>林地布局与成长回顾</li><li>用户主动选择的严格模式</li><li>成长目标与节奏，目前演示阈值不是正式参数</li></ul></div></div></section>
+<section id="references" class="panel" role="tabpanel" aria-labelledby="tab-references" hidden><div class="section-heading"><div><div class="eyebrow">04 / VISUAL RESEARCH & SOURCES</div><h1>借鉴方法，不搬运树。</h1><p>游戏与美术素材用于研究轮廓、体块、明暗和成长节奏。所有展示树均为原创。</p></div><span class="capsule">资料检索：2026-12-18</span></div><div class="ref-grid"><div class="sources-section"><h2>2D：阶段、轮廓与分层</h2><div id="refs-2d"></div></div><div class="sources-section"><h2>3D：体块、光照与材质</h2><div id="refs-3d"></div></div></div><div class="source-collection sources-section"><h2>可核验来源</h2><p class="micro">功能依据是检索时可取得的官网与商店说明，不等于逐项实机体验。未证实的能力明确保留空白；订阅/付费版本可能有差异，本轮不讨论价格。</p><div id="source-list"></div></div></section>
+</main>
+<script>
+window.__errors=[];window.addEventListener('error',e=>window.__errors.push(e.message));
+/* Original Tree Studio illustrations. No assets, fonts, libraries or network requests.
+ * Browser API: window.Tree2D.render('ink' | 'pixel' | 'paper', stage, health)
+ * stage: 0..4; health: 0..100. Inputs are clamped; unknown styles use ink.
+ * All trees share a 600 x 520 canvas and the root anchor (300, 432).
+ * Growth changes topology as well as scale. Low health remains living sage-green.
+ * Pure geometry is deterministic; SVGs have no document IDs, so many can coexist.
+ */
+(function (root) {
+  'use strict';
+  const W = 600, H = 520, GROUND = 432;
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+  const f = n => Number(n.toFixed(2));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const mix = (a, b, t) => {
+    const channels = s => s.match(/[a-f\d]{2}/gi).map(v => parseInt(v, 16));
+    return '#' + channels(a).map((v, i) => Math.round(lerp(v, channels(b)[i], t)).toString(16).padStart(2, '0')).join('');
+  };
+  function rng(seed) {
+    let n = seed >>> 0;
+    return () => {
+      n += 0x6D2B79F5;
+      let t = Math.imul(n ^ n >>> 15, 1 | n);
+      t ^= t + Math.imul(t ^ t >>> 7, 61 | t);
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  const path = (d, fill, extra = '') => `<path d="${d}" fill="${fill}" ${extra}/>`;
+  const line = (d, color, width, extra = '') => path(d, 'none', `stroke="${color}" stroke-width="${f(width)}" stroke-linecap="round" stroke-linejoin="round" ${extra}`);
+  const ellipse = (x, y, rx, ry, color, extra = '') => `<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(rx)}" ry="${f(ry)}" fill="${color}" ${extra}/>`;
+  const rect = (x, y, w, h, color) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${color}"/>`;
+
+  // A closed interpolated contour: uneven lobes, never a stack of perfect circles.
+  function contour(cx, cy, rx, ry, seed, cutPaper) {
+    const random = rng(seed), points = [], n = cutPaper ? 18 : 25;
+    const phase = random() * 6;
+    for (let i = 0; i < n; i++) {
+      const a = Math.PI * 2 * i / n;
+      const r = cutPaper
+        ? 1 + .095 * Math.sin(3 * a + phase) + .065 * Math.cos(5 * a - phase)
+        : 1 + .09 * Math.sin(5 * a + phase) + .045 * Math.sin(9 * a) + (random() - .5) * .09;
+      points.push([cx + Math.cos(a) * rx * r, cy + Math.sin(a) * ry * r]);
+    }
+    let d = `M${f(points[0][0])} ${f(points[0][1])}`;
+    for (let i = 0; i < n; i++) {
+      const p0 = points[(i + n - 1) % n], p1 = points[i], p2 = points[(i + 1) % n], p3 = points[(i + 2) % n];
+      d += `C${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)} ${f(p2[0])} ${f(p2[1])}`;
+    }
+    return d + 'Z';
+  }
+  function leaf(x, y, length, width, angle, color, ink, veinColor) {
+    const d = `M0 0C${f(length * .15)} ${f(-width)} ${f(length * .78)} ${f(-width * .72)} ${f(length)} 0C${f(length * .72)} ${f(width * .7)} ${f(length * .19)} ${f(width * .82)} 0 0Z`;
+    return `<g data-leaf="1" transform="translate(${f(x)} ${f(y)}) rotate(${f(angle)})">` +
+      path(d, color, ink ? 'fill-opacity=".86"' : '') +
+      (veinColor ? line(`M2 0Q${f(length * .5)} -1 ${f(length * .89)} 0`, veinColor, ink ? .65 : .8, 'opacity=".4"') : '') + '</g>';
+  }
+  const inkCrowns = [[], [],
+    [[275, 285, 39, 32], [325, 266, 37, 35], [299, 246, 29, 25]],
+    [[215, 263, 52, 43], [366, 246, 65, 44], [282, 214, 53, 46], [326, 187, 38, 29], [299, 285, 63, 34]],
+    [[186, 246, 57, 44], [415, 226, 59, 45], [225, 197, 58, 49], [365, 166, 64, 51], [293, 159, 64, 47], [338, 229, 71, 52], [267, 252, 59, 45], [309, 282, 72, 34]]
+  ];
+  // x0,y0: branch junction; x1,y1: branch tip; w: starting thickness.
+  const inkBranches = [[],
+    [[300, 376, 277, 333, 2.5], [300, 350, 326, 314, 2.1]],
+    [[300, 375, 269, 279, 6], [300, 342, 332, 261, 5], [298, 303, 295, 239, 3]],
+    [[300, 380, 216, 255, 11], [300, 339, 370, 236, 9], [287, 289, 278, 207, 6], [312, 254, 329, 177, 4], [249, 298, 203, 273, 3]],
+    [[300, 383, 180, 235, 15], [300, 343, 415, 214, 13], [279, 303, 222, 185, 11], [318, 283, 365, 151, 9], [286, 262, 287, 142, 7], [246, 283, 188, 213, 5], [353, 294, 409, 258, 5], [333, 232, 319, 194, 4], [266, 336, 236, 278, 5]]
+  ];
+  function ink(stage, h) {
+    const t = h / 100, droop = 1 - t, random = rng(1901 + stage * 53);
+    const c = {
+      dark: mix('#65766c', '#284f40', t), mid: mix('#839388', '#52795a', t),
+      light: mix('#a6b5a5', '#97b185', t), mist: mix('#c2cdc0', '#b9ccb0', t),
+      bark: '#635e4c', pen: '#454d40'
+    };
+    let out = '<g data-medium="ink">';
+    out += ellipse(300, 438, [48, 63, 80, 100, 112][stage], 9, '#6b7662', 'opacity=".08"');
+    out += path('M181 432Q244 425 302 430T422 431Q361 440 300 437T181 432Z', '#a3ad91', 'opacity=".12"');
+    out += line('M186 432Q241 429 287 432M312 432Q366 430 414 432', '#838c74', 1, 'opacity=".48"');
+    const top = [360, 300, 241, 177, 139][stage];
+    if (stage === 0) {
+      out += line(`M300 432Q304 404 299 383Q296 372 ${f(299 + droop * 8)} ${f(top + droop * 7)}`, c.pen, 2.1);
+      out += leaf(300, 391, 29, 10, -146 + droop * -28, c.mid, true, c.pen);
+      out += leaf(298, 378, 33, 11, -26 + droop * 63, c.light, true, c.pen);
+      if (t > .4) out += leaf(300, 370, 21, 7, -83, c.mid, true, c.pen);
+    } else {
+      const width = [0, 4, 10, 20, 29][stage];
+      const trunk = `M${300 - width * .62} 432C${303 - width * .5} 388 ${288 - width * .45} 329 298 ${f(top + 44)}Q${f(301 + width * .2)} ${top} ${f(306 + droop * 6)} ${top}C298 ${f(top + 91)} 305 371 ${f(300 + width * .54)} 432Q302 437 ${f(300 - width * .62)} 432Z`;
+      out += path(trunk, c.bark, 'fill-opacity=".88"');
+      inkBranches[stage].forEach((b, i) => {
+        const [x0, y0, x1, y1, w] = b, yy = y1 + droop * (i % 2 ? 23 : 30);
+        const bend = x0 + (x1 - x0) * .3;
+        const d = `M${x0} ${y0}Q${f(bend)} ${f(y0 - (y0 - yy) * .13)} ${x1} ${f(yy)}`;
+        out += line(d, c.bark, w, 'opacity=".88"');
+        out += line(`M${f(x0 - 1)} ${f(y0 - 2)}Q${f(bend - 2)} ${f(y0 - (y0 - yy) * .2)} ${f(x1 - 1)} ${f(yy - 1)}`, '#c5be9e', Math.max(.6, w * .18), 'opacity=".35"');
+        if (stage > 1) {
+          const sign = x1 < 300 ? -1 : 1;
+          out += line(`M${f(lerp(x0, x1, .76))} ${f(lerp(y0, yy, .69))}q${sign * 15} ${f(-20 + droop * 11)} ${sign * 25} ${f(-32 + droop * 23)}`, c.bark, Math.max(1, w * .22), 'opacity=".78"');
+        }
+      });
+      out += line(`M298 427Q305 376 299 336M297 314Q296 283 300 ${top + 14}`, '#d6cead', stage === 1 ? .6 : 1.4, 'opacity=".4"');
+      if (stage > 1) {
+        out += line('M294 427Q284 432 274 435M308 428Q318 432 328 435', c.bark, 2.2, 'opacity=".7"');
+        for (let i = 0; i < stage * 3; i++) {
+          const y = 344 + random() * 74, x = 295 + random() * 7;
+          out += line(`M${f(x)} ${f(y)}l${f(random() * 2 - 1)} ${f(4 + random() * 10)}`, c.pen, .6, 'opacity=".35"');
+        }
+      }
+      if (stage === 1) {
+        const leaves = [[277, 338, 34, -149], [280, 346, 25, -190], [325, 321, 32, -27], [302, 310, 27, -103], [303, 341, 29, -43], [302, 365, 24, -150]];
+        leaves.slice(0, Math.round(4 + t * 2)).forEach(([x, y, l, a], i) => {
+          out += leaf(x, y + droop * 11, l, l * .3, a + droop * (x < 300 ? -35 : 45), i % 2 ? c.light : c.mid, true, c.pen);
+        });
+      }
+    }
+    out += '<g data-layer="foliage">';
+    inkCrowns[stage].forEach(([x, y, rx, ry], i) => {
+      const size = .76 + .24 * t, yy = y + droop * (11 + i % 3 * 5), seed = stage * 301 + i * 37;
+      out += path(contour(x, yy, rx * size, ry * size, seed, false), i % 3 === 1 ? c.light : c.mid, 'fill-opacity=".3"');
+      out += path(contour(x - 3, yy - 3, rx * size * .94, ry * size * .91, seed + 9, false), c.light, 'fill-opacity=".22"');
+      const count = Math.round((stage === 2 ? 34 : 51) * (.5 + .5 * t));
+      for (let j = 0; j < count; j++) {
+        const a = random() * Math.PI * 2, radius = Math.sqrt(random()) * .95;
+        const px = x + Math.cos(a) * rx * size * radius, py = yy + Math.sin(a) * ry * size * radius;
+        const l = 8 + random() * (stage === 2 ? 8 : 13);
+        const color = py < yy - ry * .18 ? (j % 3 ? c.light : c.mist) : (j % 3 ? c.mid : c.dark);
+        out += leaf(px, py, l, l * (.25 + random() * .2), -145 + random() * 245 + droop * 55, color, true, j % 9 === 0 ? c.pen : null);
+        if (j % 4 === 0) out += line(`M${f(px - 4)} ${f(py + 4)}q3 -3 7 -1`, c.dark, .75, 'opacity=".3"');
+      }
+      // Broken contour accents and isolated pigment granules, not a filter.
+      for (let j = 0; j < 6; j++) {
+        const a = j * 1.03 + .12, px = x + Math.cos(a) * rx * size, py = yy + Math.sin(a) * ry * size;
+        out += line(`M${f(px)} ${f(py)}q${f(4 * Math.sin(a))} -3 ${f(7 * Math.sin(a))} -1`, c.dark, .8, 'opacity=".36"');
+        out += ellipse(px + 3, py - 4, .7 + random(), .6 + random(), c.mid, 'opacity=".36"');
+      }
+    });
+    out += '</g>';
+    out += line('M251 433q-5 -9 -9 -9M343 433q4 -8 10 -10', c.mid, .8, 'opacity=".4"');
+    return out + '</g>';
+  }
+
+  const paperCrowns = [[], [],
+    [[278, 281, 44, 35], [326, 259, 44, 39], [300, 238, 33, 31]],
+    [[218, 260, 53, 45], [362, 244, 63, 48], [275, 212, 58, 49], [326, 188, 46, 36], [297, 278, 63, 32]],
+    [[197, 240, 69, 57], [400, 220, 67, 60], [252, 187, 77, 60], [344, 170, 79, 58], [317, 250, 82, 56], [247, 268, 52, 36], [365, 272, 49, 34]]
+  ];
+  const paperBranches = [[],
+    [[300, 367, 272, 331, 3], [301, 344, 327, 313, 2.4]],
+    [[298, 363, 271, 277, 8], [302, 330, 331, 254, 7]],
+    [[299, 373, 213, 254, 13], [302, 343, 370, 237, 11], [290, 294, 268, 203, 8], [308, 263, 331, 184, 6]],
+    [[299, 378, 194, 232, 19], [301, 350, 405, 211, 17], [279, 299, 248, 179, 12], [321, 278, 349, 153, 11], [262, 281, 212, 253, 8], [346, 277, 385, 252, 7], [301, 242, 302, 177, 7]]
+  ];
+  function paper(stage, h) {
+    const t = h / 100, droop = 1 - t;
+    const c = {
+      back: mix('#788c80', '#365c4e', t), mid: mix('#91a397', '#658671', t),
+      front: mix('#adbdad', '#91ad83', t), top: mix('#c4d0bd', '#bbcea2', t),
+      edge: mix('#5e7368', '#254c3e', t), bark: '#88765c', barkLight: '#b8a381'
+    };
+    let out = '<g data-medium="paper">';
+    out += path('M176 434Q207 424 269 429Q327 421 382 429L426 436Q356 445 300 442Q231 445 176 434Z', '#d0d6bf');
+    out += path('M204 434Q274 424 333 432Q369 426 402 435Q340 440 276 438Z', '#b4c3a2');
+    out += path('M222 435Q281 433 304 435T373 435Q303 443 222 435Z', '#8da187', 'opacity=".2"');
+    const top = [366, 302, 235, 179, 146][stage], width = [2.2, 5, 12, 22, 32][stage];
+    if (stage === 0) {
+      out += path(`M298 433Q302 401 298 380Q296 370 ${f(301 + droop * 6)} ${f(top + droop * 6)}L${f(303 + droop * 6)} ${f(top + droop * 6)}Q300 389 302 408L302 433Z`, c.back);
+      out += leaf(300, 392, 33, 12, -146 - droop * 28, c.mid, false, c.edge);
+      out += leaf(300, 379, 35, 12, -32 + droop * 68, c.front, false, c.edge);
+      if (t > .48) out += leaf(300, 372, 24, 8, -90, c.top, false, c.edge);
+    } else {
+      // Folded trunk with an angular foot distinguishes paper from brushwork.
+      out += path(`M${300 - width * .64} 433L${300 - width * .34} 370L${300 - width * .5} 319L${f(300 - width * .2)} ${top + 30}L305 ${top}L308 ${top + 3}L${f(302 + width * .14)} 324L${f(303 + width * .25)} 373L${f(300 + width * .6)} 433L${f(300 + width * .98)} 436L${f(300 - width * .98)} 436Z`, c.bark);
+      out += path(`M300 433L301 374L296 316L302 ${top + 26}L305 ${top}L304 322L307 375L${f(300 + width * .6)} 433Z`, c.barkLight);
+      paperBranches[stage].forEach(([x0, y0, x1, y1, w], i) => {
+        const yy = y1 + droop * (18 + i % 3 * 5), sign = x1 < 300 ? -1 : 1;
+        const d = `M${f(x0 - w * .45)} ${y0}Q${f(x0 + sign * 17)} ${f(y0 - 28)} ${x1} ${f(yy)}L${f(x1 + sign * 2)} ${f(yy + 2)}Q${f(x0 + sign * 29)} ${f(y0 - 22)} ${f(x0 + w * .45)} ${y0}Z`;
+        out += path(d, c.bark);
+        out += line(`M${x0} ${y0}Q${f(x0 + sign * 23)} ${f(y0 - 24)} ${x1} ${f(yy)}`, c.barkLight, Math.max(1, w * .23));
+      });
+      if (stage === 1) {
+        const leaves = [[274, 338, 39, -148], [328, 318, 35, -28], [302, 313, 30, -90], [302, 350, 31, -36], [302, 370, 27, -155], [276, 348, 25, -185]];
+        leaves.slice(0, Math.round(4 + 2 * t)).forEach(([x, y, l, a], i) => {
+          out += leaf(x, y + droop * 9, l, l * .33, a + droop * (x < 300 ? -30 : 50), i % 2 ? c.front : c.mid, false, c.edge);
+        });
+      }
+    }
+    out += '<g data-layer="foliage">';
+    const crowns = paperCrowns[stage];
+    crowns.forEach(([x, y, rx, ry], i) => {
+      if (i > 4 && t < .3) return;
+      const size = .74 + .26 * t, yy = y + droop * (13 + i % 3 * 5);
+      const d = contour(x, yy, rx * size, ry * size, 5041 + i * 193 + stage, true);
+      const color = [c.back, c.mid, c.front, c.top, c.mid, c.front, c.front][i];
+      out += `<g data-sheet="1">` + path(d, c.edge, 'transform="translate(0 4)" opacity=".16"') + path(d, color);
+      // A separate flat cutout gives a lit face; no gradients or blur.
+      const cap = contour(x - rx * .13, yy - ry * .24, rx * size * .69, ry * size * .52, 7402 + i * 107, true);
+      out += path(cap, [c.mid, c.front, c.top, c.top, c.front, c.top, c.top][i], 'opacity=".68"');
+      // Sparse botanical incisions, intentionally not texture noise.
+      if (i % 2 === 0) {
+        const ax = x - rx * .2, ay = yy + ry * .26;
+        out += line(`M${f(ax)} ${f(ay)}Q${f(x)} ${f(yy)} ${f(x + rx * .25)} ${f(yy - ry * .35)}`, c.edge, 1.15, 'opacity=".23"');
+        out += line(`M${f(x - rx * .03)} ${f(yy + ry * .02)}l${f(-rx * .2)} ${f(-ry * .24)}M${f(x + rx * .1)} ${f(yy - ry * .15)}l${f(rx * .18)} ${f(-ry * .02)}`, c.edge, .9, 'opacity=".2"');
+      }
+      out += '</g>';
+    });
+    // Individual tip leaves grow in number; droop stays visible even in the paper style.
+    const tips = stage < 2 ? [] : stage === 2
+      ? [[258, 298, -150], [338, 282, 28], [304, 215, -81]]
+      : stage === 3 ? [[194, 278, -160], [382, 266, 18], [307, 173, -99], [343, 289, 32], [246, 231, -149]]
+        : [[151, 257, -168], [440, 238, 8], [274, 128, -108], [370, 130, -25], [416, 276, 32], [211, 289, -171], [314, 303, 55]];
+    tips.slice(0, Math.max(2, Math.round(tips.length * (.5 + .5 * t)))).forEach(([x, y, a], i) => {
+      out += leaf(x, y + droop * 20, 18 + i % 3 * 4, 7, a + droop * (x < 300 ? -38 : 54), i % 2 ? c.mid : c.front, false, c.edge);
+    });
+    out += '</g>';
+    out += path('M247 433L240 426L242 433Z M353 434L360 426L357 434Z', c.mid);
+    return out + '</g>';
+  }
+
+  const pixelCrowns = [[], [],
+    [[276, 282, 36, 30], [324, 258, 42, 36], [300, 240, 30, 24]],
+    [[222, 258, 60, 48], [366, 240, 66, 48], [276, 204, 60, 48], [324, 180, 42, 36], [300, 282, 66, 30]],
+    [[198, 234, 78, 66], [402, 216, 72, 66], [252, 174, 78, 60], [336, 162, 78, 54], [312, 252, 108, 54], [234, 270, 54, 36]]
+  ];
+  const pixelBranches = [[],
+    [[300, 366, 276, 336, 3], [300, 342, 324, 312, 3]],
+    [[300, 366, 270, 276, 8], [300, 330, 330, 252, 7]],
+    [[300, 378, 216, 252, 14], [300, 348, 372, 234, 12], [288, 294, 270, 198, 8], [312, 264, 330, 174, 6]],
+    [[300, 384, 192, 228, 20], [300, 354, 408, 204, 18], [276, 300, 246, 162, 12], [324, 282, 348, 144, 10], [252, 276, 204, 246, 8], [348, 276, 390, 252, 8], [300, 240, 300, 150, 8]]
+  ];
+  function pixel(stage, h) {
+    const t = h / 100, droop = 1 - t, grid = 6;
+    const colors = [
+      mix('#617669', '#284f40', t), mix('#809686', '#527959', t),
+      mix('#a2b29e', '#87a774', t), mix('#c0ccb7', '#b6ce95', t),
+      '#655e49', '#968368', '#bca78a', '#bbc8a6', '#8da185'
+    ];
+    const cells = new Map();
+    const put = (x, y, color) => cells.set(`${x},${y}`, color);
+    const block = (x, y, w, hh, color) => {
+      for (let yy = Math.floor(y / grid); yy < Math.ceil((y + hh) / grid); yy++)
+        for (let xx = Math.floor(x / grid); xx < Math.ceil((x + w) / grid); xx++) put(xx, yy, color);
+    };
+    function rasterStroke(x0, y0, x1, y1, width, color, bend) {
+      const n = Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 2);
+      for (let i = 0; i <= n; i++) {
+        const u = i / n, w = Math.max(3, width * (1 - .72 * u));
+        const x = lerp(x0, x1, u) + Math.sin(u * Math.PI) * bend;
+        const y = lerp(y0, y1, u);
+        block(x - w / 2, y - w / 2, w, w, color);
+      }
+    }
+    // Every visible primitive including soil and roots sits on this same grid.
+    for (let row = 0; row < 3; row++) {
+      const half = [17, 21, 16][row];
+      for (let x = 50 - half; x < 50 + half; x++) put(x, 72 + row, row === 0 ? 7 : 8);
+    }
+    block(270, 432, 66, 6, 8);
+    const top = [366, 300, 234, 174, 144][stage], width = [3, 6, 12, 24, 30][stage];
+    rasterStroke(300, GROUND, 300 + droop * (stage === 0 ? 6 : 0), top + droop * (stage === 0 ? 6 : 0), width, 4, -3);
+    if (stage > 1) {
+      rasterStroke(300, 426, 270 - stage * 3, 438, 7, 4, 0);
+      rasterStroke(306, 426, 330 + stage * 3, 438, 7, 4, 0);
+      rasterStroke(304, 426, 304, 324, width * .33, 5, 0);
+      block(294, 366, 6, 18, 6); block(300, 408, 6, 12, 6);
+    }
+    pixelBranches[stage].forEach(([x0, y0, x1, y1, w], i) => {
+      rasterStroke(x0, y0, x1, y1 + droop * (18 + i % 3 * 6), w, 4, x1 < 300 ? 10 : -10);
+      if (stage > 1) rasterStroke(x0 + 3, y0 - 3, x1, y1 + droop * (18 + i % 3 * 6), Math.max(3, w * .28), 5, x1 < 300 ? 8 : -8);
+    });
+    const outputCells = layer => {
+      let s = `<g data-layer="${layer}">`;
+      // Merge horizontal runs; edges and all coordinates remain integer pixels.
+      const rows = new Map();
+      for (const [key, color] of cells) {
+        const [x, y] = key.split(',').map(Number);
+        if (!rows.has(y)) rows.set(y, []);
+        rows.get(y).push([x, color]);
+      }
+      [...rows.keys()].sort((a, b) => a - b).forEach(y => {
+        const row = rows.get(y).sort((a, b) => a[0] - b[0]);
+        for (let i = 0; i < row.length;) {
+          const start = row[i][0], color = row[i][1];
+          let end = start + 1; i++;
+          while (i < row.length && row[i][0] === end && row[i][1] === color) { end++; i++; }
+          s += rect(start * grid, y * grid, (end - start) * grid, grid, colors[color]);
+        }
+      });
+      return s + '</g>';
+    };
+    let out = '<g data-medium="pixel" shape-rendering="crispEdges">' + outputCells('wood-and-ground');
+    cells.clear();
+    if (stage < 2) {
+      // Hand-placed seedling leaves are stepped silhouettes, not tiny ellipses.
+      const sprigs = stage === 0
+        ? [[294, 390, -1], [300, 378, 1], [300, 366, 1]]
+        : [[276, 336, -1], [324, 318, 1], [300, 312, -1], [300, 348, 1], [300, 372, -1], [282, 348, -1]];
+      const count = stage === 0 ? (t > .4 ? 3 : 2) : Math.round(4 + t * 2);
+      sprigs.slice(0, count).forEach(([x, y, sign], i) => {
+        y += Math.round(droop * 12 / grid) * grid;
+        for (let v = 0; v < 4; v++) {
+          const yy = y + (droop > .5 ? v * grid : -v * grid);
+          const xx = x + sign * v * grid;
+          const ww = [1, 3, 3, 1][v] * grid;
+          block(xx - (sign < 0 ? ww : 0), yy, ww, grid, 1 + i % 2);
+          if (v === 1 || v === 2) block(xx, yy, grid, grid, 3);
+        }
+      });
+    } else {
+      const crowns = pixelCrowns[stage].map(([x, y, rx, ry], i) => [x, y + Math.round(droop * (12 + i % 3 * 6) / grid) * grid, rx * (.8 + .2 * t), ry * (.8 + .2 * t)]);
+      const field = new Map();
+      const random = rng(9337 + stage * 59);
+      for (let gy = 16; gy < 56; gy++) {
+        for (let gx = 18; gx < 81; gx++) {
+          const x = gx * grid + 3, y = gy * grid + 3;
+          let best = 3, owner = 0;
+          crowns.forEach(([cx, cy, rx, ry], i) => {
+            const q = ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2;
+            if (q < best) { best = q; owner = i; }
+          });
+          const ripple = .045 * Math.sin(gx * 1.6 + gy * .7) + .035 * Math.cos(gy * 1.4);
+          if (best > 1 + ripple) continue;
+          // Health changes the number of cells as well as their shades and tip pose.
+          const hole = random() < (.012 + droop * .13) && best < .86;
+          if (hole) continue;
+          const cy = crowns[owner][1], ry = crowns[owner][3];
+          let shade = y < cy - ry * .25 ? 2 : 1;
+          if (y > cy + ry * .34) shade = 0;
+          if ((gx * 11 + gy * 7 + owner * 3) % 23 < 3 && shade > 0) shade++;
+          field.set(`${gx},${gy}`, Math.min(3, shade));
+        }
+      }
+      for (const [key, shade] of field) {
+        const [x, y] = key.split(',').map(Number);
+        const exposed = [[-1, 0], [1, 0], [0, -1], [0, 1]].some(([dx, dy]) => !field.has(`${x + dx},${y + dy}`));
+        put(x, y, exposed ? 0 : shade);
+      }
+    }
+    out += outputCells('foliage');
+    return out + '</g>';
+  }
+
+  function render(style, stage, health) {
+    const s = Number(stage), hh = Number(health);
+    stage = Number.isFinite(s) ? Math.round(clamp(s, 0, 4)) : 0;
+    health = Number.isFinite(hh) ? clamp(hh, 0, 100) : 100;
+    style = ['ink', 'pixel', 'paper'].includes(style) ? style : 'ink';
+    const body = { ink, pixel, paper }[style](stage, health);
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${style} tree, growth stage ${stage + 1}, health ${f(health)} percent" data-style="${style}" data-stage="${stage}" data-health="${f(health)}">${body}</svg>`;
+  }
+  root.Tree2D = Object.freeze({ render });
+})(typeof window !== 'undefined' ? window : globalThis);
+
+/*
+ * Tree Studio — original 2.5D SVG visual concepts, NOT real 3D meshes.
+ * No packages, network requests, downloaded art, canvas, WebGL or UI text.
+ * API: window.Tree3D.render('poly' | 'clay', integer stage 0..4, health 0..100).
+ * Growth stages: cotyledon seedling, sapling, young tree, established, mature.
+ * Light: warm upper-left key, cool right/underside shade; ground ~y430.
+ * A mature healthy crown spans ~350 units in the common 600 × 520 viewBox.
+ */
+(function (global) {
+  'use strict';
+  var sequence = 0;
+  var NS = 'http://www.w3.org/2000/svg';
+  function n(value) { return Number(value.toFixed(2)); }
+  function clamp(value, min, max, fallback) {
+    var numeric = Number(value);
+    return Number.isFinite(numeric) ? Math.max(min, Math.min(max, numeric)) : fallback;
+  }
+  function token() {
+    sequence += 1;
+    var random;
+    if (global.crypto && typeof global.crypto.getRandomValues === 'function') {
+      var words = new Uint32Array(3);
+      global.crypto.getRandomValues(words);
+      random = Array.from(words, function (word) { return word.toString(36); }).join('-');
+    } else {
+      random = Math.random().toString(36).slice(2) + '-' + Math.random().toString(36).slice(2);
+    }
+    return 'ts3d-' + random + '-' + sequence.toString(36);
+  }
+  function mix(a, b, ratio) {
+    var ah = parseInt(a.slice(1), 16), bh = parseInt(b.slice(1), 16);
+    return '#' + [16, 8, 0].map(function (shift) {
+      var v = Math.round(((ah >> shift) & 255) * (1 - ratio) + ((bh >> shift) & 255) * ratio);
+      return v.toString(16).padStart(2, '0');
+    }).join('');
+  }
+  function polygon(points, fill, attributes) {
+    return '<polygon points="' + points.map(function (p) { return n(p[0]) + ',' + n(p[1]); }).join(' ') + '" fill="' + fill + '"' + (attributes || '') + '/>';
+  }
+  function path(d, fill, attributes) {
+    return '<path d="' + d + '" fill="' + fill + '"' + (attributes || '') + '/>';
+  }
+  function ellipse(x, y, rx, ry, fill, attributes) {
+    return '<ellipse cx="' + n(x) + '" cy="' + n(y) + '" rx="' + n(rx) + '" ry="' + n(ry) + '" fill="' + fill + '"' + (attributes || '') + '/>';
+  }
+  function linear(id, x1, y1, x2, y2, stops) {
+    return '<linearGradient id="' + id + '" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '">' + stops.map(function (s) {
+      return '<stop offset="' + s[0] + '" stop-color="' + s[1] + '"' + (s.length > 2 ? ' stop-opacity="' + s[2] + '"' : '') + '/>';
+    }).join('') + '</linearGradient>';
+  }
+  function radial(id, stops, cx, cy, radius) {
+    return '<radialGradient id="' + id + '" cx="' + (cx || '28%') + '" cy="' + (cy || '22%') + '" r="' + (radius || '88%') + '">' + stops.map(function (s) {
+      return '<stop offset="' + s[0] + '" stop-color="' + s[1] + '"' + (s.length > 2 ? ' stop-opacity="' + s[2] + '"' : '') + '/>';
+    }).join('') + '</radialGradient>';
+  }
+  // x, y, radiusX, radiusY, light adjustment, optional minimum vitality.
+  // Asymmetric sculpted clusters, not copies of any external asset geometry.
+  var crowns = [
+    [],
+    [[295, 305, 43, 37, 0.02, 0], [321, 326, 31, 29, -0.03, 0.32], [272, 330, 28, 25, 0, 0]],
+    [[276, 236, 54, 48, -0.06, 0], [337, 263, 52, 49, -0.06, 0.30], [240, 280, 48, 43, 0.01, 0], [301, 274, 63, 54, 0.06, 0]],
+    [[253, 186, 64, 58, -0.07, 0.18], [348, 201, 65, 58, -0.07, 0.36], [218, 253, 66, 58, 0.01, 0], [384, 252, 64, 57, -0.04, 0], [295, 177, 67, 62, 0.10, 0], [304, 249, 74, 66, 0.03, 0]],
+    [[235, 164, 73, 66, -0.06, 0.22], [360, 177, 76, 69, -0.10, 0.42], [194, 231, 70, 62, 0.02, 0], [411, 235, 64, 63, -0.07, 0], [299, 139, 85, 78, 0.11, 0], [309, 223, 90, 77, 0.03, 0], [253, 279, 51, 42, -0.04, 0.62]]
+  ];
+  var perimeter = [[-0.95, -0.30], [-0.66, -0.78], [-0.08, -0.97], [0.59, -0.80], [0.92, -0.30], [1, 0.28], [0.63, 0.84], [0.07, 0.97], [-0.60, 0.76], [-1, 0.24]];
+  var interior = [[-0.41, -0.31], [0.30, -0.40], [0.49, 0.23], [-0.17, 0.52]];
+  var facets = [
+    [[0, 1, 10], 0.70], [[1, 2, 11, 10], 0.99], [[2, 3, 11], 0.90],
+    [[3, 4, 12, 11], 0.57], [[4, 5, 12], 0.33], [[5, 6, 12], 0.20],
+    [[6, 7, 13, 12], 0.13], [[7, 8, 13], 0.28], [[8, 9, 10, 13], 0.48],
+    [[9, 0, 10], 0.66], [[10, 11, 13], 0.77], [[11, 12, 13], 0.51]
+  ];
+  function polyVolume(x, y, rx, ry, vitality, adjustment, index) {
+    var points = perimeter.concat(interior).map(function (p) { return [x + p[0] * rx, y + p[1] * ry]; });
+    var shade = mix('#66746b', '#24583e', vitality);
+    var light = mix('#b2bda1', '#c1db87', vitality);
+    var body = '<g data-leaf-volume="' + index + '" data-material="faceted">';
+    facets.forEach(function (f) {
+      var fill = mix(shade, light, Math.max(0.05, Math.min(1, f[1] + adjustment)));
+      body += polygon(f[0].map(function (i) { return points[i]; }), fill, ' stroke="' + fill + '" stroke-width="0.7" stroke-linejoin="round"');
+    });
+    // A few luminous shared edges imply a hard surface without wireframe noise.
+    body += path('M' + n(points[1][0]) + ' ' + n(points[1][1]) + 'L' + n(points[2][0]) + ' ' + n(points[2][1]) + 'L' + n(points[3][0]) + ' ' + n(points[3][1]), 'none', ' stroke="' + light + '" stroke-width="1.1" opacity="0.56"');
+    return body + '</g>';
+  }
+  function clayVolume(x, y, rx, ry, vitality, adjustment, index, prefix, defs) {
+    var mid = mix('#929f8c', '#77a66c', vitality);
+    var light = mix('#c2c9b0', '#c5d7a0', vitality);
+    var shade = mix('#5e736b', '#3e7660', vitality);
+    if (adjustment > 0) { mid = mix(mid, light, adjustment * 1.25); }
+    if (adjustment < 0) { mid = mix(mid, shade, -adjustment * 1.4); }
+    var id = prefix + '-leaf-' + index;
+    defs.push(radial(id, [['0%', light], ['34%', mid], ['72%', mid], ['100%', shade]], '25%', '18%', '88%'));
+    // Hand-shaped Bézier form; the uneven shoulders avoid an emoji-like circle.
+    var shape = 'M-0.96 0.20 C-1.10 -0.16 -0.83 -0.62 -0.52 -0.70 C-0.47 -1.01 0.09 -1.06 0.35 -0.88 C0.73 -0.94 0.98 -0.56 0.92 -0.22 C1.11 0.08 0.95 0.59 0.63 0.69 C0.38 1.00 -0.12 1.03 -0.38 0.81 C-0.77 0.86 -1.01 0.58 -0.96 0.20Z';
+    var body = '<g data-leaf-volume="' + index + '" data-material="soft-clay" transform="translate(' + n(x) + ' ' + n(y) + ') scale(' + n(rx) + ' ' + n(ry) + ')">';
+    body += path(shape, 'url(#' + id + ')');
+    // Broad diffuse upper contour and a tiny indentation; never a glossy glint.
+    body += path('M-0.81 -0.40 C-0.73 -0.57 -0.61 -0.64 -0.51 -0.66 M-0.42 -0.82 C-0.22 -0.96 0.02 -0.98 0.21 -0.89', 'none', ' stroke="' + light + '" stroke-width="0.022" opacity="0.43" stroke-linecap="round"');
+    body += path('M0.62 0.69 C0.45 0.81 0.22 0.85 0.07 0.84', 'none', ' stroke="' + shade + '" stroke-width="0.018" opacity="0.16" stroke-linecap="round"');
+    return body + '</g>';
+  }
+  function polyGround(prefix, vitality) {
+    var grassLight = mix('#aeb69b', '#bbc787', vitality);
+    var grassDark = mix('#7e8d7c', '#789568', vitality);
+    var out = '<g data-ground="floating-land" data-ground-y="430">';
+    out += ellipse(307, 488, 137, 15, '#30473b', ' opacity="0.13" filter="url(#' + prefix + '-blur)"');
+    out += polygon([[131, 424], [184, 411], [293, 408], [417, 407], [473, 431], [444, 464], [366, 493], [258, 491], [164, 465]], '#8d6850');
+    out += polygon([[131, 424], [203, 451], [269, 467], [258, 491], [164, 465]], '#b18c66');
+    out += polygon([[203, 451], [331, 464], [366, 493], [258, 491], [269, 467]], '#a07a58');
+    out += polygon([[331, 464], [434, 451], [473, 431], [444, 464], [366, 493]], '#72543f');
+    out += polygon([[131, 424], [174, 400], [283, 387], [413, 398], [473, 431], [434, 451], [331, 464], [203, 451]], grassLight);
+    out += polygon([[131, 424], [174, 400], [282, 414], [203, 451]], mix(grassLight, '#dce1ba', 0.27));
+    out += polygon([[174, 400], [283, 387], [413, 398], [356, 423], [282, 414]], mix(grassLight, '#cdd6a1', 0.32));
+    out += polygon([[282, 414], [356, 423], [434, 451], [331, 464], [203, 451]], grassDark);
+    out += polygon([[356, 423], [413, 398], [473, 431], [434, 451]], mix(grassDark, '#627f61', 0.35));
+    out += ellipse(321, 434, 48, 11, '#345741', ' opacity="0.17"');
+    // Small purposeful stones and grass keep the land legible as a diorama.
+    out += polygon([[387, 432], [396, 416], [415, 421], [425, 437], [407, 444]], '#aeb6a1');
+    out += polygon([[387, 432], [396, 416], [407, 428], [407, 444]], '#d1d6bc');
+    out += polygon([[396, 416], [415, 421], [407, 428]], '#e4e6cf');
+    out += polygon([[190, 432], [195, 418], [203, 424], [208, 435]], '#a9bda0');
+    out += path('M227 410L222 401L225 417 M232 416L238 408L235 421 M364 447L362 438L368 449 M370 447L376 441', 'none', ' stroke="' + grassDark + '" stroke-width="2.8" stroke-linecap="square"');
+    out += path('M180 461L203 469 M310 481L333 479', 'none', ' stroke="#d1ab78" stroke-width="2" opacity="0.5"');
+    return out + '</g>';
+  }
+  function clayGround(prefix, defs) {
+    defs.push(linear(prefix + '-pot', '0%', '0%', '100%', '32%', [['0%', '#e3b093'], ['28%', '#d59a7c'], ['64%', '#c2866a'], ['100%', '#93654f']]));
+    defs.push(radial(prefix + '-lip', [['0%', '#f3c7a4'], ['56%', '#e2ae8c'], ['100%', '#ba8468']], '23%', '13%', '101%'));
+    defs.push(linear(prefix + '-soil', '0%', '0%', '25%', '100%', [['0%', '#8e775a'], ['100%', '#b09c74']]));
+    var out = '<g data-ground="terracotta-pot" data-ground-y="430">';
+    out += ellipse(307, 497, 111, 12, '#654a3b', ' opacity="0.14" filter="url(#' + prefix + '-blur)"');
+    out += path('M198 422 C201 451 210 475 226 482 C268 504 340 503 378 483 C395 474 402 450 402 422Z', 'url(#' + prefix + '-pot)');
+    out += ellipse(300, 423, 106, 30, 'url(#' + prefix + '-lip)');
+    out += ellipse(300, 422, 91, 22, '#8f7159');
+    out += ellipse(300, 425, 87, 19, 'url(#' + prefix + '-soil)');
+    out += path('M195 423 C194 440 236 455 301 455 C361 455 406 441 405 423 C397 437 351 447 300 447 C247 447 205 437 195 423Z', 'url(#' + prefix + '-lip)');
+    out += path('M212 451 C216 465 226 476 241 480', 'none', ' stroke="#efc0a0" stroke-width="3.8" stroke-linecap="round" opacity="0.37"');
+    out += path('M254 489 C288 497 335 496 365 485', 'none', ' stroke="#885e4b" stroke-width="1.3" opacity="0.22"');
+    out += ellipse(319, 431, 32, 7, '#635440', ' opacity="0.16"');
+    out += ellipse(250, 425, 10, 5, '#c5b89a', ' transform="rotate(-12 250 425)"');
+    out += ellipse(249, 423, 7, 2.4, '#ddd1b4');
+    out += ellipse(362, 428, 12, 5.5, '#bfb69c', ' transform="rotate(13 362 428)"');
+    out += ellipse(360, 426, 8, 2.5, '#ddd5bc');
+    return out + '</g>';
+  }
+  function trunk(style, stage, health, prefix, defs) {
+    var vitality = health / 100;
+    var base = [4, 8, 13, 18, 23][stage] * (style === 'poly' ? 0.78 : 1);
+    var upper = [385, 310, 263, 223, 189][stage];
+    var bend = (1 - vitality) * [6, 9, 13, 15, 17][stage];
+    var brown = mix('#9b8d76', '#b0875b', vitality);
+    var dark = mix('#6c7365', '#75573e', vitality);
+    var lit = mix('#c4b69a', '#d3b079', vitality);
+    defs.push(linear(prefix + '-trunk', '0%', '0%', '100%', '20%', [['0%', lit], ['32%', brown], ['65%', brown], ['100%', dark]]));
+    var out = '<g data-trunk="' + style + '">';
+    if (style === 'poly') {
+      if (stage === 0) {
+        out += polygon([[296, 432], [297, 409], [299 + bend, upper], [304 + bend, upper + 2], [303, 410], [307, 432]], brown);
+        out += polygon([[296, 432], [297, 409], [299 + bend, upper], [301 + bend, upper + 2], [300, 410], [300, 432]], lit);
+        out += polygon([[300, 432], [300, 410], [301 + bend, upper + 2], [304 + bend, upper + 2], [303, 410], [307, 432]], dark);
+      } else {
+        out += polygon([[300 - base * 1.6, 432], [301 - base, 402], [295 - base * 0.65, 351], [295 + bend - base * 0.27, upper], [306 + bend, upper + 4], [306 + base * 0.55, 351], [302 + base, 402], [316 + base * 0.5, 431]], brown);
+        out += polygon([[300 - base * 1.6, 432], [301 - base, 402], [295 - base * 0.65, 351], [295 + bend - base * 0.27, upper], [299 + bend, upper + 3], [301, 351], [300, 405]], lit);
+        out += polygon([[301, 351], [299 + bend, upper + 3], [306 + bend, upper + 4], [306 + base * 0.55, 351], [302 + base, 402], [316 + base * 0.5, 431], [301, 430]], dark);
+      }
+    } else {
+      var main = 'M' + n(300 - base * 1.3) + ' 431 C' + n(301 - base) + ' 412 ' + n(298 - base * 0.7) + ' 365 295 335 C291 293 ' + n(298 + bend - base * 0.24) + ' ' + n(upper + 25) + ' ' + n(299 + bend) + ' ' + upper + ' Q' + n(305 + bend) + ' ' + n(upper - 4) + ' ' + n(308 + bend) + ' ' + n(upper + 7) + ' C306 ' + n(upper + 52) + ' 309 300 ' + n(307 + base * 0.40) + ' 341 C' + n(304 + base) + ' 387 ' + n(301 + base * 0.68) + ' 414 ' + n(314 + base * 0.62) + ' 431 Q301 443 ' + n(300 - base * 1.3) + ' 431Z';
+      // Saplings need their own short silhouette rather than a scaled adult trunk.
+      if (stage < 2) {
+        main = 'M' + n(300 - base) + ' 432 C' + n(299 - base) + ' 414 ' + n(298 - base * 0.5) + ' ' + n(upper + 20) + ' ' + n(299 + bend) + ' ' + upper + ' Q' + n(303 + bend) + ' ' + n(upper - 4) + ' ' + n(306 + bend) + ' ' + n(upper + 2) + ' C305 ' + n(upper + 30) + ' ' + n(302 + base) + ' 412 ' + n(304 + base) + ' 432 Q301 437 ' + n(300 - base) + ' 432Z';
+      }
+      out += path(main, 'url(#' + prefix + '-trunk)');
+    }
+    if (stage > 0) {
+      var branchY = [0, 369, 350, 337, 325][stage];
+      var leftX = [0, 276, 241, 218, 200][stage];
+      var rightX = [0, 328, 347, 380, 402][stage];
+      var leftY = [0, 335, 284, 252, 231][stage] + (1 - vitality) * 18;
+      var rightY = [0, 329, 273, 244, 224][stage] + (1 - vitality) * 22;
+      var width = [0, 4.5, 8, 12, 16][stage] * (style === 'poly' ? 0.72 : 1);
+      if (style === 'clay') {
+        out += path('M300 ' + branchY + ' Q' + n((300 + leftX) / 2 - 8) + ' ' + n(branchY - 13) + ' ' + leftX + ' ' + leftY, 'none', ' stroke="' + brown + '" stroke-width="' + width + '" stroke-linecap="round"');
+        out += path('M303 ' + n(branchY - 15) + ' Q' + n((303 + rightX) / 2 + 12) + ' ' + n(branchY - 21) + ' ' + rightX + ' ' + rightY, 'none', ' stroke="' + dark + '" stroke-width="' + n(width * 0.87) + '" stroke-linecap="round"');
+        out += path('M299 ' + n(branchY - 2) + ' Q' + n((300 + leftX) / 2 - 8) + ' ' + n(branchY - 15) + ' ' + n(leftX + 2) + ' ' + n(leftY + 2), 'none', ' stroke="' + lit + '" stroke-width="' + n(width * 0.21) + '" opacity="0.55" stroke-linecap="round"');
+      } else {
+        out += polygon([[294, branchY + 3], [leftX - 3, leftY + 5], [leftX + 2, leftY - 5], [302, branchY - width]], brown);
+        out += polygon([[294, branchY + 3], [leftX - 3, leftY + 5], [leftX, leftY], [297, branchY - width]], lit);
+        out += polygon([[303, branchY], [rightX + 4, rightY + 4], [rightX - 1, rightY - 7], [304, branchY - width * 1.6]], dark);
+      }
+    }
+    if (stage > 1) {
+      out += path('M302 394 Q299 380 302 370 M307 351L305 342', 'none', ' stroke="' + dark + '" stroke-width="1.6" stroke-linecap="round" opacity="0.38"');
+      if (style === 'clay') { out += path('M289 413 Q285 394 287 379', 'none', ' stroke="' + lit + '" stroke-width="2.3" stroke-linecap="round" opacity="0.40"'); }
+    }
+    return out + '</g>';
+  }
+  function seedling(style, vitality, prefix, defs) {
+    var droop = (1 - vitality) * 17;
+    var scale = 0.58 + vitality * 0.16;
+    var out = '<g data-canopy="seedling" data-leaf-count="2" transform="translate(0 ' + n(droop) + ')">';
+    if (style === 'poly') {
+      out += '<g transform="translate(286 383) rotate(' + n(-25 + droop * 1.2) + ') scale(' + n(scale) + ')">';
+      out += polygon([[-35, -12], [-22, -28], [1, -18], [13, 1], [-7, 8], [-27, 3]], mix('#9eae93', '#b4ce7d', vitality));
+      out += polygon([[-35, -12], [-13, -6], [13, 1], [-7, 8], [-27, 3]], mix('#738774', '#5e925a', vitality));
+      out += '</g><g transform="translate(311 376) rotate(' + n(19 - droop * 0.2) + ') scale(' + n(scale) + ')">';
+      out += polygon([[-11, 2], [-2, -19], [22, -26], [36, -11], [24, 5], [3, 9]], mix('#a7b69b', '#bcd88a', vitality));
+      out += polygon([[-11, 2], [12, -8], [36, -11], [24, 5], [3, 9]], mix('#788c7c', '#659866', vitality));
+      out += '</g>';
+    } else {
+      var mid = mix('#9aaa94', '#97bd7c', vitality);
+      var light = mix('#c6cdb5', '#d8e3b1', vitality);
+      var shade = mix('#657b70', '#54846a', vitality);
+      defs.push(radial(prefix + '-cotyledon', [['0%', light], ['48%', mid], ['100%', shade]], '23%', '13%', '96%'));
+      var leaf = 'M0 2 C-9 -26 -38 -35 -46 -21 C-55 -4 -30 17 -9 10 Q-1 8 0 2Z';
+      out += path(leaf, 'url(#' + prefix + '-cotyledon)', ' transform="translate(299 383) rotate(' + n(-10 - droop * 0.7) + ') scale(' + n(scale) + ')"');
+      out += path(leaf, 'url(#' + prefix + '-cotyledon)', ' transform="translate(304 375) rotate(' + n(164 - droop * 0.7) + ') scale(' + n(scale * 0.88) + ')"');
+      out += path('M286 383Q275 376 268 376', 'none', ' stroke="' + light + '" stroke-width="1.5" opacity="0.35" stroke-linecap="round"');
+    }
+    return out + '</g>';
+  }
+  function render(style, stage, health) {
+    style = style === 'clay' ? 'clay' : 'poly';
+    stage = Math.round(clamp(stage, 0, 4, 0));
+    health = clamp(health, 0, 100, 100);
+    var vitality = health / 100;
+    var prefix = token();
+    var defs = ['<filter id="' + prefix + '-blur" x="-40%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>'];
+    defs.push(radial(prefix + '-ambient', [['0%', '#dde6c9', 0.40], ['70%', '#e2e9d5', 0.09], ['100%', '#e2e9d5', 0]], '50%', '50%', '50%'));
+    var ground = style === 'poly' ? polyGround(prefix, vitality) : clayGround(prefix, defs);
+    var wood = trunk(style, stage, health, prefix, defs);
+    var foliage = '';
+    var retained = crowns[stage].filter(function (lobe) { return lobe[5] === 0 || vitality >= lobe[5]; });
+    if (stage === 0) {
+      foliage = seedling(style, vitality, prefix, defs);
+    } else {
+      var shrink = 0.78 + vitality * 0.22;
+      var droop = (1 - vitality) * (14 + stage * 4);
+      var spanLeft = Math.min.apply(null, retained.map(function (lobe) { return 300 + (lobe[0] - 300) * (0.92 + vitality * 0.08) - lobe[2] * shrink; }));
+      var spanRight = Math.max.apply(null, retained.map(function (lobe) { return 300 + (lobe[0] - 300) * (0.92 + vitality * 0.08) + lobe[2] * shrink; }));
+      foliage = '<g data-canopy="crown" data-leaf-count="' + retained.length + '" data-canopy-width="' + n(spanRight - spanLeft) + '">';
+      retained.forEach(function (lobe, index) {
+        var x = 300 + (lobe[0] - 300) * (0.92 + vitality * 0.08);
+        var y = lobe[1] + droop + (lobe[0] > 330 ? (1 - vitality) * 5 : 0);
+        var rx = lobe[2] * shrink;
+        var ry = lobe[3] * shrink * (1 + (1 - vitality) * 0.075);
+        foliage += style === 'poly' ? polyVolume(x, y, rx, ry, vitality, lobe[4], index) : clayVolume(x, y, rx, ry, vitality, lobe[4], index, prefix, defs);
+      });
+      foliage += '</g>';
+    }
+    var name = (style === 'poly' ? '多面体游戏树' : '柔软黏土树') + '，生长阶段' + stage + '，健康度' + n(health) + '。原创2.5D视觉概念，非真正3D模型。';
+    var sky = ellipse(301, 280, 200, 193, 'url(#' + prefix + '-ambient)');
+    return '<svg viewBox="0 0 600 520" xmlns="' + NS + '" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="' + prefix + '-title ' + prefix + '-desc" data-tree-style="' + style + '" data-tree-stage="' + stage + '" data-tree-health="' + n(health) + '" data-visual-concept="2.5D-not-3D-model">' +
+      '<title id="' + prefix + '-title">' + name + '</title><desc id="' + prefix + '-desc">统一左上侧光、地面约430；健康下降减少叶团并温和下垂，始终保留活叶。Original SVG illustration; no external assets.</desc>' +
+      '<defs>' + defs.join('') + '</defs>' + sky + ground + wood + foliage + '</svg>';
+  }
+  global.Tree3D = Object.freeze({ render: render, visualConcept: 'Original 2.5D SVG, not a real 3D model' });
+})(window);
+
+const DATA={"products": [{"name": "Be Focused", "positioning": "经典番茄工作法与任务清单结合：按任务安排工作/休息轮次，以目标和报告追踪进度。", "macLabel": "原生 Mac 应用", "macConfirmed": true, "platformSourceIds": [1], "facts": [{"text": "可调工作、短休与长休；开始、暂停、跳过，可自动接下一轮。", "sourceIds": [1]}, {"text": "任务、备注、标签、到期日；预计轮数与实际轮数对照。", "sourceIds": [1]}, {"text": "日/周/自定义报告，轮次或小时视图；CSV 导出为 Pro。", "sourceIds": [1, 2]}, {"text": "Mac 应用/网站阻拦与允许列表为 Pro 功能。", "sourceIds": [1]}, {"text": "菜单栏快捷操作、桌面小组件、全局快捷键。", "sourceIds": [1]}, {"text": "浅/深色、提示音、可调滴答声；Pro 跨设备同步。", "sourceIds": [1]}], "evidence": [{"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Only for Mac", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Start, pause, or skip intervals • Auto-start the next interval (optionally)", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Set durations for work sessions, short and long breaks • Define number of intervals before a long break • Set a daily goal for completed intervals • Assign different timer settings to individual tasks", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Create and manage tasks • Add notes, tags and due dates to tasks • Organize tasks with tags and filters • Paste task lists from other apps", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Estimate a number of intervals required to complete a task (then you can evaluate the estimation error for completed tasks in reports)", "sourceId": 1}, {"url": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html", "quote": "Track your progress (day, week or custom period)", "sourceId": 2}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Switch report units between Intervals and Hours", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Block distracting apps and websites during work sessions (supported browsers: Safari, Chrome, Edge, Opera, Brave) • Whitelist specific apps and websites while blocking others", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Right click the app icon in the menu bar to quickly start, pause or skip interval", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Widgets for desktop and notification center • Global hotkeys to start or stop timer from any app", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Variety of alarm sounds • Chronometer ticking sound with adjustable frequency • Adjustable volume for alarms and chronometer", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Dark and Light mode support", "sourceId": 1}, {"url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "quote": "Pro Version Features • Single purchase unlocks Pro on iPhone, iPad, and Mac • Sync across all your devices • Block distracting apps and websites during work sessions • Tags and filters to organize tasks and maintain focus • Integration with Focus Matrix to manage tasks using urgent/important principle * • Shortcuts execution on events in Be Focused app • Export data in CSV format • No banners, no ads", "sourceId": 1}], "limitations": ["未确认 Mac 的强制全屏休息/不可退出专注模式；所取官方功能说明没有对应条目。", "未确认树木成长、花园收藏或长期视觉成长体系；不能把报告和每日目标等同于成长游戏。"], "product_takeaway": "设计推论：以任务绑定、可调轮次和低打扰菜单栏入口作为基础；将树的跨轮成长放在这套稳定节奏上，避免要求用户先学习复杂的任务管理。", "family": "classic"}, {"name": "Focus To-Do", "positioning": "番茄计时器与较完整任务管理合一；官网将其定位为时间和任务管理工具。本研究限定深圳番茄软件的官方 Mac 产品（App Store id1258530160），排除同名其他开发者应用。", "macLabel": "原生 Mac 应用", "macConfirmed": true, "platformSourceIds": [3], "facts": [{"text": "番茄+任务管理；可调时长、暂停恢复、短/长休、连续模式。", "sourceIds": [3]}, {"text": "项目、重复任务、提醒、子任务、优先级、备注和预计番茄数。", "sourceIds": [3]}, {"text": "专注时长、任务完成、项目时间分布、甘特与趋势图。", "sourceIds": [3]}, {"text": "跨设备同步；白噪音与深色模式。", "sourceIds": [3]}, {"text": "Mac 7.3 更新说明列出群组、排行榜和 Forest；具体森林成长玩法未确认。", "sourceIds": [3]}], "evidence": [{"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Only for Mac", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Focus To-Do combines Pomodoro Timer with Task Management", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "2. Set a timer for 25 minutes, keep focused and start working.\n       3. When the pomodoro timer rings, take a 5 minute break.", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Pause and resume Pomodoro\n       Customizable pomodoro/breaks lengths\n       Notification before the end of a Pomodoro\n       Support for short and long breaks\n       Skip a break after the end of a Pomodoro\n       Continuous Mode", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Tasks and projects: Organise your day with Focus To-Do", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Recurring tasks: Build lasting habits with powerful recurring due dates like \"Every Monday\".", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Sub-tasks: Break down your task into smaller, actionable items or add a checklist .\n       Task Priority: Highlight your day’s most important To-Do with color-coded priority levels.\n       Estimated Pomodoro Number: Estimate the workload or set a goal.\n       Note: Record more detailed about the task.", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Reminders: Setting a Reminder ensures you never forget important things ever again", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Report: Detailed statistics of your time distribution, tasks completed.\n       Support the calculation of the total time of Focus Time.\n       Gantt Chart of the Focus Time.\n       Statistics on completed To Do. \n       Statistics on time distribution of project.\n       Trend chart of the completed To Do and the focus time.", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Support seamless synchronization within iPhone、Mac、iPad、Apple Watch and other platforms.", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "Various white noise to help you focus on work & study.", "sourceId": 3}, {"url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "quote": "1. Added Dark Mode\n2. Added Groups, Leaderboard, and Forest features\n3. Added search functionality\n4. Fixed known issues\n\nVersion 7.3\n12/22/2025", "sourceId": 3}], "limitations": ["未确认 Mac 的应用/网站屏蔽、专注模式联动或严格锁定；不能从其他同名产品的说明推断。", "未确认 Mac 的菜单栏计时、始终置顶迷你窗、全屏休息、全局快捷键。"], "product_takeaway": "设计推论：这是任务估时与执行闭环的参照，也已在 Mac 发布说明提及 Forest，不能把“有树/森林”当成独占差异；差异应落到一棵树跨轮累积、低负担入口和成长反馈的具体体验。", "family": "classic"}, {"name": "Session", "positioning": "强调明确本轮意图、保持专注、及时休息和事后复盘的灵活番茄计时器；以时间记录、环境控制和分析连接工作过程。", "macLabel": "官方 Mac 应用", "macConfirmed": true, "platformSourceIds": [5], "facts": [{"text": "可调工作与短/长休；超时可继续，不足25分钟也保存进度。", "sourceIds": [6]}, {"text": "开始前填写意图，分类、笔记、历史意图建议。", "sourceIds": [6]}, {"text": "日/周/月会话分析、日历并排；Apple Reminders 预填意图。", "sourceIds": [6, 7]}, {"text": "专注期应用/网站阻拦；休息时可阻拦工作应用。", "sourceIds": [5, 6]}, {"text": "Mac 菜单栏、小型置顶 Mini Player、小组件、可调快捷键。", "sourceIds": [6, 7, 9]}, {"text": "阶段背景声音、温和提醒、勿扰与音乐联动。", "sourceIds": [6, 9]}, {"text": "Pro 全量日志、跨设备计时与手机提示；To Do 仅 Early Preview。", "sourceIds": [7, 8]}], "evidence": [{"url": "https://www.stayinsession.com/", "quote": "macOS", "sourceId": 5}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "You can customize session duration, short break duration, and long break duration.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "When the Session timer ends, it enters an overflow phase. In this phase, you can take a break or continue working.\nIf you focus less than 25 minutes, Session will still save your progress.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Now it's time to take a break. You can block your working apps here so you can take a break without overworking.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Start your Session with a clear intention.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Session also provides a list of suggestions from past Sessions that you've completed.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Write what you have learned in your notes. The notes are displayed contextually on the right pane", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "You can categorize your Sessions into various categories.", "sourceId": 6}, {"url": "https://www.stayinsession.com/changelog", "quote": "This feature allows you to see your Apple Reminders in Session's calendar interface.", "sourceId": 7}, {"url": "https://www.stayinsession.com/changelog", "quote": "you can start a Session with pre-populated intention and category based on Apple Reminder title and list title.", "sourceId": 7}, {"url": "https://www.stayinsession.com/changelog", "quote": "To Do Early Preview", "sourceId": 7}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "You can see your past Sessions at daily, weekly, and monthly intervals. You can also filter the analytics based on category, focus state, and only Sessions with notes.", "sourceId": 6}, {"url": "https://stayinsession.com/pricing", "quote": "Full Session log access", "sourceId": 8}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "See your calendar side by side with the Sessions you’ve completed. Schedule your daily tasks here.\n\nYou can start a new Session by clicking your calendar and choosing “Start Session.”", "sourceId": 6}, {"url": "https://www.stayinsession.com/", "quote": "Session blocks distracting apps and websites that you chose while on focus. It'll restore them when the session has ended.\nWebsite blocker works on Safari, Chrome, Brave, and Microsoft Edge", "sourceId": 5}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac", "quote": "Turn on Do Not Disturb", "sourceId": 9}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac", "quote": "play Spotify playlist \"focus\"", "sourceId": 9}, {"url": "https://www.stayinsession.com/changelog", "quote": "Session menu icon can get hidden on menubar", "sourceId": 7}, {"url": "https://www.stayinsession.com/changelog", "quote": "Introducing: Mini Player. Sesssion now has a new mode where the window is small, always on top, and can control the timer.", "sourceId": 7}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "You can add the widget on macOS by following Apple's guide here.", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac", "quote": "You can even change the keyboard shortcuts to your liking.", "sourceId": 9}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Session utilizes different background sound depending on your session phase (session, overflow, break, break overflow)", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Session presence: it reminds you every 10 minutes (configurable) with a gentle, unintrusive sound", "sourceId": 6}, {"url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "quote": "Session notifies you 2 minutes (configurable) before the Session ends.", "sourceId": 6}, {"url": "https://stayinsession.com/pricing", "quote": "Real time sync between devices", "sourceId": 8}, {"url": "https://stayinsession.com/pricing", "quote": "Start from Mac, end on iOS", "sourceId": 8}, {"url": "https://stayinsession.com/pricing", "quote": "Push notification: get notified on iPhone / watch when timer on Mac ended / went too long", "sourceId": 8}], "limitations": ["To Do 在所取官方 changelog 中是 Early Preview，未确认正式稳定版的完整任务清单能力；不将其等同于成熟的项目/重复任务管理。", "未确认 Mac 存在不可中断的严格专注锁定或强制全屏休息；已确认的是超时继续、提醒、屏蔽和可选自动休息。"], "product_takeaway": "设计推论：以“设定意图—执行—休息—记录收获”组织树的成长反馈；允许用户延长专注和保留部分进度，但让休息有独立状态而不是只弹一次提示。", "family": "classic"}, {"name": "Flow", "positioning": "围绕短专注区间、重复休息和轻量进度反馈的专注计时器；Mac 以菜单栏和小窗口融入日常工作。", "macLabel": "官方 Mac 应用", "macConfirmed": true, "platformSourceIds": [10], "facts": [{"text": "默认25分钟专注、5分钟短休、4轮后30分钟长休；支持暂停、跳过、重置。", "sourceIds": [10, 11]}, {"text": "Pro 可调时长和周期；自动接休息/专注分别开关且默认关闭。", "sourceIds": [12]}, {"text": "Pro 会话标题、带颜色的标签及情境节奏预设。", "sourceIds": [11, 13]}, {"text": "日/周/月/年次数与时长、会话管理、CSV/文本导出。", "sourceIds": [14]}, {"text": "Pro 应用/网站阻拦、网站允许列表；Commitment Mode 禁止中途停止/跳过/重置。", "sourceIds": [12, 15]}, {"text": "菜单栏、Mini 窗口、置顶、全屏休息；可选全局快捷键。", "sourceIds": [12]}, {"text": "浅/深色、独立完成音、滴答声、小组件；连续记录允许休息日。", "sourceIds": [12, 14, 16]}], "evidence": [{"url": "https://docs.flow.app/introduction", "quote": "A focus timer for iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro.", "sourceId": 10}, {"url": "https://docs.flow.app/introduction", "quote": "Focus on a task for 25 minutes (a Flow)\n2. Take a 5-minute Short Break\n3. Repeat until you have completed 4 Flows\n4. Take a 30-minute Long Break", "sourceId": 10}, {"url": "https://docs.flow.app/using-the-timer/", "quote": "Use **Stop** to pause. Remaining time is kept. Use **Start** again to continue from where you left off.", "sourceId": 11}, {"url": "https://docs.flow.app/using-the-timer/", "quote": "**Start**, **Stop**, **Skip break**, and **Restart cycle** are available on iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro.", "sourceId": 11}, {"url": "https://docs.flow.app/settings/", "quote": "Custom durations (1–90 minutes) require Flow Pro.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "The default is 4. You can choose from 1 to 10 Flows. Changing the cycle requires Flow Pro.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Start Breaks Automatically starts the next break when a Flow ends\nStart Flows Automatically starts the next Flow when a break ends\n\nThese settings are off by default.", "sourceId": 12}, {"url": "https://docs.flow.app/using-the-timer/", "quote": "On Mac, select the title above the timer.", "sourceId": 11}, {"url": "https://docs.flow.app/using-the-timer/", "quote": "The title is saved with the session and appears in Statistics.", "sourceId": 11}, {"url": "https://docs.flow.app/tags/", "quote": "Tags are available on iPhone, iPad, and Mac.", "sourceId": 13}, {"url": "https://docs.flow.app/tags/", "quote": "Add a tag with a title and color", "sourceId": 13}, {"url": "https://docs.flow.app/tags/", "quote": "selecting the tag applies that tag’s Flow duration, break durations, cycle, and auto-start settings.", "sourceId": 13}, {"url": "https://docs.flow.app/statistics/", "quote": "**Statistics** is available on iPhone, iPad, Mac, and Apple Vision Pro.", "sourceId": 14}, {"url": "https://docs.flow.app/statistics/", "quote": "The chart can show **Count** or **Time**, for **Day**, **Week**, **Month**, or **Year**.", "sourceId": 14}, {"url": "https://docs.flow.app/statistics/", "quote": "Open a session for details\n- Add a completed session\n- Delete a session\n- Show or hide incomplete sessions", "sourceId": 14}, {"url": "https://docs.flow.app/statistics/", "quote": "**Export** saves completed Flows as **CSV…** or **Text…**.", "sourceId": 14}, {"url": "https://docs.flow.app/statistics/", "quote": "Rest days keep the streak alive, but only days with a completed Flow increase the count. Complete at least one Flow every three days to keep the streak going.", "sourceId": 14}, {"url": "https://docs.flow.app/blocking/", "quote": "This feature is available on iPhone, iPad, and Mac.", "sourceId": 15}, {"url": "https://docs.flow.app/blocking/", "quote": "It requires [Flow Pro](https://docs.flow.app/flow-pro/).", "sourceId": 15}, {"url": "https://docs.flow.app/blocking/", "quote": "Apps on the **Block** list cannot be used during a Flow.", "sourceId": 15}, {"url": "https://docs.flow.app/blocking/", "quote": "You can switch the list to **Allow**, so only listed sites can be opened.", "sourceId": 15}, {"url": "https://docs.flow.app/settings/", "quote": "Commitment Mode is a Flow Pro setting. When it is on, you cannot stop, skip, or restart a running Flow.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "On Mac, Flow is a menu bar app. It does not show a Dock icon.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Fullscreen at Start of Break shows a fullscreen break\nHide Window When Timer Starts closes the main window when a session starts\nOpen Statistics in Separate Window\nKeep Window on Top keeps Flow above other windows", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "You can also open a compact Mini window from the main window.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Keyboard Shortcuts require Flow Pro.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Start or stop timer\nSkip session or break\nReset cycle\nShow or hide window", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Appearance can follow the system, or stay Light or Dark.", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "You can choose separate sounds for Flow Complete and Break Complete, set volume, and turn on Show Motivational Quotes", "sourceId": 12}, {"url": "https://docs.flow.app/settings/", "quote": "Metronome plays a ticking sound during a Flow (iPhone, iPad, Mac, and Apple Vision Pro). You can adjust its volume.", "sourceId": 12}, {"url": "https://docs.flow.app/widgets/", "quote": "Shows a motivational quote that changes every day.\n\nAvailable on iPhone, iPad, Mac, and Apple Watch.", "sourceId": 16}, {"url": "https://docs.flow.app/widgets/", "quote": "Shows how many Flows you completed today and how long they lasted.\n\nAvailable on iPhone, iPad, Mac, and Apple Watch.", "sourceId": 16}], "limitations": ["未确认 Mac 的任务到期日、重复任务、提醒、子任务和完整项目清单；已确认的是会话命名与标签，不据此声称有完整待办管理。", "未确认树木成长、花园收藏或长期视觉成长体系；连续记录与励志语录不等同于成长游戏。"], "product_takeaway": "设计推论：以菜单栏、Mini 窗口和轻量标签降低持续使用成本；树的成长反馈可承接完成记录，并给休息日保留空间，严格锁定则作为可选承诺而非默认。", "family": "classic"}, {"name": "TomatoBar", "positioning": "面向 macOS 菜单栏的极简番茄计时器，官方强调可配置工作/休息区间、可选声音、轻量可操作通知与全局热键。", "macLabel": "Mac 菜单栏应用", "macConfirmed": true, "platformSourceIds": [17], "facts": [{"text": "可配置工作/休息区间、开始/停止。", "sourceIds": [17, 18]}, {"text": "Mac 菜单栏常驻与全局热键。", "sourceIds": [17]}, {"text": "可选声音、低打扰可操作通知。", "sourceIds": [17]}, {"text": "记录状态变化供外部分析，不等于内置统计图表。", "sourceIds": [18]}], "evidence": [{"url": "https://github.com/ivoronin/TomatoBar", "quote": "TomatoBar is world's neatest Pomodoro timer for the macOS menu bar.", "sourceId": 17}, {"url": "https://github.com/ivoronin/TomatoBar", "quote": "All the essential features are here - configurable\nwork and rest intervals, optional sounds, discreet actionable notifications, global hotkey.", "sourceId": 17}, {"url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md", "quote": "Starting and stopping the timer", "sourceId": 18}, {"url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md", "quote": "TomatoBar logs state transitions", "sourceId": 18}, {"url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md", "quote": "Use this data to analyze your productivity and enrich other data sources.", "sourceId": 18}], "limitations": ["未确认当前 Mac 的暂停/恢复、跳过休息、短/长休息分别设置、长休息前轮次数与自动开始下一轮；官方 README 在所取片段中只概括工作/休息区间。", "未确认任务/项目/估时清单。"], "product_takeaway": "设计推论：以随时可见的菜单栏计时和最少设置作为首轮体验底线；成长树应提供持续反馈但不迫使用户进入完整主窗口或先配置复杂任务。", "family": "classic"}, {"name": "Forest", "positioning": "以单次专注种树、历次专注积累成森林为核心的游戏化计时与手机防分心产品；官方称为 pomodoro-style focus timer，并非已证实的 macOS 原生番茄钟。", "macLabel": "浏览器扩展；无原生证据", "macConfirmed": false, "platformSourceIds": [20, 30], "facts": [{"text": "单次专注让树实时成长，完成后加入长期森林收藏。", "sourceIds": [19]}, {"text": "完成解锁树种与音景；日/月挑战奖励专属树。", "sourceIds": [19, 20]}, {"text": "失败规则受模式约束：关闭 Deep Focus 后可切换应用无惩罚；暂停可保树。", "sourceIds": [30]}, {"text": "产品级/手机端：环境音、好友同步种树；有人放弃可导致全组失败。", "sourceIds": [19]}, {"text": "桌面浏览器扩展包含 Deep Focus 与计时，不等于 Mac 系统级应用阻拦。", "sourceIds": [21, 30]}, {"text": "同一棵树跨多轮继续成长未确认，已证实是历轮森林积累。", "sourceIds": [19]}], "evidence": [{"url": "https://forestapp.cc/", "quote": "Pick a focus length and a tree species. Your tree grows in real time as you focus.", "sourceId": 19}, {"url": "https://forestapp.cc/", "quote": "Finish the session — your tree joins your forest forever.", "sourceId": 19}, {"url": "https://forestapp.cc/", "quote": "Daily and monthly missions that reward exclusive tree species.", "sourceId": 19}, {"url": "https://forestapp.cc/", "quote": "Audio library — rain, cafe, forest — layered over your focus session.", "sourceId": 19}, {"url": "https://forestapp.cc/", "quote": "Sync focus sessions with friends — everyone plants the same tree. If anyone gives up, the whole forest falls.", "sourceId": 19}, {"url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515", "quote": "NOTICE Forest is available on iPhone and iPad.", "sourceId": 20}, {"url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515", "quote": "Unlock tree species and soundscapes as you reach focus milestones", "sourceId": 20}, {"url": "https://chromewebstore.google.com/detail/forest-stay-focused-be-pr/kjacjjdnoddnpbbcjilcajfhhbdhkpgk?hl=en", "quote": "Cultivate your personal pattern of time management: make good use of 30-minutes to fully concentrate on your work and finish it effectively", "sourceId": 21}, {"url": "https://www.forestapp.cc/llms-full.txt", "quote": "The browser extension brings Deep Focus and the timer to desktop browsing.", "sourceId": 30}, {"url": "https://www.forestapp.cc/llms-full.txt", "quote": "Without Deep Focus, you can switch apps without consequence, but we recommend Deep Focus on for the stricter experience.", "sourceId": 30}, {"url": "https://www.forestapp.cc/llms-full.txt", "quote": "You can pause when you need to (each pause lasts up to 5 minutes), and your tree is safe during a pause.", "sourceId": 30}], "limitations": ["平台边界：iOS 的 Allow List、屏幕使用统计、呼吸练习、多人种树等不能据手机描述推断为 macOS 系统级能力；Mac 原生版未确认。", "官网的“切换应用树死亡”概述和详细 FAQ 的严格模式条件不同，设计引用应优先保留模式条件，而不是宣称任何中断都会失败。"], "product_takeaway": "设计建议（原创推导，非市场事实）：借鉴“努力立即可见、完成结果永久保留”，但把每轮新树改为同一棵树累计有效专注分钟。默认中断只暂停成长而不杀死长期资产，严格模式由用户选择；任务／菜单栏应始终优先于收藏入口。", "family": "game"}, {"name": "Flora", "positioning": "以专注种树为入口，结合待办、重复目标、习惯、好友共植与真实种树的手机优先产品；与纯番茄计时相比，任务关联和社交承诺更突出。", "macLabel": "M1+兼容；未验证 Mac", "macConfirmed": false, "platformSourceIds": [24], "facts": [{"text": "选择时长种树，完成会话/任务发现新树；可绑定待办目标。", "sourceIds": [22]}, {"text": "会话成功时间累计到任务目标；树长成后可继续计时。", "sourceIds": [23]}, {"text": "共植退出规则：主持人退出终止全组，访客退出只影响自己的树。", "sourceIds": [23]}, {"text": "误判核实后可复活；Price 需 Honor My Price 确认，不能理解为误判自动扣费。", "sourceIds": [23]}, {"text": "统计不存服务器；重装后的数据可靠性需注意。", "sourceIds": [23]}, {"text": "Apple Silicon 可兼容安装，但商店标注 iPhone 设计、未验证 macOS；手机检测不外推。", "sourceIds": [24]}], "evidence": [{"url": "https://flora.appfinca.com/en/", "quote": "Select a focus duration, and then press Start to grow a tree.", "sourceId": 22}, {"url": "https://flora.appfinca.com/en/", "quote": "Discover new trees by completing focus sessions and tasks.", "sourceId": 22}, {"url": "https://flora.appfinca.com/en/", "quote": "Even better, you can tag your trees with a to-do item to easily track the progress towards each of your life goals.", "sourceId": 22}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "If you are the host of the session, *everyone’s tree* will be killed because the session will be terminated. If you are a guest, on the other hand, you will only kill the tree grown by yourself. Other people will continue growing their trees in the session.", "sourceId": 23}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "A focus session does *not* end when the tree grows. So, keep working!", "sourceId": 23}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "After the tree grows up successfully, the time you have spent on the session will be automatically added to the progress bar.", "sourceId": 23}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "If verifying that it is indeed a false detection, we will revive your tree.", "sourceId": 23}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "When using the Price feature, you are *not* charged unless you confirm that you killed a tree by pressing the “Honor My Price” button on the red focus screen.", "sourceId": 23}, {"url": "https://flora.appfinca.com/en/faq/", "quote": "Flora currently does not store your “stats” on our servers.", "sourceId": 23}, {"url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794", "quote": "Designed for iPhone. Not verified for macOS.", "sourceId": 24}, {"url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794", "quote": "Requires macOS 13.3 or later and a Mac with Apple M1 chip or later.", "sourceId": 24}], "limitations": ["Mac 为未验证的 iPhone 兼容运行；本研究未安装测试，不能保证手机端退出检测、白名单和后台逻辑在 Mac 正常。", "官网 FAQ 的白名单说明仅承诺 iOS 16.1+；不能据此声称能拦截 macOS 应用。"], "product_takeaway": "设计建议（原创推导，非市场事实）：让一棵长期树绑定一个任务／目标，单轮完成只增加枝叶与目标进度；把工作、超时延长、休息明确分段但不中断长期成长。参考误判申诉的容错意识，默认不采用主持人连带杀树或付费惩罚。", "family": "game"}, {"name": "Focus Plant", "positioning": "把专注时间转换为雨滴，再用于培育／收藏植物和恢复世界的游戏化专注计时器；其核心是“时间→资源→长期养成”，不只是本轮直接长成一棵树。", "macLabel": "官方 Mac 版本", "macConfirmed": true, "platformSourceIds": [25, 26], "facts": [{"text": "专注赚雨滴，用资源培育与收藏植物、恢复景观，属于资源累计养成。", "sourceIds": [25]}, {"text": "Pomodoro 可设置工作、休息时长和会话数量。", "sourceIds": [25]}, {"text": "植物收藏与游戏化奖励任务。", "sourceIds": [26]}, {"text": "Mac 版本记录提到私密 focus room；完整共计时玩法未确认。", "sourceIds": [26]}, {"text": "Mac 内购中有 BGM 商品，但不能据此推断完整白噪音/混音工具。", "sourceIds": [26]}, {"text": "官网明确有 Mac 版；Apple Health 集成仅明确于 iOS。", "sourceIds": [25]}], "evidence": [{"url": "https://www.shikudo.com/focusplant", "quote": "Your focused time earns raindrops. Spend them on plants, build your collection and restore the game's landscapes.", "sourceId": 25}, {"url": "https://www.shikudo.com/focusplant", "quote": "Yes. Pomodoro mode lets you set focus time, break time and the number of sessions, so you can alternate concentrated work with planned breaks.", "sourceId": 25}, {"url": "https://www.shikudo.com/focusplant", "quote": "Yes. Focus Plant has a Mac version on the App Store.", "sourceId": 25}, {"url": "https://www.shikudo.com/focusplant", "quote": "On iOS, Focus Plant can read mindfulness time recorded in Apple Health by compatible apps.", "sourceId": 25}, {"url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "quote": "Collection - Unlock and collect hundreds of absolutely adorable plants", "sourceId": 26}, {"url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "quote": "Rewards - gamified tasks and rewards help you stay on track with your focus goals", "sourceId": 26}, {"url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "quote": "Make your focus room private", "sourceId": 26}, {"url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "quote": "Mac Requires macOS 10.15 or later.", "sourceId": 26}, {"url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "quote": "Sale Pack BGM $1.99", "sourceId": 26}], "limitations": ["有 Mac 版本不代表移动端所有功能对等：HealthKit／Google Fit／严格模式的 Mac 支持未确认；Intel 支持与跨设备存档完整性未确认。", "当前失败后的奖励扣除、植物是否死亡、暂停／复活条件与跨轮升级公式未确认；不复制 Forest 的死亡规则填补空白。"], "product_takeaway": "设计建议（原创推导，非市场事实）：借鉴“专注收益可跨轮储存”的时间经济，但为 macOS 一棵树方案去掉雨滴商店、等待加速和多币种。直接把有效分钟映射为可解释的生长阶段，奖励结算仅在休息期出现，避免为领取奖励反而增加操作与分心。", "family": "game"}, {"name": "Spirit City: Lofi Sessions", "positioning": "官方定位为带 Lofi 音乐的 gamified focus tool／舒适虚拟空间与精灵陪伴收藏体验，内置生产力工具；不是以番茄循环或树成长为唯一核心的传统番茄钟。", "macLabel": "Apple Silicon Mac 版", "macConfirmed": true, "platformSourceIds": [28], "facts": [{"text": "氛围型专注工具，不是传统树养成番茄钟。", "sourceIds": [28]}, {"text": "待办、会话计时、习惯追踪、日记；另有 Stopwatch/Timer 模式。", "sourceIds": [28, 29]}, {"text": "好习惯获得 XP，解锁角色、房间装饰与精灵发现线索。", "sourceIds": [28]}, {"text": "通过活动、音景、装饰组合发现并收集精灵；单人体验。", "sourceIds": [28]}, {"text": "Lofi 配乐、内置 web player；计时响铃时背景音变轻。", "sourceIds": [28, 29]}, {"text": "官方 Mac 版仅 Apple Silicon；2025公告置顶仅 Windows，当前解除状态未确认。", "sourceIds": [28, 29]}], "evidence": [{"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Spirit City: Lofi Sessions is a gamified focus tool, set to a soothing lofi soundtrack.", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Features\n\nSingle-player\n\nSteam Achievements", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Explore different combinations of room activities, soundscapes, and decor options to lure out the mischievous Spirits that populate the world.", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Earn XP for practicing good habits, unlocking more goodies over time - from new character & room cosmetics, to hints to help discover more Spirits, being productive has never been so rewarding!", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Stay organized using integrated productivity tools, including a to-do list, session timer, habit tracker and journal;", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Expand your song catalog with the built-in web player, providing even more options for the musically adventurous;", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "OS: macOS 14 Sonoma", "sourceId": 28}, {"url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "quote": "Processor: Apple M1 chip (Intel not supported)", "sourceId": 28}, {"url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829", "quote": "Additionally, you can now also use a **Stopwatch** mode, and a **Timer** mode for your sessions.", "sourceId": 29}, {"url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829", "quote": "All features should be compatible, except the \"Always on top\" mode which is only compatible for Windows users.", "sourceId": 29}, {"url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829", "quote": "We have adjusted the audio fading parameters to be extra quiet while the Session timer is ringing, to make extra sure that it's noticeable even while other sounds are playing!", "sourceId": 29}], "limitations": ["不是传统番茄钟、不是树养成；与 Forest／Flora 比较时应独立标注为氛围型桌面专注工具。", "只支持 Apple Silicon，当前商店明确排除 Intel；最低需求与大型三维环境不应被等同于轻量菜单栏应用。"], "product_takeaway": "设计建议（原创推导，非市场事实）：采用“树是安静的桌面同伴”而非抢注意力的游戏。让环境音与树周围天气轻微联动；倒计时结束时降低背景声并给轻提示。用少量持久化装饰奖励跨轮努力，但不要做必须先逛房间／领礼包才能开始工作的流程。", "family": "game"}], "sources": [{"id": 1, "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12", "title": "Be Focused - Pomodoro Timer — Mac App Store"}, {"id": 2, "url": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html", "title": "Be Focused for iPhone, iPad and Mac"}, {"id": 3, "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12", "title": "Focus To-Do: Pomodoro & Tasks — Mac App Store"}, {"id": 5, "url": "https://www.stayinsession.com/", "title": "Session - Pomodoro focus timer with analytics"}, {"id": 6, "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app", "title": "Session - Ultimate Guide to use Session Pomodoro Timer"}, {"id": 7, "url": "https://www.stayinsession.com/changelog", "title": "Session - Changelog"}, {"id": 8, "url": "https://stayinsession.com/pricing", "title": "Session - Pricing"}, {"id": 9, "url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac", "title": "Session - Getting started with Session on Mac"}, {"id": 10, "url": "https://docs.flow.app/introduction", "title": "Introduction | Flow"}, {"id": 11, "url": "https://docs.flow.app/using-the-timer/", "title": "Using the timer | Flow"}, {"id": 12, "url": "https://docs.flow.app/settings/", "title": "Settings | Flow"}, {"id": 13, "url": "https://docs.flow.app/tags/", "title": "Tags | Flow"}, {"id": 14, "url": "https://docs.flow.app/statistics/", "title": "Statistics | Flow"}, {"id": 15, "url": "https://docs.flow.app/blocking/", "title": "Blocking apps and websites | Flow"}, {"id": 16, "url": "https://docs.flow.app/widgets/", "title": "Widgets and Live Activity | Flow"}, {"id": 17, "url": "https://github.com/ivoronin/TomatoBar", "title": "ivoronin/TomatoBar — Official GitHub repository"}, {"id": 18, "url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md", "title": "TomatoBar — Official README"}, {"id": 19, "url": "https://forestapp.cc/", "title": "Forest — The #1 Focus App for Time Well Spent"}, {"id": 20, "url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515", "title": "Forest: Focus for Productivity App - App Store"}, {"id": 21, "url": "https://chromewebstore.google.com/detail/forest-stay-focused-be-pr/kjacjjdnoddnpbbcjilcajfhhbdhkpgk?hl=en", "title": "Forest: stay focused, be present - Chrome Web Store"}, {"id": 22, "url": "https://flora.appfinca.com/en/", "title": "Flora - Green Focus"}, {"id": 23, "url": "https://flora.appfinca.com/en/faq/", "title": "Flora - Green Focus"}, {"id": 24, "url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794", "title": "‎Flora - Green Focus App - App Store"}, {"id": 25, "url": "https://www.shikudo.com/focusplant", "title": "Focus Plant | Pomodoro Study Timer & Growing Garden | Shikudo"}, {"id": 26, "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac", "title": "‎Focus Plant：forest app blocker App - App Store"}, {"id": 28, "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions", "title": "Save 60% on Spirit City: Lofi Sessions on Steam"}, {"id": 29, "url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829", "title": "Spirit City: Lofi Sessions - Spring Update and MacOS support now available! 🌸 - Steam News"}, {"id": 30, "url": "https://www.forestapp.cc/llms-full.txt", "title": ""}, {"id": 33, "url": "https://stardewvalleywiki.com/Trees", "title": "Trees - Stardew Valley Wiki"}, {"id": 34, "url": "https://stardewvalleywiki.com/Fruit_Trees", "title": "Fruit Trees - Stardew Valley Wiki"}, {"id": 35, "url": "https://kenney.nl/assets/pixel-platformer", "title": "Pixel Platformer · Kenney"}, {"id": 37, "url": "https://deviantart.com/skratek/art/A-tree-foliage-painting-guide-873002455", "title": "A tree/foliage painting guide by skratek on DeviantArt"}, {"id": 38, "url": "https://sunstrikestudios.com/en/blog/realistic_foliage_painting", "title": "Painting Lifelike Foliage for Game Art: An Extended Guide"}, {"id": 39, "url": "https://kenney.nl/assets/nature-kit", "title": "Nature Kit · Kenney"}, {"id": 40, "url": "https://80.lv/articles/stylized-nature-vegetation-animation-shaders", "title": "Stylized Nature: Vegetation, Animation, Shaders"}, {"id": 42, "url": "https://stock.adobe.com/uk/images/3d-different-green-trees-and-bushes-set-plasticine-cartoon-style-vector-illustration-of-plastic-tree-and-bush-for-garden-or-park/510692190", "title": "3d Different Green Trees and Bushes Set Plasticine Cartoon Style. Vector illustration of Plastic Tree and Bush for Garden or Park Stock Vector | Adobe Stock"}, {"id": 43, "url": "https://www.realisticicon.com/en/3d-icon/stylized-tree-garden-island", "title": "Stylized 3D Clay Tree Garden Island Illustration"}], "summary": [{"title": "计时与休息", "text": "可调专注/短休/长休、暂停/跳过、轮次与自动衔接构成基础节奏。Flow 默认关闭自动开始；Session 允许超时继续。", "sourceIds": [1, 12, 6]}, {"title": "工作组织", "text": "Focus To-Do 提供项目、重复任务、提醒和预计番茄数；Session 以意图/分类/笔记组织会话，二者不等于同一层级的任务管理。", "sourceIds": [3, 6]}, {"title": "历史与统计", "text": "时长、完成次数、日/周/月趋势与导出较常见；TomatoBar 的状态日志不能当作内置分析面板。", "sourceIds": [3, 14, 18]}, {"title": "分心与承诺", "text": "Be Focused、Session、Flow 明确列出 Mac 应用/网站阻拦；Flow 另有可选 Commitment Mode。不能把阻拦当成默认必需。", "sourceIds": [1, 5, 15]}, {"title": "声音与氛围", "text": "从完成音、滴答声到白噪音、Lofi 与虚拟空间。声音库是产品级比较，手机端音景不能直接视为 Mac 扩展功能。", "sourceIds": [12, 3, 28]}, {"title": "成长与奖励", "text": "Forest 是每轮种树与森林积累；Focus Plant 是专注→雨滴→植物养成。Focus To-Do 的 Mac 更新也列出 Forest，但具体玩法未确认。", "sourceIds": [19, 25, 3]}, {"title": "桌面低打扰", "text": "菜单栏、Mini 窗口、置顶、快捷入口让计时不抢主工作窗口；复杂收藏不应成为开始专注前的必经流程。", "sourceIds": [12, 7, 17]}], "inspirations": {"2d": [{"name": "Stardew Valley · Common tree growth", "url": "https://stardewvalleywiki.com/Trees", "principle": "原创转译：用离散结构里程碑而非连续缩放：细茎有叶→分枝→独立叶团→多级枝冠→宽大成熟冠。仅借鉴阶段节奏，产品stage 0是有叶小苗，不照搬游戏的种子阶段。", "sourceIds": [33], "visualObservation": null}, {"name": "Stardew Valley · Fruit tree cycle", "url": "https://stardewvalleywiki.com/Fruit_Trees", "principle": "原创转译：多轮积累获得明确成熟形态；番茄钟轮数由主页面映射，SVG不照搬28天时长或游戏形象。", "sourceIds": [34], "visualObservation": null}, {"name": "Kenney · Pixel Platformer", "url": "https://kenney.nl/assets/pixel-platformer", "principle": "原创转译：把小尺寸素材的可读性转化为6px统一网格、阶梯边缘与有限调色板；严格像素构形，不描摹素材。", "sourceIds": [35], "visualObservation": "树冠由相邻绿块组成，外缘呈阶梯状；深浅色块提供体积，像素风格需要严格网格而不是模糊滤镜。仅提取媒介特点，不描摹原图。"}, {"name": "skratek · A tree/foliage painting guide", "url": "https://deviantart.com/skratek/art/A-tree-foliage-painting-guide-873002455", "principle": "原创转译：先做主轮廓和分色层，再补局部叶形与负空间；水墨用留白和笔触，剪纸用叠片与薄投影，不复制教程示例。", "sourceIds": [37], "visualObservation": null}, {"name": "SunStrike Studios · Foliage for game art", "url": "https://sunstrikestudios.com/en/blog/realistic_foliage_painting", "principle": "原创转译：小画面先保证叶团和轮廓识别，成熟细节集中于枝冠交接而不是全局噪声。", "sourceIds": [38], "visualObservation": null}], "3d": [{"name": "切面森岛 / Facet Grove", "url": "https://kenney.nl/assets/nature-kit", "principle": "原创转译：将叶冠简化为原创不规则多面体团簇；以少量大色面描述体积，几何边缘清楚；草顶、土地侧壁、落影三个层次共同提供 2.5D 悬浮微缩感。", "sourceIds": [39], "visualObservation": "阔叶树冠以少量角形体块呈现，同一冠体有清楚的亮暗色面；草地表面与厚土侧壁分离，形成微缩场景。仅借鉴体块与侧光。"}, {"name": "成团而非逐叶 / Crown-first Silhouette", "url": "https://80.lv/articles/stylized-nature-vegetation-animation-shaders", "principle": "原创转译：先让树冠轮廓和大/中/小体块成立，再做表面细节；每个团簇有独立明暗，但共用左上侧光，避免随机绿三角形成噪声。", "sourceIds": [40], "visualObservation": null}, {"name": "软陶冠 / Soft Clay Canopy", "url": "https://stock.adobe.com/uk/images/3d-different-green-trees-and-bushes-set-plasticine-cartoon-style-vector-illustration-of-plastic-tree-and-bush-for-garden-or-park/510692190", "principle": "原创转译：不同大小、略偏心的圆润体块形成饱满树冠；粗短枝承托大冠；宽漫反射亮部代替刺眼高光，配暖陶土树盆，像手工捏制收藏摆件而非 emoji。", "sourceIds": [42], "visualObservation": "参考图的圆团冠、粗短树干与左上亮部产生玩具比例；部分高光偏塑料，本案改用低饱和与柔和明暗，不使用该收费素材。"}, {"name": "手作微景观 / Tactile Diorama", "url": "https://www.realisticicon.com/en/3d-icon/stylized-tree-garden-island", "principle": "原创转译：不对称圆冠、略弯的枝干和轻微接触阴影建立自然感；地台/树盆的椭圆和厚度让树像桌上小雕塑。", "sourceIds": [43], "visualObservation": "树冠由大小不同的圆团构成，左高右低；粗短弯枝、交叠暗部和圆滑底台形成手作感。本案改为单树与陶土盆，不沿用原图布局。"}]}};
+const styles=[{id:'ink',name:'墨叶',sub:'手绘 · 宁静自然',label:'INK / HAND-DRAWN',desc:'有机枝干与不规则叶团，让每一步生长都留下笔触。',note:'推荐主方向。安静、耐看，像工作桌旁的一页植物手稿；细节在休息时才值得靠近观看。'},{id:'pixel',name:'像素林',sub:'像素 · 游戏记忆',label:'PIXEL / SMALL WORLD',desc:'有限色板和清晰像素轮廓，把专注积累变成可见的关卡。',note:'更强的游戏感与阶段识别。适合喜欢收集的人，但计时区应克制，避免整个产品变成闯关游戏。'},{id:'paper',name:'纸间',sub:'剪纸 · 层叠轻盈',label:'PAPER / LAYERED LEAVES',desc:'一层层剪纸树冠，叠出温柔、清楚的生长层次。',note:'最易融入中性桌面环境。平面构成与轻量层次并重，成长应改变轮廓，不能只多叠几张同形叶片。'},{id:'poly',name:'山丘',sub:'2.5D · 低多边形',label:'LOW POLY / 2.5D CONCEPT',desc:'几何色面与微型岛屿，让投入有了可以停留的地方。',note:'体块、分面与侧光是主角。此处为原创2.5D概念插画，不是真实3D模型；后续可探索一片立体林地。'},{id:'clay',name:'软木',sub:'2.5D · 黏土玩具',label:'CLAY / 2.5D CONCEPT',desc:'圆润树冠和柔软光影，像桌上一件慢慢长大的小摆件。',note:'亲近感最强。用自然的不对称减少玩具模板感，不加入表情或高频动作，避免抢走工作注意力。'}];
+const stages=['小树苗','幼树','小树','盛树','成熟'];
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const saved=(()=>{try{return JSON.parse(localStorage.getItem('tree-study-v2'))||{}}catch(e){return {}}})();
+const state={style:styles.some(x=>x.id===saved.style)?saved.style:'ink',rounds:Number.isFinite(saved.rounds)?Math.max(0,Math.min(16,saved.rounds)):12,health:Number.isFinite(saved.health)?Math.max(0,Math.min(100,saved.health)):100,seconds:1500,running:false,filter:'all',query:''};
+let clock=null;const save=()=>{try{localStorage.setItem('tree-study-v2',JSON.stringify({style:state.style,rounds:state.rounds,health:state.health}))}catch(e){}};
+const tree=(style,stage,health)=>['poly','clay'].includes(style)?window.Tree3D.render(style,stage,health):window.Tree2D.render(style,stage,health);
+function renderTree(){const current=styles.find(x=>x.id===state.style),stage=Math.min(4,Math.floor(state.rounds/4));$('style-options').innerHTML=styles.map((s,i)=>`<button class="style-option" data-style="${s.id}" aria-pressed="${s.id===state.style}"><span class="style-number">0${i+1}</span><span><strong>${s.name}${i===0?'<em class="recommend">推荐</em>':''}</strong><small>${s.sub}</small></span></button>`).join('');$('tree-art').innerHTML=tree(state.style,stage,state.health);$('tree-art').setAttribute('aria-label',`${current.name}，${stages[stage]}，水分${state.health}`);$('scene-label').textContent=current.label;$('tree-title').textContent=current.name+' · '+stages[stage];$('tree-description').textContent=current.desc;$('direction-title').textContent=(state.style==='ink'?'推荐方向':'设计观察')+' · '+current.name;$('direction-note').textContent=current.note;$('stage-label').textContent=stages[stage];$('round-label').textContent=state.rounds+' / 16 轮';$('growth-fill').style.width=(state.rounds/16*100)+'%';$('growth-progress').setAttribute('aria-valuenow',state.rounds);$('health').value=state.health;$('health-label').textContent=(state.health>=70?'饱满':state.health>=35?'缺水':'萎蔫')+' · '+state.health;document.querySelectorAll('[data-health]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.health)===state.health));$('water').disabled=state.rounds>=16;$('water').textContent=state.rounds>=16?'这棵树已经成熟':'完成本轮 · 浇一次水';$('stage-strip').innerHTML=stages.map((s,i)=>`<button class="stage-thumb" data-stage="${i}" aria-current="${i===stage}" aria-label="预览${s}">${tree(state.style,i,state.health)}<span>${s}</span><small>${i===0?'从这里开始':i*4+' 轮 · 演示'}</small></button>`).join('');$('style-compare').innerHTML=styles.map(s=>`<button class="compare-tile" data-style="${s.id}" aria-pressed="${s.id===state.style}">${tree(s.id,stage,state.health)}<strong>${s.name}</strong><small>${s.sub}</small></button>`).join('');save()}
+function renderTimer(){$('timer-value').textContent=String(Math.floor(state.seconds/60)).padStart(2,'0')+':'+String(state.seconds%60).padStart(2,'0');$('timer-toggle').textContent=state.running?'暂停计时':state.seconds<1500?'继续计时':'开始计时'}
+function stopClock(){clearInterval(clock);clock=null;state.running=false;renderTimer()}
+function completeRound(){stopClock();if(state.rounds>=16)return;state.rounds+=1;state.health=Math.min(100,state.health+20);state.seconds=1500;renderTree();renderTimer();$('tree-art').classList.remove('watered');void $('tree-art').offsetWidth;$('tree-art').classList.add('watered');$('notice').textContent=state.rounds===16?'这棵树成熟了。你的投入没有消失，可以再种一棵。':'已完成演示第 '+state.rounds+' 轮，浇水一次。现在可以休息。'}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.style){state.style=b.dataset.style;renderTree()}if(b.dataset.stage!==undefined){stopClock();state.seconds=1500;renderTimer();state.rounds=Number(b.dataset.stage)*4;renderTree();$('notice').textContent='正在预览'+stages[Number(b.dataset.stage)]+'，计数为演示值。'}if(b.dataset.health){state.health=Number(b.dataset.health);renderTree()}if(b.dataset.tab){showTab(b.dataset.tab)}if(b.dataset.filter){state.filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.filter===state.filter));renderProducts()}});
+$('health').addEventListener('input',e=>{state.health=Number(e.target.value);renderTree()});$('water').addEventListener('click',completeRound);$('interrupt').addEventListener('click',()=>{stopClock();state.health=Math.max(0,state.health-20);state.seconds=1500;renderTree();renderTimer();$('notice').textContent='本轮结束，水分减少20。已获得的成长完整保留。'});$('reset').addEventListener('click',()=>{stopClock();state.rounds=0;state.health=100;state.seconds=1500;renderTree();renderTimer();$('notice').textContent='新的小树苗。原型演示已重置。'});$('timer-toggle').addEventListener('click',()=>{if(state.running){stopClock();return}if(state.rounds>=16){$('notice').textContent='请先重新种植，再开始新一轮。';return}state.running=true;renderTimer();$('notice').textContent='演示计时已开始。你也可以直接点击完成本轮查看成长。';clock=setInterval(()=>{state.seconds=Math.max(0,state.seconds-1);renderTimer();if(state.seconds===0)completeRound()},1000)});
+$('export-tree').addEventListener('click',()=>{const svg=$('tree-art').querySelector('svg').cloneNode(true);svg.setAttribute('xmlns','http://www.w3.org/2000/svg');const blob=new Blob([svg.outerHTML],{type:'image/svg+xml'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='木时-'+state.style+'-'+stages[Math.min(4,Math.floor(state.rounds/4))]+'.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('notice').textContent='已导出当前原创树形为 SVG。'});
+function showTab(id){document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==id);document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));try{history.replaceState(null,'','#'+id)}catch(e){}}
+function citations(ids){return [...new Set(ids||[])].map(id=>`<a class="cite" href="${esc(DATA.sources.find(s=>s.id===id)?.url||'#references')}" target="_blank" rel="noopener noreferrer">[${id}]</a>`).join('')}
+function renderProducts(){const products=DATA.products.filter(p=>(state.filter!=='mac'||p.macConfirmed)&&(state.filter!=='game'||p.family==='game')&&(!state.query||JSON.stringify(p).toLowerCase().includes(state.query.toLowerCase())));$('product-rows').innerHTML=products.map(p=>`<tr><td><div class="app-name">${esc(p.name)}</div><div class="app-family">${p.family==='game'?'游戏化 / 机制参考':'计时 / 工作组织'}</div></td><td>${esc(p.positioning)}<details class="micro"><summary>对本产品的启发</summary>${esc(p.product_takeaway)}</details></td><td><span class="platform ${p.macConfirmed?'':'no'}">${esc(p.macLabel)}</span>${citations(p.platformSourceIds)}</td><td class="evidence"><ul class="facts">${p.facts.map(f=>`<li>${esc(f.text)}${citations(f.sourceIds)}</li>`).join('')}</ul>${p.limitations?.length?'<div class="micro">资料边界：'+esc(p.limitations.join('；'))+'</div>':''}<details><summary>查看原文依据与来源</summary>${p.evidence.map(e=>`<blockquote>${esc(e.quote)}${citations([e.sourceId])}</blockquote>`).join('')}</details></td></tr>`).join('');$('research-count').textContent=`显示 ${products.length} / ${DATA.products.length} 个样本。${products.length===0?'没有匹配项，请更换关键词。':''}`;$('sample-badge').textContent=DATA.products.length+' 个代表性样本 · '+DATA.products.filter(p=>p.macConfirmed).length+' 个 Mac 已证实';}
+$('search-products').addEventListener('input',e=>{state.query=e.target.value;renderProducts()});
+function renderResearch(){$('feature-summary').innerHTML=DATA.summary.map(s=>`<div class="feature-row"><strong>${esc(s.title)}</strong><p>${esc(s.text)}${citations(s.sourceIds)}</p></div>`).join('');for(const key of ['2d','3d']){$('refs-'+key).innerHTML=DATA.inspirations[key].map((r,i)=>`<article class="reference-item"><span class="ref-id">0${i+1}</span><div><h3>${esc(r.name)}${citations(r.sourceIds)}</h3><p>${esc(r.principle)}</p>${r.visualObservation?'<p class="micro">图像观察：'+esc(r.visualObservation)+'</p>':''}<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">查看参考 ↗</a></div></article>`).join('')}$('source-list').innerHTML=DATA.sources.map(s=>`<div class="source-row" id="source-${s.id}"><span>[${s.id}]</span><div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><p>${esc(s.url)}</p></div></div>`).join('')}
+document.querySelector('.nav').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const tabs=[...document.querySelectorAll('[data-tab]')],i=tabs.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[n].focus();tabs[n].click()});
+window.TreeStudio={state,renderTree,completeRound,showTab,setSeconds:n=>{state.seconds=n;renderTimer()}};
+renderTree();renderTimer();renderProducts();renderResearch();if(['studio','research','rules','references'].includes(location.hash.slice(1)))showTab(location.hash.slice(1));
+</script></body></html>

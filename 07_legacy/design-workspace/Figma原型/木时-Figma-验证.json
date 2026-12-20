@@ -1,0 +1,672 @@
+{
+  "artifact": "MuTimeNativeFigmaVerification",
+  "status": "verified",
+  "presentationCheck": {
+    "startButton": "confirmed in Figma Presentation",
+    "automaticCompletion": "not confirmed while the Figma window was in the background; foreground verification permission was not received"
+  },
+  "fileName": "木时 · macOS 极简原型 v0.5",
+  "fileKey": null,
+  "polish": {
+    "artifact": "MuTimeNativePolish",
+    "status": "complete",
+    "colorBindings": 726,
+    "typeBindings": 201,
+    "menuTree": {
+      "x": 44.5,
+      "y": 36,
+      "width": 231,
+      "height": 200.1999969482422
+    },
+    "menuTimerY": 246,
+    "menuButtonFont": 14,
+    "dialogButtonFont": 14
+  },
+  "transparentSvgRoots": 203,
+  "screenCount": 56,
+  "connectionCount": 247,
+  "flows": [
+    {
+      "nodeId": "1:3391",
+      "name": "01 一轮专注与开花"
+    },
+    {
+      "nodeId": "1:10891",
+      "name": "02 果树专注"
+    },
+    {
+      "nodeId": "1:14501",
+      "name": "03 动物来访"
+    },
+    {
+      "nodeId": "1:19269",
+      "name": "04 黄金树与收藏"
+    },
+    {
+      "nodeId": "1:32189",
+      "name": "05 菜单栏入口"
+    },
+    {
+      "nodeId": "1:24579",
+      "name": "06 种一棵新树"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Frame count matches actual build",
+      "ok": true
+    },
+    {
+      "name": "Every saved frame ID resolves",
+      "ok": true
+    },
+    {
+      "name": "Connection count matches actual build",
+      "ok": true
+    },
+    {
+      "name": "No orphan destinations",
+      "ok": true
+    },
+    {
+      "name": "All flows resolve",
+      "ok": true
+    },
+    {
+      "name": "ready:bud / Start → focus:bud",
+      "ok": true
+    },
+    {
+      "name": "focus:bud / Pause → paused:bud",
+      "ok": true
+    },
+    {
+      "name": "paused:bud / Resume → focus:bud",
+      "ok": true
+    },
+    {
+      "name": "focus:bud / timer → done:bud",
+      "ok": true
+    },
+    {
+      "name": "done:bud / Rest → rest:bud",
+      "ok": true
+    },
+    {
+      "name": "rest:bud / timer → ready:bloom",
+      "ok": true
+    },
+    {
+      "name": "rest:bud / Skip → ready:bloom",
+      "ok": true
+    },
+    {
+      "name": "paused:bud / End → confirm:bud",
+      "ok": true
+    },
+    {
+      "name": "Cancel keeps previous state",
+      "ok": true
+    },
+    {
+      "name": "confirm:bud / Confirm → ready:bud",
+      "ok": true
+    },
+    {
+      "name": "detail:gold / Archive → forest:filled",
+      "ok": true
+    },
+    {
+      "name": "Seed cannot archive",
+      "ok": true
+    },
+    {
+      "name": "Fruit seed cannot archive",
+      "ok": true
+    },
+    {
+      "name": "Archived trees have no mutable archive action",
+      "ok": true
+    },
+    {
+      "name": "ready:bud retains correct tree",
+      "ok": true
+    },
+    {
+      "name": "done:bud retains correct tree",
+      "ok": true
+    },
+    {
+      "name": "rest:bud retains correct tree",
+      "ok": true
+    },
+    {
+      "name": "ready:bloom retains correct tree",
+      "ok": true
+    },
+    {
+      "name": "ready:gold retains correct tree",
+      "ok": true
+    },
+    {
+      "name": "Menu tree and timer have 8px clearance",
+      "ok": true
+    },
+    {
+      "name": "Menu controls are readable",
+      "ok": true
+    },
+    {
+      "name": "Cancel label is semantically correct",
+      "ok": true
+    },
+    {
+      "name": "Live color and type styles are bound",
+      "ok": true
+    }
+  ],
+  "pages": [
+    {
+      "id": "1:2",
+      "name": "01 原型"
+    },
+    {
+      "id": "1:3",
+      "name": "02 组件与样式"
+    },
+    {
+      "id": "1:4",
+      "name": "03 成长状态"
+    },
+    {
+      "id": "1:5",
+      "name": "04 设计说明"
+    }
+  ],
+  "screens": [
+    {
+      "key": "ready:bud",
+      "id": "1:3391",
+      "name": "花苞 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:bud",
+      "id": "1:3978",
+      "name": "花苞 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:bud",
+      "id": "1:4565",
+      "name": "花苞 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:bud",
+      "id": "1:5153",
+      "name": "花苞 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:bud",
+      "id": "1:5797",
+      "name": "花苞 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:bud",
+      "id": "1:6439",
+      "name": "结束确认 / 花苞",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:bloom",
+      "id": "1:7029",
+      "name": "清白花 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:bloom",
+      "id": "1:7672",
+      "name": "清白花 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:bloom",
+      "id": "1:8315",
+      "name": "清白花 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:bloom",
+      "id": "1:8959",
+      "name": "清白花 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:bloom",
+      "id": "1:9603",
+      "name": "清白花 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:bloom",
+      "id": "1:10245",
+      "name": "结束确认 / 清白花",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:fruit",
+      "id": "1:10891",
+      "name": "暖杏果 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:fruit",
+      "id": "1:11492",
+      "name": "暖杏果 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:fruit",
+      "id": "1:12093",
+      "name": "暖杏果 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:fruit",
+      "id": "1:12695",
+      "name": "暖杏果 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:fruit",
+      "id": "1:13297",
+      "name": "暖杏果 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:fruit",
+      "id": "1:13897",
+      "name": "结束确认 / 暖杏果",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:visitors",
+      "id": "1:14501",
+      "name": "朋友来访 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:visitors",
+      "id": "1:15295",
+      "name": "朋友来访 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:visitors",
+      "id": "1:16089",
+      "name": "朋友来访 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:visitors",
+      "id": "1:16884",
+      "name": "朋友来访 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:visitors",
+      "id": "1:17679",
+      "name": "朋友来访 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:visitors",
+      "id": "1:18472",
+      "name": "结束确认 / 朋友来访",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:gold",
+      "id": "1:19269",
+      "name": "黄金树 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:gold",
+      "id": "1:20064",
+      "name": "黄金树 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:gold",
+      "id": "1:20859",
+      "name": "黄金树 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:gold",
+      "id": "1:21655",
+      "name": "黄金树 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:gold",
+      "id": "1:22451",
+      "name": "黄金树 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:gold",
+      "id": "1:23245",
+      "name": "结束确认 / 黄金树",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:seed",
+      "id": "1:24043",
+      "name": "小树苗 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:seed",
+      "id": "1:24087",
+      "name": "小树苗 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:seed",
+      "id": "1:24131",
+      "name": "小树苗 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:seed",
+      "id": "1:24176",
+      "name": "小树苗 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:seed",
+      "id": "1:24221",
+      "name": "小树苗 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:seed",
+      "id": "1:24264",
+      "name": "结束确认 / 小树苗",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "ready:seedFruit",
+      "id": "1:24311",
+      "name": "果树苗 / 准备",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "focus:seedFruit",
+      "id": "1:24355",
+      "name": "果树苗 / 专注",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "paused:seedFruit",
+      "id": "1:24399",
+      "name": "果树苗 / 暂停",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "done:seedFruit",
+      "id": "1:24444",
+      "name": "果树苗 / 完成",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "rest:seedFruit",
+      "id": "1:24489",
+      "name": "果树苗 / 休息",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "confirm:seedFruit",
+      "id": "1:24532",
+      "name": "结束确认 / 果树苗",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "plant",
+      "id": "1:24579",
+      "name": "种下一棵树",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:bud",
+      "id": "1:25798",
+      "name": "我的树 / 花苞",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:bloom",
+      "id": "1:26382",
+      "name": "我的树 / 清白花",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:fruit",
+      "id": "1:27022",
+      "name": "我的树 / 暖杏果",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:visitors",
+      "id": "1:27620",
+      "name": "我的树 / 朋友来访",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:gold",
+      "id": "1:28411",
+      "name": "我的树 / 黄金树",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:seed",
+      "id": "1:29203",
+      "name": "我的树 / 小树苗",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "detail:seedFruit",
+      "id": "1:29244",
+      "name": "我的树 / 果树苗",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "forest:empty",
+      "id": "1:29285",
+      "name": "林地 / 空态",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "forest:filled",
+      "id": "1:29322",
+      "name": "林地 / 收藏示例",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "archived:bloom",
+      "id": "1:30736",
+      "name": "只读收藏 / 清白花",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "archived:gold",
+      "id": "1:31371",
+      "name": "只读收藏 / 黄金树",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "settings",
+      "id": "1:32158",
+      "name": "设置",
+      "width": 520,
+      "height": 640
+    },
+    {
+      "key": "menubar",
+      "id": "1:32189",
+      "name": "菜单栏 / 专注面板",
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "fonts": [
+    {
+      "name": "MuTime/Type/Body",
+      "fontName": {
+        "family": "PingFang SC",
+        "style": "Regular"
+      },
+      "fontSize": 14
+    },
+    {
+      "name": "MuTime/Type/Caption",
+      "fontName": {
+        "family": "PingFang SC",
+        "style": "Regular"
+      },
+      "fontSize": 12
+    },
+    {
+      "name": "MuTime/Type/Label",
+      "fontName": {
+        "family": "PingFang SC",
+        "style": "Medium"
+      },
+      "fontSize": 14
+    },
+    {
+      "name": "MuTime/Type/Title",
+      "fontName": {
+        "family": "PingFang SC",
+        "style": "Medium"
+      },
+      "fontSize": 20
+    },
+    {
+      "name": "MuTime/Type/Timer",
+      "fontName": {
+        "family": "Helvetica Neue",
+        "style": "Regular"
+      },
+      "fontSize": 56
+    }
+  ],
+  "exports": [
+    {
+      "key": "ready:bud",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-bud.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-bud.svg",
+      "width": 520,
+      "height": 640,
+      "sha256": "e99177a5600175670501e7e30e2d8f86c985595c685c1fdcd7dd677ecb28276b"
+    },
+    {
+      "key": "done:bud",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/done-bud.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/done-bud.svg",
+      "width": 520,
+      "height": 640,
+      "sha256": "1ec07c78d7596aca96ed0d500e9e5cf11fdac6e5868dd5261f5324cca410eaa5"
+    },
+    {
+      "key": "ready:fruit",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-fruit.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-fruit.svg",
+      "width": 520,
+      "height": 640,
+      "sha256": "df8fadf1fb10240c710d54d6e5b0d0d305d3c4606ec65907c52e2de9a7167cd2"
+    },
+    {
+      "key": "ready:visitors",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-visitors.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-visitors.svg",
+      "width": 520,
+      "height": 640,
+      "sha256": "f8061610a4f508b0cced8f863a3735798b88bd2b5aec24a2385b7a5f3ac71426"
+    },
+    {
+      "key": "ready:gold",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-gold.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/ready-gold.svg",
+      "width": 520,
+      "height": 640,
+      "sha256": "4510c2052f91ec11f19105bed4e02e4752979a7dcdf2a3b480b1d5384ba4ae96"
+    },
+    {
+      "key": "menubar",
+      "png": "/Users/afei/木时-产品设计/Figma原型/原生导出/menubar.png",
+      "svg": "/Users/afei/木时-产品设计/Figma原型/原生导出/menubar.svg",
+      "width": 320,
+      "height": 338,
+      "sha256": "a5251d11a6d8c40422b5dd791f480a059f0de74fba74fb7e1235e246794a9cea"
+    }
+  ]
+}

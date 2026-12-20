@@ -1,0 +1,1534 @@
+{
+  "products": [
+    {
+      "name": "Be Focused",
+      "positioning": "经典番茄工作法与任务清单结合：按任务安排工作/休息轮次，以目标和报告追踪进度。",
+      "macLabel": "原生 Mac 应用",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        1
+      ],
+      "facts": [
+        {
+          "text": "可调工作、短休与长休；开始、暂停、跳过，可自动接下一轮。",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "任务、备注、标签、到期日；预计轮数与实际轮数对照。",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "日/周/自定义报告，轮次或小时视图；CSV 导出为 Pro。",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Mac 应用/网站阻拦与允许列表为 Pro 功能。",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "菜单栏快捷操作、桌面小组件、全局快捷键。",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "浅/深色、提示音、可调滴答声；Pro 跨设备同步。",
+          "sourceIds": [
+            1
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Only for Mac",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Start, pause, or skip intervals • Auto-start the next interval (optionally)",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Set durations for work sessions, short and long breaks • Define number of intervals before a long break • Set a daily goal for completed intervals • Assign different timer settings to individual tasks",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Create and manage tasks • Add notes, tags and due dates to tasks • Organize tasks with tags and filters • Paste task lists from other apps",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Estimate a number of intervals required to complete a task (then you can evaluate the estimation error for completed tasks in reports)",
+          "sourceId": 1
+        },
+        {
+          "url": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html",
+          "quote": "Track your progress (day, week or custom period)",
+          "sourceId": 2
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Switch report units between Intervals and Hours",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Block distracting apps and websites during work sessions (supported browsers: Safari, Chrome, Edge, Opera, Brave) • Whitelist specific apps and websites while blocking others",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Right click the app icon in the menu bar to quickly start, pause or skip interval",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Widgets for desktop and notification center • Global hotkeys to start or stop timer from any app",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Variety of alarm sounds • Chronometer ticking sound with adjustable frequency • Adjustable volume for alarms and chronometer",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Dark and Light mode support",
+          "sourceId": 1
+        },
+        {
+          "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+          "quote": "Pro Version Features • Single purchase unlocks Pro on iPhone, iPad, and Mac • Sync across all your devices • Block distracting apps and websites during work sessions • Tags and filters to organize tasks and maintain focus • Integration with Focus Matrix to manage tasks using urgent/important principle * • Shortcuts execution on events in Be Focused app • Export data in CSV format • No banners, no ads",
+          "sourceId": 1
+        }
+      ],
+      "limitations": [
+        "未确认 Mac 的强制全屏休息/不可退出专注模式；所取官方功能说明没有对应条目。",
+        "未确认树木成长、花园收藏或长期视觉成长体系；不能把报告和每日目标等同于成长游戏。"
+      ],
+      "product_takeaway": "设计推论：以任务绑定、可调轮次和低打扰菜单栏入口作为基础；将树的跨轮成长放在这套稳定节奏上，避免要求用户先学习复杂的任务管理。",
+      "family": "classic"
+    },
+    {
+      "name": "Focus To-Do",
+      "positioning": "番茄计时器与较完整任务管理合一；官网将其定位为时间和任务管理工具。本研究限定深圳番茄软件的官方 Mac 产品（App Store id1258530160），排除同名其他开发者应用。",
+      "macLabel": "原生 Mac 应用",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        3
+      ],
+      "facts": [
+        {
+          "text": "番茄+任务管理；可调时长、暂停恢复、短/长休、连续模式。",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "项目、重复任务、提醒、子任务、优先级、备注和预计番茄数。",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "专注时长、任务完成、项目时间分布、甘特与趋势图。",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "跨设备同步；白噪音与深色模式。",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "Mac 7.3 更新说明列出群组、排行榜和 Forest；具体森林成长玩法未确认。",
+          "sourceIds": [
+            3
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Only for Mac",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Focus To-Do combines Pomodoro Timer with Task Management",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "2. Set a timer for 25 minutes, keep focused and start working.\n       3. When the pomodoro timer rings, take a 5 minute break.",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Pause and resume Pomodoro\n       Customizable pomodoro/breaks lengths\n       Notification before the end of a Pomodoro\n       Support for short and long breaks\n       Skip a break after the end of a Pomodoro\n       Continuous Mode",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Tasks and projects: Organise your day with Focus To-Do",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Recurring tasks: Build lasting habits with powerful recurring due dates like \"Every Monday\".",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Sub-tasks: Break down your task into smaller, actionable items or add a checklist .\n       Task Priority: Highlight your day’s most important To-Do with color-coded priority levels.\n       Estimated Pomodoro Number: Estimate the workload or set a goal.\n       Note: Record more detailed about the task.",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Reminders: Setting a Reminder ensures you never forget important things ever again",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Report: Detailed statistics of your time distribution, tasks completed.\n       Support the calculation of the total time of Focus Time.\n       Gantt Chart of the Focus Time.\n       Statistics on completed To Do. \n       Statistics on time distribution of project.\n       Trend chart of the completed To Do and the focus time.",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Support seamless synchronization within iPhone、Mac、iPad、Apple Watch and other platforms.",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "Various white noise to help you focus on work & study.",
+          "sourceId": 3
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+          "quote": "1. Added Dark Mode\n2. Added Groups, Leaderboard, and Forest features\n3. Added search functionality\n4. Fixed known issues\n\nVersion 7.3\n12/22/2025",
+          "sourceId": 3
+        }
+      ],
+      "limitations": [
+        "未确认 Mac 的应用/网站屏蔽、专注模式联动或严格锁定；不能从其他同名产品的说明推断。",
+        "未确认 Mac 的菜单栏计时、始终置顶迷你窗、全屏休息、全局快捷键。"
+      ],
+      "product_takeaway": "设计推论：这是任务估时与执行闭环的参照，也已在 Mac 发布说明提及 Forest，不能把“有树/森林”当成独占差异；差异应落到一棵树跨轮累积、低负担入口和成长反馈的具体体验。",
+      "family": "classic"
+    },
+    {
+      "name": "Session",
+      "positioning": "强调明确本轮意图、保持专注、及时休息和事后复盘的灵活番茄计时器；以时间记录、环境控制和分析连接工作过程。",
+      "macLabel": "官方 Mac 应用",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        5
+      ],
+      "facts": [
+        {
+          "text": "可调工作与短/长休；超时可继续，不足25分钟也保存进度。",
+          "sourceIds": [
+            6
+          ]
+        },
+        {
+          "text": "开始前填写意图，分类、笔记、历史意图建议。",
+          "sourceIds": [
+            6
+          ]
+        },
+        {
+          "text": "日/周/月会话分析、日历并排；Apple Reminders 预填意图。",
+          "sourceIds": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "专注期应用/网站阻拦；休息时可阻拦工作应用。",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Mac 菜单栏、小型置顶 Mini Player、小组件、可调快捷键。",
+          "sourceIds": [
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "text": "阶段背景声音、温和提醒、勿扰与音乐联动。",
+          "sourceIds": [
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Pro 全量日志、跨设备计时与手机提示；To Do 仅 Early Preview。",
+          "sourceIds": [
+            7,
+            8
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.stayinsession.com/",
+          "quote": "macOS",
+          "sourceId": 5
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "You can customize session duration, short break duration, and long break duration.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "When the Session timer ends, it enters an overflow phase. In this phase, you can take a break or continue working.\nIf you focus less than 25 minutes, Session will still save your progress.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Now it's time to take a break. You can block your working apps here so you can take a break without overworking.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Start your Session with a clear intention.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Session also provides a list of suggestions from past Sessions that you've completed.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Write what you have learned in your notes. The notes are displayed contextually on the right pane",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "You can categorize your Sessions into various categories.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/changelog",
+          "quote": "This feature allows you to see your Apple Reminders in Session's calendar interface.",
+          "sourceId": 7
+        },
+        {
+          "url": "https://www.stayinsession.com/changelog",
+          "quote": "you can start a Session with pre-populated intention and category based on Apple Reminder title and list title.",
+          "sourceId": 7
+        },
+        {
+          "url": "https://www.stayinsession.com/changelog",
+          "quote": "To Do Early Preview",
+          "sourceId": 7
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "You can see your past Sessions at daily, weekly, and monthly intervals. You can also filter the analytics based on category, focus state, and only Sessions with notes.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://stayinsession.com/pricing",
+          "quote": "Full Session log access",
+          "sourceId": 8
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "See your calendar side by side with the Sessions you’ve completed. Schedule your daily tasks here.\n\nYou can start a new Session by clicking your calendar and choosing “Start Session.”",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/",
+          "quote": "Session blocks distracting apps and websites that you chose while on focus. It'll restore them when the session has ended.\nWebsite blocker works on Safari, Chrome, Brave, and Microsoft Edge",
+          "sourceId": 5
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac",
+          "quote": "Turn on Do Not Disturb",
+          "sourceId": 9
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac",
+          "quote": "play Spotify playlist \"focus\"",
+          "sourceId": 9
+        },
+        {
+          "url": "https://www.stayinsession.com/changelog",
+          "quote": "Session menu icon can get hidden on menubar",
+          "sourceId": 7
+        },
+        {
+          "url": "https://www.stayinsession.com/changelog",
+          "quote": "Introducing: Mini Player. Sesssion now has a new mode where the window is small, always on top, and can control the timer.",
+          "sourceId": 7
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "You can add the widget on macOS by following Apple's guide here.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac",
+          "quote": "You can even change the keyboard shortcuts to your liking.",
+          "sourceId": 9
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Session utilizes different background sound depending on your session phase (session, overflow, break, break overflow)",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Session presence: it reminds you every 10 minutes (configurable) with a gentle, unintrusive sound",
+          "sourceId": 6
+        },
+        {
+          "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+          "quote": "Session notifies you 2 minutes (configurable) before the Session ends.",
+          "sourceId": 6
+        },
+        {
+          "url": "https://stayinsession.com/pricing",
+          "quote": "Real time sync between devices",
+          "sourceId": 8
+        },
+        {
+          "url": "https://stayinsession.com/pricing",
+          "quote": "Start from Mac, end on iOS",
+          "sourceId": 8
+        },
+        {
+          "url": "https://stayinsession.com/pricing",
+          "quote": "Push notification: get notified on iPhone / watch when timer on Mac ended / went too long",
+          "sourceId": 8
+        }
+      ],
+      "limitations": [
+        "To Do 在所取官方 changelog 中是 Early Preview，未确认正式稳定版的完整任务清单能力；不将其等同于成熟的项目/重复任务管理。",
+        "未确认 Mac 存在不可中断的严格专注锁定或强制全屏休息；已确认的是超时继续、提醒、屏蔽和可选自动休息。"
+      ],
+      "product_takeaway": "设计推论：以“设定意图—执行—休息—记录收获”组织树的成长反馈；允许用户延长专注和保留部分进度，但让休息有独立状态而不是只弹一次提示。",
+      "family": "classic"
+    },
+    {
+      "name": "Flow",
+      "positioning": "围绕短专注区间、重复休息和轻量进度反馈的专注计时器；Mac 以菜单栏和小窗口融入日常工作。",
+      "macLabel": "官方 Mac 应用",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        10
+      ],
+      "facts": [
+        {
+          "text": "默认25分钟专注、5分钟短休、4轮后30分钟长休；支持暂停、跳过、重置。",
+          "sourceIds": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Pro 可调时长和周期；自动接休息/专注分别开关且默认关闭。",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "Pro 会话标题、带颜色的标签及情境节奏预设。",
+          "sourceIds": [
+            11,
+            13
+          ]
+        },
+        {
+          "text": "日/周/月/年次数与时长、会话管理、CSV/文本导出。",
+          "sourceIds": [
+            14
+          ]
+        },
+        {
+          "text": "Pro 应用/网站阻拦、网站允许列表；Commitment Mode 禁止中途停止/跳过/重置。",
+          "sourceIds": [
+            12,
+            15
+          ]
+        },
+        {
+          "text": "菜单栏、Mini 窗口、置顶、全屏休息；可选全局快捷键。",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "浅/深色、独立完成音、滴答声、小组件；连续记录允许休息日。",
+          "sourceIds": [
+            12,
+            14,
+            16
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.flow.app/introduction",
+          "quote": "A focus timer for iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro.",
+          "sourceId": 10
+        },
+        {
+          "url": "https://docs.flow.app/introduction",
+          "quote": "Focus on a task for 25 minutes (a Flow)\n2. Take a 5-minute Short Break\n3. Repeat until you have completed 4 Flows\n4. Take a 30-minute Long Break",
+          "sourceId": 10
+        },
+        {
+          "url": "https://docs.flow.app/using-the-timer/",
+          "quote": "Use **Stop** to pause. Remaining time is kept. Use **Start** again to continue from where you left off.",
+          "sourceId": 11
+        },
+        {
+          "url": "https://docs.flow.app/using-the-timer/",
+          "quote": "**Start**, **Stop**, **Skip break**, and **Restart cycle** are available on iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro.",
+          "sourceId": 11
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Custom durations (1–90 minutes) require Flow Pro.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "The default is 4. You can choose from 1 to 10 Flows. Changing the cycle requires Flow Pro.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Start Breaks Automatically starts the next break when a Flow ends\nStart Flows Automatically starts the next Flow when a break ends\n\nThese settings are off by default.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/using-the-timer/",
+          "quote": "On Mac, select the title above the timer.",
+          "sourceId": 11
+        },
+        {
+          "url": "https://docs.flow.app/using-the-timer/",
+          "quote": "The title is saved with the session and appears in Statistics.",
+          "sourceId": 11
+        },
+        {
+          "url": "https://docs.flow.app/tags/",
+          "quote": "Tags are available on iPhone, iPad, and Mac.",
+          "sourceId": 13
+        },
+        {
+          "url": "https://docs.flow.app/tags/",
+          "quote": "Add a tag with a title and color",
+          "sourceId": 13
+        },
+        {
+          "url": "https://docs.flow.app/tags/",
+          "quote": "selecting the tag applies that tag’s Flow duration, break durations, cycle, and auto-start settings.",
+          "sourceId": 13
+        },
+        {
+          "url": "https://docs.flow.app/statistics/",
+          "quote": "**Statistics** is available on iPhone, iPad, Mac, and Apple Vision Pro.",
+          "sourceId": 14
+        },
+        {
+          "url": "https://docs.flow.app/statistics/",
+          "quote": "The chart can show **Count** or **Time**, for **Day**, **Week**, **Month**, or **Year**.",
+          "sourceId": 14
+        },
+        {
+          "url": "https://docs.flow.app/statistics/",
+          "quote": "Open a session for details\n- Add a completed session\n- Delete a session\n- Show or hide incomplete sessions",
+          "sourceId": 14
+        },
+        {
+          "url": "https://docs.flow.app/statistics/",
+          "quote": "**Export** saves completed Flows as **CSV…** or **Text…**.",
+          "sourceId": 14
+        },
+        {
+          "url": "https://docs.flow.app/statistics/",
+          "quote": "Rest days keep the streak alive, but only days with a completed Flow increase the count. Complete at least one Flow every three days to keep the streak going.",
+          "sourceId": 14
+        },
+        {
+          "url": "https://docs.flow.app/blocking/",
+          "quote": "This feature is available on iPhone, iPad, and Mac.",
+          "sourceId": 15
+        },
+        {
+          "url": "https://docs.flow.app/blocking/",
+          "quote": "It requires [Flow Pro](https://docs.flow.app/flow-pro/).",
+          "sourceId": 15
+        },
+        {
+          "url": "https://docs.flow.app/blocking/",
+          "quote": "Apps on the **Block** list cannot be used during a Flow.",
+          "sourceId": 15
+        },
+        {
+          "url": "https://docs.flow.app/blocking/",
+          "quote": "You can switch the list to **Allow**, so only listed sites can be opened.",
+          "sourceId": 15
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Commitment Mode is a Flow Pro setting. When it is on, you cannot stop, skip, or restart a running Flow.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "On Mac, Flow is a menu bar app. It does not show a Dock icon.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Fullscreen at Start of Break shows a fullscreen break\nHide Window When Timer Starts closes the main window when a session starts\nOpen Statistics in Separate Window\nKeep Window on Top keeps Flow above other windows",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "You can also open a compact Mini window from the main window.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Keyboard Shortcuts require Flow Pro.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Start or stop timer\nSkip session or break\nReset cycle\nShow or hide window",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Appearance can follow the system, or stay Light or Dark.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "You can choose separate sounds for Flow Complete and Break Complete, set volume, and turn on Show Motivational Quotes",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/settings/",
+          "quote": "Metronome plays a ticking sound during a Flow (iPhone, iPad, Mac, and Apple Vision Pro). You can adjust its volume.",
+          "sourceId": 12
+        },
+        {
+          "url": "https://docs.flow.app/widgets/",
+          "quote": "Shows a motivational quote that changes every day.\n\nAvailable on iPhone, iPad, Mac, and Apple Watch.",
+          "sourceId": 16
+        },
+        {
+          "url": "https://docs.flow.app/widgets/",
+          "quote": "Shows how many Flows you completed today and how long they lasted.\n\nAvailable on iPhone, iPad, Mac, and Apple Watch.",
+          "sourceId": 16
+        }
+      ],
+      "limitations": [
+        "未确认 Mac 的任务到期日、重复任务、提醒、子任务和完整项目清单；已确认的是会话命名与标签，不据此声称有完整待办管理。",
+        "未确认树木成长、花园收藏或长期视觉成长体系；连续记录与励志语录不等同于成长游戏。"
+      ],
+      "product_takeaway": "设计推论：以菜单栏、Mini 窗口和轻量标签降低持续使用成本；树的成长反馈可承接完成记录，并给休息日保留空间，严格锁定则作为可选承诺而非默认。",
+      "family": "classic"
+    },
+    {
+      "name": "TomatoBar",
+      "positioning": "面向 macOS 菜单栏的极简番茄计时器，官方强调可配置工作/休息区间、可选声音、轻量可操作通知与全局热键。",
+      "macLabel": "Mac 菜单栏应用",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        17
+      ],
+      "facts": [
+        {
+          "text": "可配置工作/休息区间、开始/停止。",
+          "sourceIds": [
+            17,
+            18
+          ]
+        },
+        {
+          "text": "Mac 菜单栏常驻与全局热键。",
+          "sourceIds": [
+            17
+          ]
+        },
+        {
+          "text": "可选声音、低打扰可操作通知。",
+          "sourceIds": [
+            17
+          ]
+        },
+        {
+          "text": "记录状态变化供外部分析，不等于内置统计图表。",
+          "sourceIds": [
+            18
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/ivoronin/TomatoBar",
+          "quote": "TomatoBar is world's neatest Pomodoro timer for the macOS menu bar.",
+          "sourceId": 17
+        },
+        {
+          "url": "https://github.com/ivoronin/TomatoBar",
+          "quote": "All the essential features are here - configurable\nwork and rest intervals, optional sounds, discreet actionable notifications, global hotkey.",
+          "sourceId": 17
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md",
+          "quote": "Starting and stopping the timer",
+          "sourceId": 18
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md",
+          "quote": "TomatoBar logs state transitions",
+          "sourceId": 18
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md",
+          "quote": "Use this data to analyze your productivity and enrich other data sources.",
+          "sourceId": 18
+        }
+      ],
+      "limitations": [
+        "未确认当前 Mac 的暂停/恢复、跳过休息、短/长休息分别设置、长休息前轮次数与自动开始下一轮；官方 README 在所取片段中只概括工作/休息区间。",
+        "未确认任务/项目/估时清单。"
+      ],
+      "product_takeaway": "设计推论：以随时可见的菜单栏计时和最少设置作为首轮体验底线；成长树应提供持续反馈但不迫使用户进入完整主窗口或先配置复杂任务。",
+      "family": "classic"
+    },
+    {
+      "name": "Forest",
+      "positioning": "以单次专注种树、历次专注积累成森林为核心的游戏化计时与手机防分心产品；官方称为 pomodoro-style focus timer，并非已证实的 macOS 原生番茄钟。",
+      "macLabel": "浏览器扩展；无原生证据",
+      "macConfirmed": false,
+      "platformSourceIds": [
+        20,
+        30
+      ],
+      "facts": [
+        {
+          "text": "单次专注让树实时成长，完成后加入长期森林收藏。",
+          "sourceIds": [
+            19
+          ]
+        },
+        {
+          "text": "完成解锁树种与音景；日/月挑战奖励专属树。",
+          "sourceIds": [
+            19,
+            20
+          ]
+        },
+        {
+          "text": "失败规则受模式约束：关闭 Deep Focus 后可切换应用无惩罚；暂停可保树。",
+          "sourceIds": [
+            30
+          ]
+        },
+        {
+          "text": "产品级/手机端：环境音、好友同步种树；有人放弃可导致全组失败。",
+          "sourceIds": [
+            19
+          ]
+        },
+        {
+          "text": "桌面浏览器扩展包含 Deep Focus 与计时，不等于 Mac 系统级应用阻拦。",
+          "sourceIds": [
+            21,
+            30
+          ]
+        },
+        {
+          "text": "同一棵树跨多轮继续成长未确认，已证实是历轮森林积累。",
+          "sourceIds": [
+            19
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://forestapp.cc/",
+          "quote": "Pick a focus length and a tree species. Your tree grows in real time as you focus.",
+          "sourceId": 19
+        },
+        {
+          "url": "https://forestapp.cc/",
+          "quote": "Finish the session — your tree joins your forest forever.",
+          "sourceId": 19
+        },
+        {
+          "url": "https://forestapp.cc/",
+          "quote": "Daily and monthly missions that reward exclusive tree species.",
+          "sourceId": 19
+        },
+        {
+          "url": "https://forestapp.cc/",
+          "quote": "Audio library — rain, cafe, forest — layered over your focus session.",
+          "sourceId": 19
+        },
+        {
+          "url": "https://forestapp.cc/",
+          "quote": "Sync focus sessions with friends — everyone plants the same tree. If anyone gives up, the whole forest falls.",
+          "sourceId": 19
+        },
+        {
+          "url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515",
+          "quote": "NOTICE Forest is available on iPhone and iPad.",
+          "sourceId": 20
+        },
+        {
+          "url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515",
+          "quote": "Unlock tree species and soundscapes as you reach focus milestones",
+          "sourceId": 20
+        },
+        {
+          "url": "https://chromewebstore.google.com/detail/forest-stay-focused-be-pr/kjacjjdnoddnpbbcjilcajfhhbdhkpgk?hl=en",
+          "quote": "Cultivate your personal pattern of time management: make good use of 30-minutes to fully concentrate on your work and finish it effectively",
+          "sourceId": 21
+        },
+        {
+          "url": "https://www.forestapp.cc/llms-full.txt",
+          "quote": "The browser extension brings Deep Focus and the timer to desktop browsing.",
+          "sourceId": 30
+        },
+        {
+          "url": "https://www.forestapp.cc/llms-full.txt",
+          "quote": "Without Deep Focus, you can switch apps without consequence, but we recommend Deep Focus on for the stricter experience.",
+          "sourceId": 30
+        },
+        {
+          "url": "https://www.forestapp.cc/llms-full.txt",
+          "quote": "You can pause when you need to (each pause lasts up to 5 minutes), and your tree is safe during a pause.",
+          "sourceId": 30
+        }
+      ],
+      "limitations": [
+        "平台边界：iOS 的 Allow List、屏幕使用统计、呼吸练习、多人种树等不能据手机描述推断为 macOS 系统级能力；Mac 原生版未确认。",
+        "官网的“切换应用树死亡”概述和详细 FAQ 的严格模式条件不同，设计引用应优先保留模式条件，而不是宣称任何中断都会失败。"
+      ],
+      "product_takeaway": "设计建议（原创推导，非市场事实）：借鉴“努力立即可见、完成结果永久保留”，但把每轮新树改为同一棵树累计有效专注分钟。默认中断只暂停成长而不杀死长期资产，严格模式由用户选择；任务／菜单栏应始终优先于收藏入口。",
+      "family": "game"
+    },
+    {
+      "name": "Flora",
+      "positioning": "以专注种树为入口，结合待办、重复目标、习惯、好友共植与真实种树的手机优先产品；与纯番茄计时相比，任务关联和社交承诺更突出。",
+      "macLabel": "M1+兼容；未验证 Mac",
+      "macConfirmed": false,
+      "platformSourceIds": [
+        24
+      ],
+      "facts": [
+        {
+          "text": "选择时长种树，完成会话/任务发现新树；可绑定待办目标。",
+          "sourceIds": [
+            22
+          ]
+        },
+        {
+          "text": "会话成功时间累计到任务目标；树长成后可继续计时。",
+          "sourceIds": [
+            23
+          ]
+        },
+        {
+          "text": "共植退出规则：主持人退出终止全组，访客退出只影响自己的树。",
+          "sourceIds": [
+            23
+          ]
+        },
+        {
+          "text": "误判核实后可复活；Price 需 Honor My Price 确认，不能理解为误判自动扣费。",
+          "sourceIds": [
+            23
+          ]
+        },
+        {
+          "text": "统计不存服务器；重装后的数据可靠性需注意。",
+          "sourceIds": [
+            23
+          ]
+        },
+        {
+          "text": "Apple Silicon 可兼容安装，但商店标注 iPhone 设计、未验证 macOS；手机检测不外推。",
+          "sourceIds": [
+            24
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://flora.appfinca.com/en/",
+          "quote": "Select a focus duration, and then press Start to grow a tree.",
+          "sourceId": 22
+        },
+        {
+          "url": "https://flora.appfinca.com/en/",
+          "quote": "Discover new trees by completing focus sessions and tasks.",
+          "sourceId": 22
+        },
+        {
+          "url": "https://flora.appfinca.com/en/",
+          "quote": "Even better, you can tag your trees with a to-do item to easily track the progress towards each of your life goals.",
+          "sourceId": 22
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "If you are the host of the session, *everyone’s tree* will be killed because the session will be terminated. If you are a guest, on the other hand, you will only kill the tree grown by yourself. Other people will continue growing their trees in the session.",
+          "sourceId": 23
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "A focus session does *not* end when the tree grows. So, keep working!",
+          "sourceId": 23
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "After the tree grows up successfully, the time you have spent on the session will be automatically added to the progress bar.",
+          "sourceId": 23
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "If verifying that it is indeed a false detection, we will revive your tree.",
+          "sourceId": 23
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "When using the Price feature, you are *not* charged unless you confirm that you killed a tree by pressing the “Honor My Price” button on the red focus screen.",
+          "sourceId": 23
+        },
+        {
+          "url": "https://flora.appfinca.com/en/faq/",
+          "quote": "Flora currently does not store your “stats” on our servers.",
+          "sourceId": 23
+        },
+        {
+          "url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794",
+          "quote": "Designed for iPhone. Not verified for macOS.",
+          "sourceId": 24
+        },
+        {
+          "url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794",
+          "quote": "Requires macOS 13.3 or later and a Mac with Apple M1 chip or later.",
+          "sourceId": 24
+        }
+      ],
+      "limitations": [
+        "Mac 为未验证的 iPhone 兼容运行；本研究未安装测试，不能保证手机端退出检测、白名单和后台逻辑在 Mac 正常。",
+        "官网 FAQ 的白名单说明仅承诺 iOS 16.1+；不能据此声称能拦截 macOS 应用。"
+      ],
+      "product_takeaway": "设计建议（原创推导，非市场事实）：让一棵长期树绑定一个任务／目标，单轮完成只增加枝叶与目标进度；把工作、超时延长、休息明确分段但不中断长期成长。参考误判申诉的容错意识，默认不采用主持人连带杀树或付费惩罚。",
+      "family": "game"
+    },
+    {
+      "name": "Focus Plant",
+      "positioning": "把专注时间转换为雨滴，再用于培育／收藏植物和恢复世界的游戏化专注计时器；其核心是“时间→资源→长期养成”，不只是本轮直接长成一棵树。",
+      "macLabel": "官方 Mac 版本",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "text": "专注赚雨滴，用资源培育与收藏植物、恢复景观，属于资源累计养成。",
+          "sourceIds": [
+            25
+          ]
+        },
+        {
+          "text": "Pomodoro 可设置工作、休息时长和会话数量。",
+          "sourceIds": [
+            25
+          ]
+        },
+        {
+          "text": "植物收藏与游戏化奖励任务。",
+          "sourceIds": [
+            26
+          ]
+        },
+        {
+          "text": "Mac 版本记录提到私密 focus room；完整共计时玩法未确认。",
+          "sourceIds": [
+            26
+          ]
+        },
+        {
+          "text": "Mac 内购中有 BGM 商品，但不能据此推断完整白噪音/混音工具。",
+          "sourceIds": [
+            26
+          ]
+        },
+        {
+          "text": "官网明确有 Mac 版；Apple Health 集成仅明确于 iOS。",
+          "sourceIds": [
+            25
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.shikudo.com/focusplant",
+          "quote": "Your focused time earns raindrops. Spend them on plants, build your collection and restore the game's landscapes.",
+          "sourceId": 25
+        },
+        {
+          "url": "https://www.shikudo.com/focusplant",
+          "quote": "Yes. Pomodoro mode lets you set focus time, break time and the number of sessions, so you can alternate concentrated work with planned breaks.",
+          "sourceId": 25
+        },
+        {
+          "url": "https://www.shikudo.com/focusplant",
+          "quote": "Yes. Focus Plant has a Mac version on the App Store.",
+          "sourceId": 25
+        },
+        {
+          "url": "https://www.shikudo.com/focusplant",
+          "quote": "On iOS, Focus Plant can read mindfulness time recorded in Apple Health by compatible apps.",
+          "sourceId": 25
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+          "quote": "Collection - Unlock and collect hundreds of absolutely adorable plants",
+          "sourceId": 26
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+          "quote": "Rewards - gamified tasks and rewards help you stay on track with your focus goals",
+          "sourceId": 26
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+          "quote": "Make your focus room private",
+          "sourceId": 26
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+          "quote": "Mac Requires macOS 10.15 or later.",
+          "sourceId": 26
+        },
+        {
+          "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+          "quote": "Sale Pack BGM $1.99",
+          "sourceId": 26
+        }
+      ],
+      "limitations": [
+        "有 Mac 版本不代表移动端所有功能对等：HealthKit／Google Fit／严格模式的 Mac 支持未确认；Intel 支持与跨设备存档完整性未确认。",
+        "当前失败后的奖励扣除、植物是否死亡、暂停／复活条件与跨轮升级公式未确认；不复制 Forest 的死亡规则填补空白。"
+      ],
+      "product_takeaway": "设计建议（原创推导，非市场事实）：借鉴“专注收益可跨轮储存”的时间经济，但为 macOS 一棵树方案去掉雨滴商店、等待加速和多币种。直接把有效分钟映射为可解释的生长阶段，奖励结算仅在休息期出现，避免为领取奖励反而增加操作与分心。",
+      "family": "game"
+    },
+    {
+      "name": "Spirit City: Lofi Sessions",
+      "positioning": "官方定位为带 Lofi 音乐的 gamified focus tool／舒适虚拟空间与精灵陪伴收藏体验，内置生产力工具；不是以番茄循环或树成长为唯一核心的传统番茄钟。",
+      "macLabel": "Apple Silicon Mac 版",
+      "macConfirmed": true,
+      "platformSourceIds": [
+        28
+      ],
+      "facts": [
+        {
+          "text": "氛围型专注工具，不是传统树养成番茄钟。",
+          "sourceIds": [
+            28
+          ]
+        },
+        {
+          "text": "待办、会话计时、习惯追踪、日记；另有 Stopwatch/Timer 模式。",
+          "sourceIds": [
+            28,
+            29
+          ]
+        },
+        {
+          "text": "好习惯获得 XP，解锁角色、房间装饰与精灵发现线索。",
+          "sourceIds": [
+            28
+          ]
+        },
+        {
+          "text": "通过活动、音景、装饰组合发现并收集精灵；单人体验。",
+          "sourceIds": [
+            28
+          ]
+        },
+        {
+          "text": "Lofi 配乐、内置 web player；计时响铃时背景音变轻。",
+          "sourceIds": [
+            28,
+            29
+          ]
+        },
+        {
+          "text": "官方 Mac 版仅 Apple Silicon；2025公告置顶仅 Windows，当前解除状态未确认。",
+          "sourceIds": [
+            28,
+            29
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Spirit City: Lofi Sessions is a gamified focus tool, set to a soothing lofi soundtrack.",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Features\n\nSingle-player\n\nSteam Achievements",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Explore different combinations of room activities, soundscapes, and decor options to lure out the mischievous Spirits that populate the world.",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Earn XP for practicing good habits, unlocking more goodies over time - from new character & room cosmetics, to hints to help discover more Spirits, being productive has never been so rewarding!",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Stay organized using integrated productivity tools, including a to-do list, session timer, habit tracker and journal;",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Expand your song catalog with the built-in web player, providing even more options for the musically adventurous;",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "OS: macOS 14 Sonoma",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+          "quote": "Processor: Apple M1 chip (Intel not supported)",
+          "sourceId": 28
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829",
+          "quote": "Additionally, you can now also use a **Stopwatch** mode, and a **Timer** mode for your sessions.",
+          "sourceId": 29
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829",
+          "quote": "All features should be compatible, except the \"Always on top\" mode which is only compatible for Windows users.",
+          "sourceId": 29
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829",
+          "quote": "We have adjusted the audio fading parameters to be extra quiet while the Session timer is ringing, to make extra sure that it's noticeable even while other sounds are playing!",
+          "sourceId": 29
+        }
+      ],
+      "limitations": [
+        "不是传统番茄钟、不是树养成；与 Forest／Flora 比较时应独立标注为氛围型桌面专注工具。",
+        "只支持 Apple Silicon，当前商店明确排除 Intel；最低需求与大型三维环境不应被等同于轻量菜单栏应用。"
+      ],
+      "product_takeaway": "设计建议（原创推导，非市场事实）：采用“树是安静的桌面同伴”而非抢注意力的游戏。让环境音与树周围天气轻微联动；倒计时结束时降低背景声并给轻提示。用少量持久化装饰奖励跨轮努力，但不要做必须先逛房间／领礼包才能开始工作的流程。",
+      "family": "game"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?l=en-GB&mt=12",
+      "title": "Be Focused - Pomodoro Timer — Mac App Store"
+    },
+    {
+      "id": 2,
+      "url": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html",
+      "title": "Be Focused for iPhone, iPad and Mac"
+    },
+    {
+      "id": 3,
+      "url": "https://apps.apple.com/us/app/focus-to-do-pomodoro-tasks/id1258530160?mt=12",
+      "title": "Focus To-Do: Pomodoro & Tasks — Mac App Store"
+    },
+    {
+      "id": 5,
+      "url": "https://www.stayinsession.com/",
+      "title": "Session - Pomodoro focus timer with analytics"
+    },
+    {
+      "id": 6,
+      "url": "https://www.stayinsession.com/learn/getting-started-with-session-pomodoro-app",
+      "title": "Session - Ultimate Guide to use Session Pomodoro Timer"
+    },
+    {
+      "id": 7,
+      "url": "https://www.stayinsession.com/changelog",
+      "title": "Session - Changelog"
+    },
+    {
+      "id": 8,
+      "url": "https://stayinsession.com/pricing",
+      "title": "Session - Pricing"
+    },
+    {
+      "id": 9,
+      "url": "https://www.stayinsession.com/learn/getting-started-with-session-on-mac",
+      "title": "Session - Getting started with Session on Mac"
+    },
+    {
+      "id": 10,
+      "url": "https://docs.flow.app/introduction",
+      "title": "Introduction | Flow"
+    },
+    {
+      "id": 11,
+      "url": "https://docs.flow.app/using-the-timer/",
+      "title": "Using the timer | Flow"
+    },
+    {
+      "id": 12,
+      "url": "https://docs.flow.app/settings/",
+      "title": "Settings | Flow"
+    },
+    {
+      "id": 13,
+      "url": "https://docs.flow.app/tags/",
+      "title": "Tags | Flow"
+    },
+    {
+      "id": 14,
+      "url": "https://docs.flow.app/statistics/",
+      "title": "Statistics | Flow"
+    },
+    {
+      "id": 15,
+      "url": "https://docs.flow.app/blocking/",
+      "title": "Blocking apps and websites | Flow"
+    },
+    {
+      "id": 16,
+      "url": "https://docs.flow.app/widgets/",
+      "title": "Widgets and Live Activity | Flow"
+    },
+    {
+      "id": 17,
+      "url": "https://github.com/ivoronin/TomatoBar",
+      "title": "ivoronin/TomatoBar — Official GitHub repository"
+    },
+    {
+      "id": 18,
+      "url": "https://raw.githubusercontent.com/ivoronin/TomatoBar/main/README.md",
+      "title": "TomatoBar — Official README"
+    },
+    {
+      "id": 19,
+      "url": "https://forestapp.cc/",
+      "title": "Forest — The #1 Focus App for Time Well Spent"
+    },
+    {
+      "id": 20,
+      "url": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515",
+      "title": "Forest: Focus for Productivity App - App Store"
+    },
+    {
+      "id": 21,
+      "url": "https://chromewebstore.google.com/detail/forest-stay-focused-be-pr/kjacjjdnoddnpbbcjilcajfhhbdhkpgk?hl=en",
+      "title": "Forest: stay focused, be present - Chrome Web Store"
+    },
+    {
+      "id": 22,
+      "url": "https://flora.appfinca.com/en/",
+      "title": "Flora - Green Focus"
+    },
+    {
+      "id": 23,
+      "url": "https://flora.appfinca.com/en/faq/",
+      "title": "Flora - Green Focus"
+    },
+    {
+      "id": 24,
+      "url": "https://apps.apple.com/us/app/flora-green-focus/id1225155794",
+      "title": "‎Flora - Green Focus App - App Store"
+    },
+    {
+      "id": 25,
+      "url": "https://www.shikudo.com/focusplant",
+      "title": "Focus Plant | Pomodoro Study Timer & Growing Garden | Shikudo"
+    },
+    {
+      "id": 26,
+      "url": "https://apps.apple.com/us/app/focus-plant-forest-app-blocker/id1459096306?platform=mac",
+      "title": "‎Focus Plant：forest app blocker App - App Store"
+    },
+    {
+      "id": 28,
+      "url": "https://store.steampowered.com/app/2113850/Spirit_City_Lofi_Sessions",
+      "title": "Save 60% on Spirit City: Lofi Sessions on Steam"
+    },
+    {
+      "id": 29,
+      "url": "https://store.steampowered.com/news/app/2113850/view/525342544971695829",
+      "title": "Spirit City: Lofi Sessions - Spring Update and MacOS support now available! 🌸 - Steam News"
+    },
+    {
+      "id": 30,
+      "url": "https://www.forestapp.cc/llms-full.txt",
+      "title": ""
+    },
+    {
+      "id": 33,
+      "url": "https://stardewvalleywiki.com/Trees",
+      "title": "Trees - Stardew Valley Wiki"
+    },
+    {
+      "id": 34,
+      "url": "https://stardewvalleywiki.com/Fruit_Trees",
+      "title": "Fruit Trees - Stardew Valley Wiki"
+    },
+    {
+      "id": 35,
+      "url": "https://kenney.nl/assets/pixel-platformer",
+      "title": "Pixel Platformer · Kenney"
+    },
+    {
+      "id": 37,
+      "url": "https://deviantart.com/skratek/art/A-tree-foliage-painting-guide-873002455",
+      "title": "A tree/foliage painting guide by skratek on DeviantArt"
+    },
+    {
+      "id": 38,
+      "url": "https://sunstrikestudios.com/en/blog/realistic_foliage_painting",
+      "title": "Painting Lifelike Foliage for Game Art: An Extended Guide"
+    },
+    {
+      "id": 39,
+      "url": "https://kenney.nl/assets/nature-kit",
+      "title": "Nature Kit · Kenney"
+    },
+    {
+      "id": 40,
+      "url": "https://80.lv/articles/stylized-nature-vegetation-animation-shaders",
+      "title": "Stylized Nature: Vegetation, Animation, Shaders"
+    },
+    {
+      "id": 42,
+      "url": "https://stock.adobe.com/uk/images/3d-different-green-trees-and-bushes-set-plasticine-cartoon-style-vector-illustration-of-plastic-tree-and-bush-for-garden-or-park/510692190",
+      "title": "3d Different Green Trees and Bushes Set Plasticine Cartoon Style. Vector illustration of Plastic Tree and Bush for Garden or Park Stock Vector | Adobe Stock"
+    },
+    {
+      "id": 43,
+      "url": "https://www.realisticicon.com/en/3d-icon/stylized-tree-garden-island",
+      "title": "Stylized 3D Clay Tree Garden Island Illustration"
+    },
+    {
+      "id": 44,
+      "url": "https://www.antgroup.com/en/news-media/press-releases/1736092800000",
+      "title": "蚂蚁集团官网 · 蚂蚁森林实际界面图（2025）"
+    },
+    {
+      "id": 45,
+      "url": "https://k.sina.cn/article_5654253203_151050e9300100ntcs.html",
+      "title": "百万庄通讯社 / 新浪 · 梭梭树卡通图（2020，历史参考）"
+    }
+  ],
+  "summary": [
+    {
+      "title": "计时与休息",
+      "text": "可调专注/短休/长休、暂停/跳过、轮次与自动衔接构成基础节奏。Flow 默认关闭自动开始；Session 允许超时继续。",
+      "sourceIds": [
+        1,
+        12,
+        6
+      ]
+    },
+    {
+      "title": "工作组织",
+      "text": "Focus To-Do 提供项目、重复任务、提醒和预计番茄数；Session 以意图/分类/笔记组织会话，二者不等于同一层级的任务管理。",
+      "sourceIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "历史与统计",
+      "text": "时长、完成次数、日/周/月趋势与导出较常见；TomatoBar 的状态日志不能当作内置分析面板。",
+      "sourceIds": [
+        3,
+        14,
+        18
+      ]
+    },
+    {
+      "title": "分心与承诺",
+      "text": "Be Focused、Session、Flow 明确列出 Mac 应用/网站阻拦；Flow 另有可选 Commitment Mode。不能把阻拦当成默认必需。",
+      "sourceIds": [
+        1,
+        5,
+        15
+      ]
+    },
+    {
+      "title": "声音与氛围",
+      "text": "从完成音、滴答声到白噪音、Lofi 与虚拟空间。声音库是产品级比较，手机端音景不能直接视为 Mac 扩展功能。",
+      "sourceIds": [
+        12,
+        3,
+        28
+      ]
+    },
+    {
+      "title": "成长与奖励",
+      "text": "Forest 是每轮种树与森林积累；Focus Plant 是专注→雨滴→植物养成。Focus To-Do 的 Mac 更新也列出 Forest，但具体玩法未确认。",
+      "sourceIds": [
+        19,
+        25,
+        3
+      ]
+    },
+    {
+      "title": "桌面低打扰",
+      "text": "菜单栏、Mini 窗口、置顶、快捷入口让计时不抢主工作窗口；复杂收藏不应成为开始专注前的必经流程。",
+      "sourceIds": [
+        12,
+        7,
+        17
+      ]
+    }
+  ],
+  "inspirations": {
+    "2d": [
+      {
+        "name": "蚂蚁森林 · 历史梭梭树卡",
+        "url": "https://k.sina.cn/article_5654253203_151050e9300100ntcs.html",
+        "principle": "历史图像呈现简洁绿色枝条、暖棕根部与稀疏枝冠，说明树种之间可以靠植物结构区分，而不是只换颜色。青野不直接复刻梭梭造型，也不把历史树卡当作当前统一美术规范。",
+        "sourceIds": [
+          45
+        ],
+        "visualObservation": "已查看报道中的树卡图。其枝条向上弯曲、没有圆团冠，绿色枝干有窄亮边和暗侧，投影落在暖色地面。"
+      },
+      {
+        "name": "Stardew Valley · Common tree growth",
+        "url": "https://stardewvalleywiki.com/Trees",
+        "principle": "原创转译：用离散结构里程碑而非连续缩放：细茎有叶→分枝→独立叶团→多级枝冠→宽大成熟冠。仅借鉴阶段节奏，产品stage 0是有叶小苗，不照搬游戏的种子阶段。",
+        "sourceIds": [
+          33
+        ],
+        "visualObservation": null
+      },
+      {
+        "name": "Stardew Valley · Fruit tree cycle",
+        "url": "https://stardewvalleywiki.com/Fruit_Trees",
+        "principle": "原创转译：多轮积累获得明确成熟形态；番茄钟轮数由主页面映射，SVG不照搬28天时长或游戏形象。",
+        "sourceIds": [
+          34
+        ],
+        "visualObservation": null
+      },
+      {
+        "name": "Kenney · Pixel Platformer",
+        "url": "https://kenney.nl/assets/pixel-platformer",
+        "principle": "原创转译：把小尺寸素材的可读性转化为6px统一网格、阶梯边缘与有限调色板；严格像素构形，不描摹素材。",
+        "sourceIds": [
+          35
+        ],
+        "visualObservation": "树冠由相邻绿块组成，外缘呈阶梯状；深浅色块提供体积，像素风格需要严格网格而不是模糊滤镜。仅提取媒介特点，不描摹原图。"
+      },
+      {
+        "name": "skratek · A tree/foliage painting guide",
+        "url": "https://deviantart.com/skratek/art/A-tree-foliage-painting-guide-873002455",
+        "principle": "原创转译：先做主轮廓和分色层，再补局部叶形与负空间；水墨用留白和笔触，剪纸用叠片与薄投影，不复制教程示例。",
+        "sourceIds": [
+          37
+        ],
+        "visualObservation": null
+      },
+      {
+        "name": "SunStrike Studios · Foliage for game art",
+        "url": "https://sunstrikestudios.com/en/blog/realistic_foliage_painting",
+        "principle": "原创转译：小画面先保证叶团和轮廓识别，成熟细节集中于枝冠交接而不是全局噪声。",
+        "sourceIds": [
+          38
+        ],
+        "visualObservation": null
+      }
+    ],
+    "3d": [
+      {
+        "name": "蚂蚁森林 · 植物式枝叶与柔和体积",
+        "url": "https://www.antgroup.com/en/news-media/press-releases/1736092800000",
+        "principle": "视觉观察：官方文章配图中的植物由向上展开的细枝和分层叶片构成，不是圆球树冠。原创转译：把枝叶秩序、清亮绿和柔和明暗用于青野，简化土地与背景。不复制原植物、场景、角色或能量球。",
+        "sourceIds": [
+          44
+        ],
+        "visualObservation": "已查看官方原图并放大树形：多枝向上成扇形，独立椭圆叶片沿枝条排布，黄绿色亮部与深绿色暗部建立层次，暖棕枝干落在草地。此图来自2025文章，不代表已经核验最新客户端。"
+      },
+      {
+        "name": "切面森岛 / Facet Grove",
+        "url": "https://kenney.nl/assets/nature-kit",
+        "principle": "原创转译：将叶冠简化为原创不规则多面体团簇；以少量大色面描述体积，几何边缘清楚；草顶、土地侧壁、落影三个层次共同提供 2.5D 悬浮微缩感。",
+        "sourceIds": [
+          39
+        ],
+        "visualObservation": "阔叶树冠以少量角形体块呈现，同一冠体有清楚的亮暗色面；草地表面与厚土侧壁分离，形成微缩场景。仅借鉴体块与侧光。"
+      },
+      {
+        "name": "成团而非逐叶 / Crown-first Silhouette",
+        "url": "https://80.lv/articles/stylized-nature-vegetation-animation-shaders",
+        "principle": "原创转译：先让树冠轮廓和大/中/小体块成立，再做表面细节；每个团簇有独立明暗，但共用左上侧光，避免随机绿三角形成噪声。",
+        "sourceIds": [
+          40
+        ],
+        "visualObservation": null
+      },
+      {
+        "name": "软陶冠 / Soft Clay Canopy",
+        "url": "https://stock.adobe.com/uk/images/3d-different-green-trees-and-bushes-set-plasticine-cartoon-style-vector-illustration-of-plastic-tree-and-bush-for-garden-or-park/510692190",
+        "principle": "原创转译：不同大小、略偏心的圆润体块形成饱满树冠；粗短枝承托大冠；宽漫反射亮部代替刺眼高光，配暖陶土树盆，像手工捏制收藏摆件而非 emoji。",
+        "sourceIds": [
+          42
+        ],
+        "visualObservation": "参考图的圆团冠、粗短树干与左上亮部产生玩具比例；部分高光偏塑料，本案改用低饱和与柔和明暗，不使用该收费素材。"
+      },
+      {
+        "name": "手作微景观 / Tactile Diorama",
+        "url": "https://www.realisticicon.com/en/3d-icon/stylized-tree-garden-island",
+        "principle": "原创转译：不对称圆冠、略弯的枝干和轻微接触阴影建立自然感；地台/树盆的椭圆和厚度让树像桌上小雕塑。",
+        "sourceIds": [
+          43
+        ],
+        "visualObservation": "树冠由大小不同的圆团构成，左高右低；粗短弯枝、交叠暗部和圆滑底台形成手作感。本案改为单树与陶土盆，不沿用原图布局。"
+      }
+    ]
+  }
+}

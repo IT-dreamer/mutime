@@ -1,0 +1,2275 @@
+{
+  "status": "passed",
+  "source": "modules recovered from self-contained growth-demo-v0.4.html",
+  "runtime": "actual Node VM execution",
+  "case_count": 150,
+  "batch_count": 3,
+  "unique_case_count": 150,
+  "svg_id_count": 1360,
+  "checks": [
+    "JS generation",
+    "SVG XML",
+    "finite output",
+    "species reward",
+    "bud/flower/golden thresholds",
+    "visitor sequence preserved at all tested health values",
+    "unique IDs and resolved references",
+    "no external image or script nodes"
+  ],
+  "limits": [
+    "not a browser bounding-box test",
+    "not a Mac application or production art test"
+  ],
+  "cases": [
+    {
+      "species": "flower",
+      "rounds": 0,
+      "health": 0,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 0,
+      "health": 25,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 0,
+      "health": 50,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 0,
+      "health": 75,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 0,
+      "health": 100,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 4,
+      "health": 0,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 4,
+      "health": 25,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 4,
+      "health": 50,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 4,
+      "health": 75,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 4,
+      "health": 100,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 8,
+      "health": 0,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 8,
+      "health": 25,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 8,
+      "health": 50,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 8,
+      "health": 75,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 8,
+      "health": 100,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 12,
+      "health": 0,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 12,
+      "health": 25,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 12,
+      "health": 50,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 12,
+      "health": 75,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 12,
+      "health": 100,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 16,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 16,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 16,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 16,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 16,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 19,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 19,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 19,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 19,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 19,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 20,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 20,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 20,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 20,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 20,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 21,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 21,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 21,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 21,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 21,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 22,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 22,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 22,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 22,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 22,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 23,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 23,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 23,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 23,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 23,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 24,
+      "health": 0,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "花开满枝",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 24,
+      "health": 25,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "花开满枝",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 24,
+      "health": 50,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "花开满枝",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 24,
+      "health": 75,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "花开满枝",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 24,
+      "health": 100,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "花开满枝",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 36,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 36,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 36,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 36,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 36,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 40,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 40,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 40,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 40,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 40,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 44,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 44,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 44,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 44,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 44,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 48,
+      "health": 0,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 48,
+      "health": 25,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 48,
+      "health": 50,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 48,
+      "health": 75,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "flower",
+      "rounds": 48,
+      "health": 100,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 0,
+      "health": 0,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 0,
+      "health": 25,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 0,
+      "health": 50,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 0,
+      "health": 75,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 0,
+      "health": 100,
+      "meta": {
+        "phase": 0,
+        "stage": 0,
+        "label": "小树苗",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 4
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 4,
+      "health": 0,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 4,
+      "health": 25,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 4,
+      "health": 50,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 4,
+      "health": 75,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 4,
+      "health": 100,
+      "meta": {
+        "phase": 1,
+        "stage": 1,
+        "label": "幼树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 8
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 8,
+      "health": 0,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 8,
+      "health": 25,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 8,
+      "health": 50,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 8,
+      "health": 75,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 8,
+      "health": 100,
+      "meta": {
+        "phase": 2,
+        "stage": 2,
+        "label": "小树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 12
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 12,
+      "health": 0,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 12,
+      "health": 25,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 12,
+      "health": 50,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 12,
+      "health": 75,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 12,
+      "health": 100,
+      "meta": {
+        "phase": 3,
+        "stage": 3,
+        "label": "盛树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 16
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 16,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 16,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 16,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 16,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 16,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 19,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 19,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 19,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 19,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 19,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 20,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 20,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 20,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 20,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 20,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 21,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 21,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 21,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 21,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 21,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 22,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 22,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 22,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 22,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 22,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 23,
+      "health": 0,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 23,
+      "health": 25,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 23,
+      "health": 50,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 23,
+      "health": 75,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 23,
+      "health": 100,
+      "meta": {
+        "phase": 4,
+        "stage": 4,
+        "label": "成树",
+        "blossom": false,
+        "budding": true,
+        "golden": false,
+        "visitors": 0,
+        "next": 24
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 24,
+      "health": 0,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "枝头挂果",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 24,
+      "health": 25,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "枝头挂果",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 24,
+      "health": 50,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "枝头挂果",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 24,
+      "health": 75,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "枝头挂果",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 24,
+      "health": 100,
+      "meta": {
+        "phase": 5,
+        "stage": 4,
+        "label": "枝头挂果",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 0,
+        "next": 36
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 36,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 36,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 36,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 36,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 36,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 1,
+        "next": 40
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 40,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 40,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 40,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 40,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 40,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 2,
+        "next": 44
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 44,
+      "health": 0,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 44,
+      "health": 25,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 44,
+      "health": 50,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 44,
+      "health": 75,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 44,
+      "health": 100,
+      "meta": {
+        "phase": 6,
+        "stage": 4,
+        "label": "动物来访",
+        "blossom": true,
+        "budding": false,
+        "golden": false,
+        "visitors": 3,
+        "next": 48
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 48,
+      "health": 0,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 48,
+      "health": 25,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 48,
+      "health": 50,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 48,
+      "health": 75,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    },
+    {
+      "species": "fruit",
+      "rounds": 48,
+      "health": 100,
+      "meta": {
+        "phase": 7,
+        "stage": 4,
+        "label": "黄金树",
+        "blossom": true,
+        "budding": false,
+        "golden": true,
+        "visitors": 3,
+        "next": null
+      }
+    }
+  ]
+}

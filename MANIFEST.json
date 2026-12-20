@@ -1,0 +1,358 @@
+{
+  "package": "MuTime-agent-handoff",
+  "version": "0.6.1",
+  "product_name": {
+    "chinese": "木时",
+    "english": "MuTime",
+    "display": "木时 · MuTime",
+    "status": "user_confirmed"
+  },
+  "generated_at": "2026-12-20T17:15:56.507766+09:00",
+  "status": "named product handoff; application not implemented",
+  "source_versions": {
+    "figma": "v0.5",
+    "growth_demo": "v0.4",
+    "consolidation": "v0.6.1"
+  },
+  "read_first": [
+    "README.md",
+    "00_START_HERE.md",
+    "AGENTS.md",
+    "01_product/PRD-v0.6.1.md",
+    "02_design/DESIGN-SPEC.md",
+    "01_product/DECISIONS-AND-LIMITS.md"
+  ],
+  "payload_file_count": 46,
+  "self_hash_exclusions": [
+    "05_evidence/package-validation.json",
+    "MANIFEST.json"
+  ],
+  "excluded_directories": [
+    "07_legacy/",
+    "dist/"
+  ],
+  "files": [
+    {
+      "path": "00_START_HERE.md",
+      "bytes": 3348,
+      "sha256": "c8d0e525da96a06c201ca38838f4ce9280156e2fbd597aaef8f45d96b4fc1543",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "01_product/ACCEPTANCE.json",
+      "bytes": 8139,
+      "sha256": "0e341710d92cbd43d2f884feb4fdc33dbc9f754a9355b6dbb50a4a67c376f5a2",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "01_product/DECISIONS-AND-LIMITS.md",
+      "bytes": 6454,
+      "sha256": "2f3739f3439089b01ec170b4dc90e54152a791a0249e4e734bbec8dc6d5e0169",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "01_product/PRD-v0.6.1.md",
+      "bytes": 10380,
+      "sha256": "c1f4084256125b1b4e760e3bc420248cfba837fc59d7f62bf1a1a2c051ab8b28",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "02_design/DESIGN-SPEC.md",
+      "bytes": 5863,
+      "sha256": "49e6e0205a98f085db324386fdadbf4ee3bb5bdbfeb0f4ac51ab226e945cce1c",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "02_design/FIGMA-MAP.json",
+      "bytes": 13303,
+      "sha256": "da8310ed917618588e6415c5fbaaed6252ff883c40d6d08dbbeaa4893bff6937",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "02_design/MuTime-macOS-v0.5.fig",
+      "bytes": 324026,
+      "sha256": "5914390f19573ea52ae14f123c0d9d24c183a4bc95352f211b3f2830a372137a",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/overview.png",
+      "bytes": 311947,
+      "sha256": "03a6ee5d220b48367171c565edc19e711568de788f5e7dc16cab370cbdbccf25",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/done-bud.png",
+      "bytes": 88396,
+      "sha256": "1ec07c78d7596aca96ed0d500e9e5cf11fdac6e5868dd5261f5324cca410eaa5",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/done-bud.svg",
+      "bytes": 134627,
+      "sha256": "400e1d755ba156a2e1dd2903ac67d4ea34b262a4b224cff8f551467306f604d3",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/menubar.png",
+      "bytes": 34629,
+      "sha256": "a5251d11a6d8c40422b5dd791f480a059f0de74fba74fb7e1235e246794a9cea",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/menubar.svg",
+      "bytes": 134333,
+      "sha256": "0792e253108dd64b6aa8099ecf51eb98e54a7ae8ec85691ad4b93c66aadbe627",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-bud.png",
+      "bytes": 86776,
+      "sha256": "e99177a5600175670501e7e30e2d8f86c985595c685c1fdcd7dd677ecb28276b",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-bud.svg",
+      "bytes": 98985,
+      "sha256": "4678f138eb76a30ac941492df84c56aa918bd66c9ec9aed5ee6162fe64fa1848",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-fruit.png",
+      "bytes": 87601,
+      "sha256": "df8fadf1fb10240c710d54d6e5b0d0d305d3c4606ec65907c52e2de9a7167cd2",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-fruit.svg",
+      "bytes": 104641,
+      "sha256": "ca6f02c06c9a58ccad96c22be1a04615000870f71ecbb944b07953421dfcb5e4",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-gold.png",
+      "bytes": 99623,
+      "sha256": "4510c2052f91ec11f19105bed4e02e4752979a7dcdf2a3b480b1d5384ba4ae96",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-gold.svg",
+      "bytes": 191207,
+      "sha256": "76cdef9f50e41970d3767451790fe9507ec4e89c1d1d402508ac53ccb90c678c",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-visitors.png",
+      "bytes": 93998,
+      "sha256": "f8061610a4f508b0cced8f863a3735798b88bd2b5aec24a2385b7a5f3ac71426",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "02_design/screens/ready-visitors.svg",
+      "bytes": 190640,
+      "sha256": "6d157439a7b1bd28cac7fbba4f9d9c58af8b4901c0c2ce002728d2c1255f7a7c",
+      "purpose": "unchanged native Figma sample or native visual export",
+      "version": "v0.5"
+    },
+    {
+      "path": "03_assets/README.md",
+      "bytes": 2033,
+      "sha256": "2783049100454ca8500021243ed1dbaf4b83d23e281561f584a6d572c4503eab",
+      "purpose": "original growth demonstration or rendering resource",
+      "version": "v0.4 source"
+    },
+    {
+      "path": "03_assets/tree-journey.js",
+      "bytes": 5982,
+      "sha256": "55206f957c1789e5171f9bac88787715273219b55011e8cd585f46e35f84d32d",
+      "purpose": "original growth demonstration or rendering resource",
+      "version": "v0.4 source"
+    },
+    {
+      "path": "03_assets/tree-qingye.js",
+      "bytes": 7160,
+      "sha256": "94acfef66d4e373544b5bcd71c844022e7fabf7bab5defa7eacd79a5ab515ad8",
+      "purpose": "original growth demonstration or rendering resource",
+      "version": "v0.4 source"
+    },
+    {
+      "path": "03_assets/tree-visitors.js",
+      "bytes": 9126,
+      "sha256": "5d826df880a075a8b98c7fbb8adc0349c563cfa85c46acce8c9ab56b0ebfa3c4",
+      "purpose": "original growth demonstration or rendering resource",
+      "version": "v0.4 source"
+    },
+    {
+      "path": "04_examples/growth-demo-v0.4.html",
+      "bytes": 57239,
+      "sha256": "ea181d0521124e85d90110b26acbdb599e463335b8e21176ca0246c66dc32c5d",
+      "purpose": "original growth demonstration or rendering resource",
+      "version": "v0.4 source"
+    },
+    {
+      "path": "05_evidence/README.md",
+      "bytes": 1980,
+      "sha256": "c6f0ab11b3b0c3ac2664103da13c50ccdded315e38c9d63b63d00cf1ee64a71f",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "05_evidence/asset-validation.json",
+      "bytes": 44232,
+      "sha256": "cf416dc7adec0881617467d079c6a95c8663a253cb5e31f70b6d2a59c9bcdbec",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "05_evidence/figma-verification.json",
+      "bytes": 14283,
+      "sha256": "ef64e2e33482945d4fd5f2436c6e8ade9bf1d80f3d1dce1cf0613f4d0ca9e1e8",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "05_evidence/growth-demo-validation-v4.json",
+      "bytes": 49355,
+      "sha256": "4366dde0ad6dbafb123411a70da6b616f52d57b500a5cab58aac24ed02794e54",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "05_evidence/handoff-review.md",
+      "bytes": 2243,
+      "sha256": "aa0a797b9febc1db0b1823b5be61668a0599288f7c13181c6db3bb0e2cc41e8f",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "05_evidence/research-data.json",
+      "bytes": 62069,
+      "sha256": "8648c3a2dd36dfdad53ee32b7615b4193f626014d7f175eb142d31a52d8204bf",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "05_evidence/research.md",
+      "bytes": 21225,
+      "sha256": "ecc03b2c0b3ad39dfa3e8f3f25c5f37886362fac973cb682b0422da0e67d3138",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/README.md",
+      "bytes": 1209,
+      "sha256": "17284c376591cb9faa13ba0940cb2ee7ae214adb25fda3254c6ee4661f1cdc31",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/USER-REQUIREMENTS.md",
+      "bytes": 2606,
+      "sha256": "fb8406cae9e360b9443167131c34d5a072f8fb343094495641567273be15e73e",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/figma-original-brief-v0.5.md",
+      "bytes": 5098,
+      "sha256": "698c9664537b16f28be2e1dc931c5172918d4829db8b27b4600c5d4d15d70a20",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/long-growth-v0.4.md",
+      "bytes": 5174,
+      "sha256": "160ade1c52488d283cdc2af7f3a79933e81144543ad0bd0f72e92e792534fe14",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/product-draft-v0.2.md",
+      "bytes": 5668,
+      "sha256": "00684a04abaad20971ef34ce18045ad2b76303b2bbd44fd9972d7708c6742569",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "06_archive/visual-direction-v0.3.md",
+      "bytes": 2219,
+      "sha256": "84c04ab38c42d732be307d762a14cfb0e6a2fe5fe68d086be4d59d9cea0f9af9",
+      "purpose": "historical evidence, not current execution specification",
+      "version": "source version retained"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3930,
+      "sha256": "2d38839b6baba08357d0db7ac2ff090cd67c129e346fb7bbc0a12cb4e019380d",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1075,
+      "sha256": "c1d14cb8d8fb2dedcd532efb8501712acc380b468bd81ed0578aabda4ca958c0",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "PRODUCT.json",
+      "bytes": 546,
+      "sha256": "472624461141a512d40a18292744582fb78a7569bf724ec9de54a973d3601db6",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1736,
+      "sha256": "30b7b1daa4d2818579dcee1441a61327fb00e475bed6495e9a7378ebf5b85a7f",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "tools/check_assets.js",
+      "bytes": 2110,
+      "sha256": "9641b23cbb54b12f3c4903f58599238fe401d76e74bd2702721ef19af671de54",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "tools/package_handoff.py",
+      "bytes": 4014,
+      "sha256": "28f59f0b737a028690173e3c14e394361d881b3d8feb5afac7f9fccdad5a9091",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "tools/test_assets.py",
+      "bytes": 2838,
+      "sha256": "c387156b8b38ec776515555fbc66ace1aa6eb2aff62ac496bf4cda6195422949",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    },
+    {
+      "path": "tools/validate_handoff.py",
+      "bytes": 6822,
+      "sha256": "5b0a66893b20e5eccde2e0b118de14ca76d8b18845bf624199702f5c45a91094",
+      "purpose": "MuTime product/design handoff or verification tooling",
+      "version": "v0.6.1"
+    }
+  ]
+}
